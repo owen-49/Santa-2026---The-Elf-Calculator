@@ -1,0 +1,9 @@
+{
+ "total": 124817,
+ "n": 1000,
+ "best_source_counts": {
+  "data/alexchilton_santa-2026-rudolph-programs/rudolph_programs.csv": 999,
+  "data/sefacicek46_santa-2026-hyperwalk-programs-127988/best_programs.csv": 1
+ },
+ "elapsed": 3.251396894454956
+}

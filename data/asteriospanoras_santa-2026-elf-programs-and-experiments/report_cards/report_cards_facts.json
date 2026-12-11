@@ -1,0 +1,11 @@
+{
+ "snapshot_end_utc": "2026-12-04 19:59:41",
+ "events_start_utc": "2026-11-19 11:30:30",
+ "n_events": 6033,
+ "total_now": 125213,
+ "total_start": 138404,
+ "puzzles_improved": 964,
+ "untimed": 90,
+ "lb_first": 1490379,
+ "lb_last": 125213
+}

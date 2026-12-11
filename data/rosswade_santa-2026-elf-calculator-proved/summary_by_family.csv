@@ -1,0 +1,6 @@
+family,puzzles,targets,instructions,instructions_per_target,public_frontier_instructions
+independent,215,6450,43954,6.815,43957
+mixed,229,6867,35632,5.189,35632
+shared,167,5035,20533,4.078,20533
+multiplicative,239,7166,23065,3.219,23065
+small,150,1380,4615,3.344,4615
