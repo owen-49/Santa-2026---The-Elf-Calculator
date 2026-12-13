@@ -155,18 +155,40 @@ if CFG["download"]:
         ok, msg = kaggle_download_dataset(slug, dest)
         print(("OK   " if ok else "FAIL "), slug, "" if ok else msg)
 
-PZ_PATH = CFG["root"] / "puzzles.csv"
-if not PZ_PATH.exists():
+def _find_puzzles():
+    """在常见位置查找 puzzles.csv（支持 ELF_PUZZLES 环境变量与 Kaggle 挂载）。"""
+    cands = []
+    envp = os.environ.get("ELF_PUZZLES", "")
+    if envp:
+        cands.append(Path(envp))
+    cands += [CFG["root"] / "puzzles.csv", Path.cwd() / "puzzles.csv"]
+    cands += [Path(x) for x in glob.glob("/kaggle/input/*/puzzles.csv")]
+    for c in cands:
+        try:
+            if c.exists():
+                return c
+        except OSError:
+            pass
+    return None
+
+
+PZ_PATH = _find_puzzles()
+if PZ_PATH is None:
     print("puzzles.csv 不存在，尝试从竞赛下载（需先接受竞赛规则）...")
     r = subprocess.run([sys.executable, "-m", "kaggle", "competitions", "download",
                         "-c", "santa-2026", "-f", "puzzles.csv",
                         "-p", str(CFG["root"]), "--force"],
                        capture_output=True, text=True)
     print((r.stdout or "")[-300:], (r.stderr or "")[-300:])
+    PZ_PATH = CFG["root"] / "puzzles.csv"
 print("puzzles.csv:", PZ_PATH.exists(), PZ_PATH)
 if not PZ_PATH.exists():
-    raise SystemExit("puzzles.csv 缺失：请先在 Kaggle 竞赛页接受规则并下载 puzzles.csv，"
-                     "放到 notebook 同目录后重跑。")
+    raise SystemExit(
+        "puzzles.csv 缺失。请任选其一：\n"
+        "  1) 把 puzzles.csv 放到 notebook 工作目录（先运行 import os; print(os.getcwd()) 查看）；\n"
+        "  2) 设置环境变量 ELF_PUZZLES=/绝对路径/puzzles.csv 后重启 kernel 重跑；\n"
+        "  3) 在 Kaggle 竞赛页接受规则后，用 `kaggle competitions download -c santa-2026 -f puzzles.csv -p <目录>` 下载。"
+    )
 ''')
 
 # ------------------------------------------------------------------ verifier
