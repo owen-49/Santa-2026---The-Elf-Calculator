@@ -6,7 +6,7 @@ import pandas as pd; best = pd.read_csv("/kaggle/input/santa-2026-two-program-li
 
 **A ready submission built from the best public program per puzzle, plus a ranked list of puzzles with room to improve.** For each of the 1,000 puzzles: the shortest verified public program (~700 public notebooks and datasets, replayed under the official rules, rebuilt 4x a day), plus a ranked list of open targets, how every target is built, alternative constructions to seed a search, and the history of every public move.
 
-Last 7 days: −405 instructions across 218 puzzles.
+Last 7 days: −630 instructions across 320 puzzles.
 
 ## What you can answer with it
 - **Where should a search start?** `open_targets.csv` ranks all 1,000 puzzles by `slack` (length minus `new_targets` × the family's median length per target) and tags each one in `why`: `long_for_family`, `cold` (no recent move), `at_wall` (needs all 48 registers at once) and `has_distinct_alt`. `lower_bound` is valid but weak (it sums to 27,888 against the ~125k frontier), so rank by slack.
@@ -18,7 +18,7 @@ Last 7 days: −405 instructions across 218 puzzles.
 t = pd.read_csv("/kaggle/input/santa-2026-two-program-lineages/open_targets.csv")
 t[t.why.str.contains("cold") & t.why.str.contains("at_wall")].head(20)
 ```
-Stalled puzzles at the 48-register wall: register-blind search finds value sets it cannot schedule.
+Use `register_pressure.csv` to locate every step that needs all 48 registers.
 
 ## Files
 | file | content |
@@ -155,6 +155,35 @@ Read both files from the same dataset version. References are 1-based data rows,
 | removed_value_span_before | Inclusive instruction span between the first and last writes of removed values in the starting program. Zero when no values were removed. |
 | peak_live_before | Peak live registers of the starting program, as defined for puzzle_stats.csv. |
 | peak_live_after | Peak live registers of the shorter reference, using the same definition. |
+
+### register_pressure.csv
+
+Join on `id` with `submission.csv` from the same version. For each instruction take the larger of the number of
+live inputs just before it and the number of surviving values plus one destination. Inputs at their last use
+can share a register with the result. A target that nobody reads still needs a destination for one step.
+This measures the given arithmetic order assuming free register allocation. An alternative order may need fewer
+registers. The older `peak_live` field counts distinct occupied physical registers across the read and write
+phases together, so it can be higher when a dying input and the destination occupy different slots.
+
+```python
+import json
+import pandas as pd
+
+pressure = pd.read_csv("register_pressure.csv")
+row = pressure.nlargest(1, "longest_run_at_limit").iloc[0]
+steps = [i for i, count in enumerate(json.loads(row.required_by_step), 1) if count == 48]
+print(row.id, steps)
+```
+
+| column | meaning |
+|---|---|
+| id | Puzzle ID shared with submission.csv in this version. |
+| instructions | Number of instructions in the public program. |
+| peak_required | Maximum simultaneous register demand in this order. |
+| first_peak | First instruction reaching the peak, numbered from one. Zero for an empty program. |
+| steps_at_limit | Number of instructions requiring all 48 registers. |
+| longest_run_at_limit | Longest consecutive run of instructions requiring 48 registers, or zero. |
+| required_by_step | JSON array in instruction order. Each count includes reads and temporary results, allowing a last-read input to be overwritten. |
 
 ### rewrite_steps.csv
 | column | meaning |

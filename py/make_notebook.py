@@ -57,10 +57,12 @@ SMOKE = os.environ.get("ELF_SMOKE", "0") == "1"
 CFG = {
     # 目录（可用环境变量覆盖，便于在本机/服务器不同布局下运行）
     "root": Path.cwd(),
-    "data_dir": Path(os.environ.get("ELF_DATA_DIR", str(Path.cwd() / "elf_data"))),
+    "data_dir": Path(os.environ.get("ELF_DATA_DIR",
+        str(Path.cwd() / "elf_data" if (Path.cwd() / "elf_data").exists() or not (Path.cwd() / "data").exists()
+            else Path.cwd() / "data"))),
     "out_dir": Path(os.environ.get("ELF_OUT_DIR", str(Path.cwd() / "elf_out"))),
     # 并行进程数：服务器上通常设为 CPU 核数
-    "jobs": int(os.environ.get("ELF_JOBS", "12")),
+    "jobs": int(os.environ.get("ELF_JOBS", str(os.cpu_count() or 8))),
     # 是否联网刷新公开数据集 / 是否编译引擎 / 是否断点续跑
     "download": os.environ.get("ELF_NO_DOWNLOAD", "0") != "1",
     "build_engines": True,
@@ -98,6 +100,7 @@ CFG = {
         "rounds": 1,              # 战役轮数（每轮重跑三种引擎）
         "max_ids": None,          # 只跑前 N 题（调试用）
         "run_lns": True,          # 若 src/lns.cpp 存在，跑自研引擎
+        "use_hot_only": False,    # True = 只跑 hot 题（低核数/短会话推荐）
     },
 }
 
@@ -117,35 +120,147 @@ print("jobs     :", CFG["jobs"], "| download:", CFG["download"], "| smoke:", SMO
 
 # ------------------------------------------------------------------ setup
 code(r'''
-# 依赖与工具检查
+# ============================ 运行环境配置与自检 ============================
+# 自动检查/安装 Python 依赖，检查 C++20 编译器、Kaggle 凭证、内存/磁盘，并给出建议。
+import platform, sys, re
+
+
+def _out(cmd):
+    try:
+        return subprocess.run(cmd, capture_output=True, text=True).stdout.strip()
+    except Exception as e:
+        return "<%s>" % e
+
+
+_v = sys.version_info
+print("Python: %d.%d.%d | %s" % (_v.major, _v.minor, _v.micro, platform.platform()))
+if (_v.major, _v.minor) < (3, 8):
+    print("!! Python 过旧：kaggle 2.x 需要 >=3.8，建议 3.10/3.11。")
+    print("   conda create -n elf python=3.11 -y && conda activate elf")
+    print("   pip install kaggle papermill nbclient ipykernel")
+    print("   或用下一个单元一键创建（export ELF_SETUP=1）")
+print("CPU cores:", os.cpu_count(), "| cwd:", Path.cwd())
+try:
+    _mem = os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 1e9
+    print("RAM: %.1f GB" % _mem)
+except Exception:
+    pass
+try:
+    _du = shutil.disk_usage(Path.cwd())
+    print("disk free: %.1f GB" % (_du.free / 1e9))
+except Exception:
+    pass
+
+# ---- Python 依赖：kaggle ----
 try:
     import kaggle  # noqa: F401
+    print("kaggle: installed")
 except Exception:
-    print("kaggle 未安装，尝试 pip install ...")
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "kaggle"], check=False)
+    print("kaggle: 未安装，正在 pip install ...")
+    try:
+        _r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "kaggle"],
+                            capture_output=True, text=True)
+        print("pip:", ((_r.stderr or _r.stdout).strip()[-300:]))
+    except Exception as e:
+        print("pip install failed:", e)
 
-cred = Path.home() / ".kaggle" / "kaggle.json"
-has_env = bool(os.environ.get("KAGGLE_KEY") or os.environ.get("KAGGLE_API_TOKEN"))
-print("kaggle.json:", cred.exists(), "| env token:", has_env)
-if not (cred.exists() or has_env):
-    print("!! 没有 Kaggle 凭证：请放置 ~/.kaggle/kaggle.json 或设置 KAGGLE_USERNAME/KAGGLE_KEY")
+# ---- Kaggle 命令行（兼容旧版包：没有 python -m kaggle 时用 console script）----
+KAGGLE_CLI = shutil.which("kaggle")
+_kok = False
+if KAGGLE_CLI:
+    _r = subprocess.run([KAGGLE_CLI, "--version"], capture_output=True, text=True)
+    _kok = _r.returncode == 0
+if not _kok:
+    _r = subprocess.run([sys.executable, "-m", "kaggle", "--version"], capture_output=True, text=True)
+    _kok = _r.returncode == 0
+    if _kok:
+        KAGGLE_CLI = None
+print("kaggle CLI:", ("console " + KAGGLE_CLI) if KAGGLE_CLI else
+      ("python -m kaggle" if _kok else "NOT WORKING"))
+if not _kok:
+    print("!! kaggle 命令行不可用（旧版包/安装不完整）。可 pip install -U kaggle，")
+    print("   或直接拷贝已有 data/ 目录并设置 ELF_NO_DOWNLOAD=1 跳过下载。")
 
-CXX = shutil.which("g++") or shutil.which("clang++")
-print("compiler:", CXX)
+# ---- Kaggle 凭证 ----
+_cred = Path.home() / ".kaggle" / "kaggle.json"
+_has_env = bool(os.environ.get("KAGGLE_KEY") or os.environ.get("KAGGLE_API_TOKEN"))
+print("kaggle.json:", _cred.exists(), "| env token:", _has_env)
+if not (_cred.exists() or _has_env):
+    print("!! 没有 Kaggle 凭证：把 kaggle.json 放到 ~/.kaggle/（chmod 600），")
+    print("   或 export KAGGLE_USERNAME=... KAGGLE_KEY=...")
+    print("   （只影响下载；已有数据集时设 ELF_NO_DOWNLOAD=1 即可）")
+
+# ---- C++20 编译器 ----
+CXX = None
+for _cand in ["g++", "clang++", "x86_64-conda-linux-gnu-g++", "c++"]:
+    _w = shutil.which(_cand)
+    if _w:
+        CXX = _w
+        break
+CXX_OK = False
 if CXX:
-    _v = subprocess.run([CXX, "--version"], capture_output=True, text=True).stdout.splitlines()
-    print("  ", _v[0] if _v else "")
+    _vout = _out([CXX, "--version"])
+    print("compiler:", CXX, "|", (_vout.splitlines()[0] if _vout else ""))
+    if "clang" in _vout.lower():
+        _m = re.search(r"clang version (\d+)", _vout)
+        CXX_OK = bool(_m) and int(_m.group(1)) >= 12
+    else:
+        _m = re.search(r"(\d+)\.\d+\.\d+", _vout)
+        if not _m:
+            _m = re.search(r"\((?:GCC|G\+\+)\)\s*(\d+)", _vout)
+        CXX_OK = bool(_m) and int(_m.group(1)) >= 11
 else:
-    print("!! 未找到 C++ 编译器，引擎将无法编译（公开池合并仍可运行）")
+    print("compiler: 未找到")
+if not CXX_OK:
+    print("!! 编译器不满足 C++20（需 g++>=11 或 clang>=12），引擎将无法编译。")
+    print("   可选：conda install -y -c conda-forge gxx_linux-64   或   apt-get install -y g++-12")
+else:
+    print("C++20 compiler: OK")
+
+print("")
+print("建议 CFG['jobs'] =", max(1, os.cpu_count() or 1), "（当前 %d）" % CFG["jobs"])
+''')
+
+# ------------------------------------------------------------------ optional env
+code(r'''
+# ============================ 可选：一键创建 Python 3.11 环境 ============================
+# 仅当 shell 里设置了 ELF_SETUP=1 时执行；创建 conda 环境 "elf" 并注册 Jupyter kernel。
+# 完成后：Kernel -> Change kernel -> Python (elf)，然后从第一个单元重跑。
+if os.environ.get("ELF_SETUP") == "1":
+    _conda = shutil.which("conda")
+    if not _conda:
+        print("未找到 conda；请手动创建 Python>=3.10 环境。")
+    else:
+        print("creating conda env 'elf' (python 3.11) ...")
+        _cmds = [
+            [_conda, "create", "-y", "-n", "elf", "python=3.11"],
+            [_conda, "run", "-n", "elf", "pip", "install", "-q", "kaggle", "papermill", "nbclient", "ipykernel"],
+            [_conda, "run", "-n", "elf", "conda", "install", "-y", "-q", "-c", "conda-forge", "gxx_linux-64"],
+            [_conda, "run", "-n", "elf", "python", "-m", "ipykernel", "install", "--user",
+             "--name", "elf", "--display-name", "Python (elf)"],
+        ]
+        for _cmd in _cmds:
+            _r = subprocess.run(_cmd, capture_output=True, text=True)
+            print("$", " ".join(_cmd), "->", _r.returncode)
+            if _r.returncode != 0:
+                print((_r.stderr or _r.stdout)[-400:])
+        print("完成。请切换 Kernel 到 'Python (elf)' 后从第一个单元重跑。")
+else:
+    print("跳过环境创建（设置 ELF_SETUP=1 可自动创建 Python 3.11 的 conda 环境 'elf'）。")
 ''')
 
 # ------------------------------------------------------------------ download
 code(r'''
 # 下载/刷新公开数据集与竞赛数据
+def kaggle_args(args):
+    if globals().get("KAGGLE_CLI"):
+        return [KAGGLE_CLI] + args
+    return [sys.executable, "-m", "kaggle"] + args
+
+
 def kaggle_download_dataset(slug, dest):
     dest.mkdir(parents=True, exist_ok=True)
-    cmd = [sys.executable, "-m", "kaggle", "datasets", "download",
-           "-d", slug, "-p", str(dest), "--unzip", "-q"]
+    cmd = kaggle_args(["datasets", "download", "-d", slug, "-p", str(dest), "--unzip", "-q"])
     r = subprocess.run(cmd, capture_output=True, text=True)
     return r.returncode == 0, (r.stderr or r.stdout).strip()[-200:]
 
@@ -175,9 +290,8 @@ def _find_puzzles():
 PZ_PATH = _find_puzzles()
 if PZ_PATH is None:
     print("puzzles.csv 不存在，尝试从竞赛下载（需先接受竞赛规则）...")
-    r = subprocess.run([sys.executable, "-m", "kaggle", "competitions", "download",
-                        "-c", "santa-2026", "-f", "puzzles.csv",
-                        "-p", str(CFG["root"]), "--force"],
+    r = subprocess.run(kaggle_args(["competitions", "download", "-c", "santa-2026",
+                                    "-f", "puzzles.csv", "-p", str(CFG["root"]), "--force"]),
                        capture_output=True, text=True)
     print((r.stdout or "")[-300:], (r.stderr or "")[-300:])
     PZ_PATH = CFG["root"] / "puzzles.csv"
@@ -426,6 +540,9 @@ print("base total:", sum(len(v) for v in best.values()), "| missing:", len(missi
 if missing:
     print("!! 缺少题目的程序，请检查数据集下载：", sorted(missing)[:5])
 write_submission(CFG["out_dir"] / "merged_best.csv", best)
+# 基线检查点：即使后续战役被中断，也已有可提交文件
+write_submission(CFG["out_dir"] / "submission.csv", best)
+print("base checkpoint ->", CFG["out_dir"] / "submission.csv")
 
 # 供 hyperwalk --variants 使用的备选程序池（限制在热门集，控制体积）
 VARIANT_PATH = CFG["out_dir"] / "variants.pfmt"
@@ -582,10 +699,13 @@ def run_engine(name, ids, time_s, extra_args=None, seed=1):
     chunks = [ids[i::jobs] for i in range(jobs)]
     results, lock = {}, threading.Lock()
 
-    def work(chunk):
+    def work(idx_chunk):
+        cidx, chunk = idx_chunk
         pf = CFG["out_dir"] / "tmp" / f"{name}_{uuid.uuid4().hex}.pfmt"
         write_pfmt(pf, chunk, best)
         cmd = [str(ENGINES[name]), "--time", str(time_s)] + extra_args
+        print(f"[{name}] chunk {cidx} start: {len(chunk)} puzzles x {time_s}s", flush=True)
+        _t0 = time.time()
         with open(pf) as fin:
             r = subprocess.run(cmd, stdin=fin, capture_output=True, text=True)
         try:
@@ -593,13 +713,15 @@ def run_engine(name, ids, time_s, extra_args=None, seed=1):
         except OSError:
             pass
         got = parse_r_blocks(r.stdout)
+        print(f"[{name}] chunk {cidx} done in {time.time() - _t0:.0f}s, "
+              f"{len(got)} improved", flush=True)
         with lock:
             for pid, prog in got.items():
                 if pid in puzzles:
                     results[pid] = prog
 
     with ThreadPoolExecutor(max_workers=jobs) as ex:
-        list(ex.map(work, chunks))
+        list(ex.map(work, list(enumerate(chunks))))
     return results
 
 
@@ -669,6 +791,9 @@ if CD.get("max_ids"):
 print("hot:", len(HOT), "| hot+warm:", len(HOTWARM), "| all:", len(ALL_IDS))
 (CFG["out_dir"] / "hot_ids.txt").write_text("\n".join(HOT))
 (CFG["out_dir"] / "hotwarm_ids.txt").write_text("\n".join(HOTWARM))
+# 本轮战役实际使用的题目集合（低核数/短会话建议 use_hot_only=True）
+RUN_IDS = HOT if CD.get("use_hot_only") else HOTWARM
+print("campaign set:", "hot" if CD.get("use_hot_only") else "hot+warm", "=", len(RUN_IDS), "puzzles")
 ''')
 
 # ------------------------------------------------------------------ variants
@@ -678,7 +803,7 @@ VARIANT_PATH = CFG["out_dir"] / "variants.pfmt"
 if "hyperwalk" in ENGINES:
     n_blocks = 0
     with open(VARIANT_PATH, "w") as out:
-        for pid in HOTWARM:
+        for pid in RUN_IDS:
             p = puzzles[pid]
             for prog in alts.get(pid, [])[:10]:
                 out.write(f"P {pid} {len(p['starting_values'])} " +
@@ -704,10 +829,13 @@ def run_mega(ids, trials, width, delta, count, seed=29):
     chunks = [ids[i::jobs] for i in range(jobs)]
     vlines, lock = [], threading.Lock()
 
-    def work(chunk):
+    def work(idx_chunk):
+        cidx, chunk = idx_chunk
         pf = CFG["out_dir"] / "tmp" / f"mega_{uuid.uuid4().hex}.pfmt"
         write_pfmt(pf, chunk, best)
         cmd = [str(ENGINES["mega_lns"]), str(trials), str(width), str(delta), str(count), str(seed)]
+        print(f"[mega_lns] chunk {cidx} start: {len(chunk)} puzzles", flush=True)
+        _t0 = time.time()
         with open(pf) as fin:
             r = subprocess.run(cmd, stdin=fin, capture_output=True, text=True)
         try:
@@ -715,17 +843,19 @@ def run_mega(ids, trials, width, delta, count, seed=29):
         except OSError:
             pass
         lines = [ln for ln in r.stdout.splitlines() if ln.startswith("V ")]
+        print(f"[mega_lns] chunk {cidx} done in {time.time() - _t0:.0f}s, {len(lines)} V-lines",
+              flush=True)
         with lock:
             vlines.extend(lines)
 
     with ThreadPoolExecutor(max_workers=jobs) as ex:
-        list(ex.map(work, chunks))
+        list(ex.map(work, list(enumerate(chunks))))
     return vlines
 
 
 SEED_PATH = CFG["out_dir"] / "mega_seeds_top2.txt"
 if "mega_lns" in ENGINES:
-    vlines = run_mega(HOTWARM if HOTWARM else ALL_IDS,
+    vlines = run_mega(RUN_IDS if RUN_IDS else ALL_IDS,
                       CD["mega_trials"], CD["mega_width"], CD["mega_delta"], CD["mega_count"])
     per = {}
     for ln in vlines:
@@ -782,18 +912,23 @@ def run_ours(ids, time_s):
 
 
 history = []
+_jobs = max(1, CFG["jobs"])
+print("estimated wall time per round: hyperwalk %.0f min, rb_wrs %.0f min, triwalk %.0f min"
+      % (len(RUN_IDS) * CD["hw_time"] / _jobs / 60,
+         len(HOT) * CD["rb_time"] / _jobs / 60,
+         len(HOT) * CD.get("tri_time", 0) / _jobs / 60))
 for rnd in range(int(CD["rounds"])):
     print(f"\n===== round {rnd + 1}/{CD['rounds']} =====")
 
     # 1) seeded hyperwalk
-    if "hyperwalk" in ENGINES and HOTWARM:
+    if "hyperwalk" in ENGINES and RUN_IDS:
         args = []
         if SEED_PATH.exists() and SEED_PATH.stat().st_size > 0:
             args += ["--seed-sets", str(SEED_PATH)]
         if VARIANT_PATH.exists() and VARIANT_PATH.stat().st_size > 0:
             args += ["--variants", str(VARIANT_PATH)]
         args += ["--sched-tries", "40", "--sched-iters", "200000"]
-        res = run_engine("hyperwalk", HOTWARM, CD["hw_time"], args, seed=101 + rnd)
+        res = run_engine("hyperwalk", RUN_IDS, CD["hw_time"], args, seed=101 + rnd)
         n, g = accept(res, f"hyperwalk_r{rnd}")
         print(f"hyperwalk: improved={n} gain={g}")
 
@@ -850,8 +985,15 @@ if snaps:
 md(r"""
 ## 说明与调参
 
-**时间预算**：默认每轮约 `len(hot+warm) × hw_time / jobs` 秒。服务器核多就调大 `jobs`；
-想更快见收益就只跑 `hot`（把战役里的 `HOTWARM` 改成 `HOT`）。
+**时间预算**：默认每轮约 `len(RUN_IDS) × hw_time / jobs` 秒。服务器核多就调大 `jobs`。
+低核数/短会话（例如 Kaggle 4 vCPU、单次运行有时限）建议：
+
+```python
+CFG["campaign"].update(hw_time=90, rb_time=90, tri_time=0, rounds=1, use_hot_only=True)
+```
+
+这样只跑 hot 题、总时长约 1.5~2 小时；基线合并后会**立即写一次 `elf_out/submission.csv`**，
+即使战役被中断也有可提交文件（战役结果只有在整轮结束后才会写入检查点，请让单轮时长留出余量）。
 
 **已验证的负结果（别重复投入）**：
 - 对已饱和程序的深度 ≤5 局部重综合、后缀重规划、多起点近优程序重跑：0 收益；

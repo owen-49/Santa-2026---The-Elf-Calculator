@@ -6,8 +6,8 @@ converged · Atakan long passes,1,0.458,34
 hot list · 20k rounds,18,15.219,57
 converged · deep sweep 20k rounds,53,40.188,305
 converged · Ross Wade slack annealing,5,4.014,34
-other lineages · triwalk (ours),91,83.414,392
+other lineages · triwalk (ours),91,91.513,418
 fresh · triwalk (ours),3,0.110,6
 fresh · Ross Wade slack annealing,0,0.033,2
 converged · triwalk (ours),17,0.440,4
-annealing · triwalk (ours),708,240.255,1099
+annealing · triwalk (ours),711,298.597,1321

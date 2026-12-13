@@ -2,43 +2,43 @@
   "schema_version": "1.3.0",
   "competition_slug": "santa-2026",
   "competition_name": "Santa 2026 - The Elf Calculator",
-  "generated_utc": "2026-12-10T15:02:00Z",
-  "generated_cst": "2026-12-10 23:02:00 CST",
+  "generated_utc": "2026-12-13T13:02:00Z",
+  "generated_cst": "2026-12-13 21:02:00 CST",
   "deadline_utc": "2027-01-28T23:59:00Z",
-  "days_remaining": 49.37,
+  "days_remaining": 46.46,
   "sync_latency_note": "Periodic automated snapshots (hourly target; typical sync latency 1–12h).",
   "pipeline_attribution": "Autodemia Automated Public Intelligence Pipeline",
   "kpis": {
-    "active_teams": 5333,
-    "top1_score": 122322.0,
-    "top10_score": 123272.0,
-    "gold_cutoff_rank": 20,
-    "gold_cutoff_score": 123642.0,
-    "top50_score": 124373.0,
-    "top100_score": 124647.0,
-    "silver_cutoff_rank": 266,
-    "silver_cutoff_score": 124806.0,
-    "bronze_cutoff_rank": 533,
-    "bronze_cutoff_score": 124818.0,
-    "median_score": 127259.0,
-    "public_baseline_best_score": 124818.0,
-    "teams_beating_public_baseline": 402,
-    "public_wall_band_teams": 1322,
-    "gap_top1_to_public_baseline": 2496.0,
-    "gap_top1_to_top10": 950.0,
-    "submissions_last_1h_top100": 21,
-    "submissions_last_24h_top100": 79,
-    "submissions_last_24h_all": 1297,
-    "median_sub_count_top10": 240,
-    "median_sub_count_top100": 170,
-    "public_notebooks_indexed": 82
+    "active_teams": 5696,
+    "top1_score": 120800.0,
+    "top10_score": 122839.0,
+    "gold_cutoff_rank": 21,
+    "gold_cutoff_score": 123339.0,
+    "top50_score": 123920.0,
+    "top100_score": 124339.0,
+    "silver_cutoff_rank": 284,
+    "silver_cutoff_score": 124488.0,
+    "bronze_cutoff_rank": 569,
+    "bronze_cutoff_score": 124496.0,
+    "median_score": 126633.0,
+    "public_baseline_best_score": 124496.0,
+    "teams_beating_public_baseline": 397,
+    "public_wall_band_teams": 1040,
+    "gap_top1_to_public_baseline": 3696.0,
+    "gap_top1_to_top10": 2039.0,
+    "submissions_last_1h_top100": 32,
+    "submissions_last_24h_top100": 84,
+    "submissions_last_24h_all": 1277,
+    "median_sub_count_top10": 247,
+    "median_sub_count_top100": 148,
+    "public_notebooks_indexed": 83
   },
   "rolling_24h": {
     "window_snapshots": 24,
-    "top1_24h_delta": -105.0,
-    "top10_24h_delta": -112.0,
-    "top50_24h_delta": -69.0,
-    "top100_24h_delta": -119.0
+    "top1_24h_delta": -1244.0,
+    "top10_24h_delta": -231.0,
+    "top50_24h_delta": -249.0,
+    "top100_24h_delta": -114.0
   },
   "tier_gap_density": [
     {
@@ -46,1552 +46,1537 @@
       "rank_start": 1,
       "rank_end": 10,
       "team_count": 10,
-      "best_score": 122322.0,
-      "cutoff_score": 123272.0,
-      "score_span": 950.0,
-      "ops_per_rank": 105.556,
-      "median_submissions": 240,
+      "best_score": 120800.0,
+      "cutoff_score": 122839.0,
+      "score_span": 2039.0,
+      "ops_per_rank": 226.556,
+      "median_submissions": 247,
       "active_last_24h_pct": 80.0
     },
     {
-      "tier_label": "Rank 11–20 (Gold Cutoff)",
+      "tier_label": "Rank 11–21 (Gold Cutoff)",
       "rank_start": 11,
-      "rank_end": 20,
-      "team_count": 10,
-      "best_score": 123330.0,
-      "cutoff_score": 123642.0,
-      "score_span": 312.0,
-      "ops_per_rank": 34.667,
-      "median_submissions": 118,
-      "active_last_24h_pct": 70.0
+      "rank_end": 21,
+      "team_count": 11,
+      "best_score": 122978.0,
+      "cutoff_score": 123339.0,
+      "score_span": 361.0,
+      "ops_per_rank": 36.1,
+      "median_submissions": 212,
+      "active_last_24h_pct": 81.8
     },
     {
-      "tier_label": "Rank 21–50 (Upper Tier)",
-      "rank_start": 21,
+      "tier_label": "Rank 22–50 (Upper Tier)",
+      "rank_start": 22,
       "rank_end": 50,
-      "team_count": 30,
-      "best_score": 123694.0,
-      "cutoff_score": 124373.0,
-      "score_span": 679.0,
-      "ops_per_rank": 23.414,
-      "median_submissions": 200,
-      "active_last_24h_pct": 63.3
+      "team_count": 29,
+      "best_score": 123356.0,
+      "cutoff_score": 123920.0,
+      "score_span": 564.0,
+      "ops_per_rank": 20.143,
+      "median_submissions": 134,
+      "active_last_24h_pct": 79.3
     },
     {
       "tier_label": "Rank 51–100 (Sub-125k Contenders)",
       "rank_start": 51,
       "rank_end": 100,
       "team_count": 50,
-      "best_score": 124386.0,
-      "cutoff_score": 124647.0,
-      "score_span": 261.0,
-      "ops_per_rank": 5.327,
-      "median_submissions": 179,
-      "active_last_24h_pct": 90.0
+      "best_score": 123939.0,
+      "cutoff_score": 124339.0,
+      "score_span": 400.0,
+      "ops_per_rank": 8.163,
+      "median_submissions": 122,
+      "active_last_24h_pct": 88.0
     },
     {
-      "tier_label": "Rank 101–266 (Silver Cutoff Band)",
+      "tier_label": "Rank 101–284 (Silver Cutoff Band)",
       "rank_start": 101,
-      "rank_end": 266,
-      "team_count": 166,
-      "best_score": 124649.0,
-      "cutoff_score": 124806.0,
-      "score_span": 157.0,
-      "ops_per_rank": 0.952,
-      "median_submissions": 138,
-      "active_last_24h_pct": 95.2
+      "rank_end": 284,
+      "team_count": 184,
+      "best_score": 124340.0,
+      "cutoff_score": 124488.0,
+      "score_span": 148.0,
+      "ops_per_rank": 0.809,
+      "median_submissions": 164,
+      "active_last_24h_pct": 94.6
     },
     {
-      "tier_label": "Rank 267–533 (Bronze / Public Wall)",
-      "rank_start": 267,
-      "rank_end": 533,
-      "team_count": 267,
-      "best_score": 124806.0,
-      "cutoff_score": 124818.0,
-      "score_span": 12.0,
-      "ops_per_rank": 0.045,
-      "median_submissions": 130,
-      "active_last_24h_pct": 99.6
-    },
-    {
-      "tier_label": "Rank 534–1000 (Post-Wall Field)",
-      "rank_start": 534,
-      "rank_end": 1000,
-      "team_count": 467,
-      "best_score": 124818.0,
-      "cutoff_score": 124845.0,
-      "score_span": 27.0,
-      "ops_per_rank": 0.058,
-      "median_submissions": 20,
+      "tier_label": "Rank 285–569 (Bronze / Public Wall)",
+      "rank_start": 285,
+      "rank_end": 569,
+      "team_count": 285,
+      "best_score": 124488.0,
+      "cutoff_score": 124496.0,
+      "score_span": 8.0,
+      "ops_per_rank": 0.028,
+      "median_submissions": 120,
       "active_last_24h_pct": 100.0
+    },
+    {
+      "tier_label": "Rank 570–1000 (Post-Wall Field)",
+      "rank_start": 570,
+      "rank_end": 1000,
+      "team_count": 431,
+      "best_score": 124496.0,
+      "cutoff_score": 124517.0,
+      "score_span": 21.0,
+      "ops_per_rank": 0.049,
+      "median_submissions": 28,
+      "active_last_24h_pct": 99.3
     }
   ],
   "anonymized_frontier_profile": [
     {
       "rank": 1,
-      "score": 122322.0,
+      "score": 120800.0,
       "gap_to_leader": 0.0,
-      "gap_to_public_baseline": -2496.0,
-      "submission_count": 118,
-      "hours_since_last_submission": 4.53
-    },
-    {
-      "rank": 2,
-      "score": 122357.0,
-      "gap_to_leader": 35.0,
-      "gap_to_public_baseline": -2461.0,
-      "submission_count": 9,
-      "hours_since_last_submission": 4.58
-    },
-    {
-      "rank": 3,
-      "score": 122404.0,
-      "gap_to_leader": 82.0,
-      "gap_to_public_baseline": -2414.0,
-      "submission_count": 61,
-      "hours_since_last_submission": 5.36
-    },
-    {
-      "rank": 4,
-      "score": 122425.0,
-      "gap_to_leader": 103.0,
-      "gap_to_public_baseline": -2393.0,
-      "submission_count": 734,
-      "hours_since_last_submission": 6.72
-    },
-    {
-      "rank": 5,
-      "score": 122586.0,
-      "gap_to_leader": 264.0,
-      "gap_to_public_baseline": -2232.0,
-      "submission_count": 235,
-      "hours_since_last_submission": 94.56
-    },
-    {
-      "rank": 6,
-      "score": 122655.0,
-      "gap_to_leader": 333.0,
-      "gap_to_public_baseline": -2163.0,
-      "submission_count": 245,
-      "hours_since_last_submission": 0.92
-    },
-    {
-      "rank": 7,
-      "score": 122920.0,
-      "gap_to_leader": 598.0,
-      "gap_to_public_baseline": -1898.0,
-      "submission_count": 329,
-      "hours_since_last_submission": 1.75
-    },
-    {
-      "rank": 8,
-      "score": 122978.0,
-      "gap_to_leader": 656.0,
-      "gap_to_public_baseline": -1840.0,
-      "submission_count": 330,
-      "hours_since_last_submission": 22.9
-    },
-    {
-      "rank": 9,
-      "score": 123161.0,
-      "gap_to_leader": 839.0,
-      "gap_to_public_baseline": -1657.0,
-      "submission_count": 271,
-      "hours_since_last_submission": 2.47
-    },
-    {
-      "rank": 10,
-      "score": 123272.0,
-      "gap_to_leader": 950.0,
-      "gap_to_public_baseline": -1546.0,
-      "submission_count": 13,
-      "hours_since_last_submission": 77.21
-    },
-    {
-      "rank": 11,
-      "score": 123330.0,
-      "gap_to_leader": 1008.0,
-      "gap_to_public_baseline": -1488.0,
-      "submission_count": 124,
-      "hours_since_last_submission": 6.66
-    },
-    {
-      "rank": 12,
-      "score": 123363.0,
-      "gap_to_leader": 1041.0,
-      "gap_to_public_baseline": -1455.0,
-      "submission_count": 916,
-      "hours_since_last_submission": 1.17
-    },
-    {
-      "rank": 13,
-      "score": 123457.0,
-      "gap_to_leader": 1135.0,
-      "gap_to_public_baseline": -1361.0,
-      "submission_count": 112,
-      "hours_since_last_submission": 0.08
-    },
-    {
-      "rank": 14,
-      "score": 123517.0,
-      "gap_to_leader": 1195.0,
-      "gap_to_public_baseline": -1301.0,
-      "submission_count": 193,
-      "hours_since_last_submission": 1.77
-    },
-    {
-      "rank": 15,
-      "score": 123518.0,
-      "gap_to_leader": 1196.0,
-      "gap_to_public_baseline": -1300.0,
-      "submission_count": 93,
-      "hours_since_last_submission": 3.01
-    },
-    {
-      "rank": 16,
-      "score": 123558.0,
-      "gap_to_leader": 1236.0,
-      "gap_to_public_baseline": -1260.0,
-      "submission_count": 27,
-      "hours_since_last_submission": 27.46
-    },
-    {
-      "rank": 17,
-      "score": 123572.0,
-      "gap_to_leader": 1250.0,
-      "gap_to_public_baseline": -1246.0,
-      "submission_count": 163,
-      "hours_since_last_submission": 4.38
-    },
-    {
-      "rank": 18,
-      "score": 123574.0,
-      "gap_to_leader": 1252.0,
-      "gap_to_public_baseline": -1244.0,
-      "submission_count": 5,
-      "hours_since_last_submission": 37.87
-    },
-    {
-      "rank": 19,
-      "score": 123582.0,
-      "gap_to_leader": 1260.0,
-      "gap_to_public_baseline": -1236.0,
-      "submission_count": 7,
-      "hours_since_last_submission": 106.67
-    },
-    {
-      "rank": 20,
-      "score": 123642.0,
-      "gap_to_leader": 1320.0,
-      "gap_to_public_baseline": -1176.0,
-      "submission_count": 789,
-      "hours_since_last_submission": 1.72
-    },
-    {
-      "rank": 21,
-      "score": 123694.0,
-      "gap_to_leader": 1372.0,
-      "gap_to_public_baseline": -1124.0,
-      "submission_count": 309,
-      "hours_since_last_submission": 0.9
-    },
-    {
-      "rank": 22,
-      "score": 123697.0,
-      "gap_to_leader": 1375.0,
-      "gap_to_public_baseline": -1121.0,
-      "submission_count": 280,
-      "hours_since_last_submission": 22.16
-    },
-    {
-      "rank": 23,
-      "score": 123770.0,
-      "gap_to_leader": 1448.0,
-      "gap_to_public_baseline": -1048.0,
-      "submission_count": 363,
-      "hours_since_last_submission": 149.62
-    },
-    {
-      "rank": 24,
-      "score": 123779.0,
-      "gap_to_leader": 1457.0,
-      "gap_to_public_baseline": -1039.0,
-      "submission_count": 987,
-      "hours_since_last_submission": 0.03
-    },
-    {
-      "rank": 25,
-      "score": 123788.0,
-      "gap_to_leader": 1466.0,
-      "gap_to_public_baseline": -1030.0,
-      "submission_count": 575,
-      "hours_since_last_submission": 17.4
-    },
-    {
-      "rank": 26,
-      "score": 123825.0,
-      "gap_to_leader": 1503.0,
-      "gap_to_public_baseline": -993.0,
-      "submission_count": 854,
-      "hours_since_last_submission": 0.91
-    },
-    {
-      "rank": 27,
-      "score": 123842.0,
-      "gap_to_leader": 1520.0,
-      "gap_to_public_baseline": -976.0,
-      "submission_count": 810,
-      "hours_since_last_submission": 5.58
-    },
-    {
-      "rank": 28,
-      "score": 123885.0,
-      "gap_to_leader": 1563.0,
-      "gap_to_public_baseline": -933.0,
-      "submission_count": 933,
-      "hours_since_last_submission": 0.9
-    },
-    {
-      "rank": 29,
-      "score": 123891.0,
-      "gap_to_leader": 1569.0,
-      "gap_to_public_baseline": -927.0,
-      "submission_count": 24,
-      "hours_since_last_submission": 1.71
-    },
-    {
-      "rank": 30,
-      "score": 123900.0,
-      "gap_to_leader": 1578.0,
-      "gap_to_public_baseline": -918.0,
-      "submission_count": 8,
-      "hours_since_last_submission": 23.96
-    },
-    {
-      "rank": 31,
-      "score": 123929.0,
-      "gap_to_leader": 1607.0,
-      "gap_to_public_baseline": -889.0,
-      "submission_count": 634,
-      "hours_since_last_submission": 0.38
-    },
-    {
-      "rank": 32,
-      "score": 123931.0,
-      "gap_to_leader": 1609.0,
-      "gap_to_public_baseline": -887.0,
-      "submission_count": 99,
-      "hours_since_last_submission": 3.67
-    },
-    {
-      "rank": 33,
-      "score": 123936.0,
-      "gap_to_leader": 1614.0,
-      "gap_to_public_baseline": -882.0,
-      "submission_count": 29,
-      "hours_since_last_submission": 53.07
-    },
-    {
-      "rank": 34,
-      "score": 123984.0,
-      "gap_to_leader": 1662.0,
-      "gap_to_public_baseline": -834.0,
-      "submission_count": 365,
-      "hours_since_last_submission": 168.41
-    },
-    {
-      "rank": 35,
-      "score": 124063.0,
-      "gap_to_leader": 1741.0,
-      "gap_to_public_baseline": -755.0,
-      "submission_count": 140,
-      "hours_since_last_submission": 1.56
-    },
-    {
-      "rank": 36,
-      "score": 124066.0,
-      "gap_to_leader": 1744.0,
-      "gap_to_public_baseline": -752.0,
-      "submission_count": 10,
-      "hours_since_last_submission": 25.44
-    },
-    {
-      "rank": 37,
-      "score": 124069.0,
-      "gap_to_leader": 1747.0,
-      "gap_to_public_baseline": -749.0,
-      "submission_count": 112,
-      "hours_since_last_submission": 13.03
-    },
-    {
-      "rank": 38,
-      "score": 124084.0,
-      "gap_to_leader": 1762.0,
-      "gap_to_public_baseline": -734.0,
-      "submission_count": 24,
-      "hours_since_last_submission": 20.81
-    },
-    {
-      "rank": 39,
-      "score": 124096.0,
-      "gap_to_leader": 1774.0,
-      "gap_to_public_baseline": -722.0,
-      "submission_count": 75,
-      "hours_since_last_submission": 3.03
-    },
-    {
-      "rank": 40,
-      "score": 124110.0,
-      "gap_to_leader": 1788.0,
-      "gap_to_public_baseline": -708.0,
-      "submission_count": 260,
-      "hours_since_last_submission": 38.82
-    },
-    {
-      "rank": 41,
-      "score": 124134.0,
-      "gap_to_leader": 1812.0,
-      "gap_to_public_baseline": -684.0,
-      "submission_count": 423,
-      "hours_since_last_submission": 0.06
-    },
-    {
-      "rank": 42,
-      "score": 124168.0,
-      "gap_to_leader": 1846.0,
-      "gap_to_public_baseline": -650.0,
-      "submission_count": 130,
-      "hours_since_last_submission": 45.02
-    },
-    {
-      "rank": 43,
-      "score": 124201.0,
-      "gap_to_leader": 1879.0,
-      "gap_to_public_baseline": -617.0,
-      "submission_count": 31,
-      "hours_since_last_submission": 25.36
-    },
-    {
-      "rank": 44,
-      "score": 124214.0,
-      "gap_to_leader": 1892.0,
-      "gap_to_public_baseline": -604.0,
-      "submission_count": 1,
-      "hours_since_last_submission": 72.4
-    },
-    {
-      "rank": 45,
-      "score": 124237.0,
-      "gap_to_leader": 1915.0,
-      "gap_to_public_baseline": -581.0,
-      "submission_count": 2,
-      "hours_since_last_submission": 47.47
-    },
-    {
-      "rank": 46,
-      "score": 124275.0,
-      "gap_to_leader": 1953.0,
-      "gap_to_public_baseline": -543.0,
-      "submission_count": 56,
-      "hours_since_last_submission": 131.49
-    },
-    {
-      "rank": 47,
-      "score": 124342.0,
-      "gap_to_leader": 2020.0,
-      "gap_to_public_baseline": -476.0,
-      "submission_count": 920,
-      "hours_since_last_submission": 1.45
-    },
-    {
-      "rank": 48,
-      "score": 124359.0,
-      "gap_to_leader": 2037.0,
-      "gap_to_public_baseline": -459.0,
-      "submission_count": 6,
-      "hours_since_last_submission": 24.44
-    },
-    {
-      "rank": 49,
-      "score": 124367.0,
-      "gap_to_leader": 2045.0,
-      "gap_to_public_baseline": -451.0,
-      "submission_count": 569,
-      "hours_since_last_submission": 0.59
-    },
-    {
-      "rank": 50,
-      "score": 124373.0,
-      "gap_to_leader": 2051.0,
-      "gap_to_public_baseline": -445.0,
-      "submission_count": 418,
-      "hours_since_last_submission": 12.04
-    },
-    {
-      "rank": 51,
-      "score": 124386.0,
-      "gap_to_leader": 2064.0,
-      "gap_to_public_baseline": -432.0,
-      "submission_count": 94,
-      "hours_since_last_submission": 3.14
-    },
-    {
-      "rank": 52,
-      "score": 124395.0,
-      "gap_to_leader": 2073.0,
-      "gap_to_public_baseline": -423.0,
-      "submission_count": 550,
-      "hours_since_last_submission": 64.64
-    },
-    {
-      "rank": 53,
-      "score": 124396.0,
-      "gap_to_leader": 2074.0,
-      "gap_to_public_baseline": -422.0,
-      "submission_count": 37,
-      "hours_since_last_submission": 11.8
-    },
-    {
-      "rank": 54,
-      "score": 124398.0,
-      "gap_to_leader": 2076.0,
-      "gap_to_public_baseline": -420.0,
-      "submission_count": 3,
+      "gap_to_public_baseline": -3696.0,
+      "submission_count": 18,
       "hours_since_last_submission": 0.36
     },
     {
-      "rank": 55,
-      "score": 124400.0,
-      "gap_to_leader": 2078.0,
-      "gap_to_public_baseline": -418.0,
-      "submission_count": 155,
-      "hours_since_last_submission": 0.47
-    },
-    {
-      "rank": 56,
-      "score": 124402.0,
-      "gap_to_leader": 2080.0,
-      "gap_to_public_baseline": -416.0,
-      "submission_count": 567,
-      "hours_since_last_submission": 2.06
-    },
-    {
-      "rank": 57,
-      "score": 124402.0,
-      "gap_to_leader": 2080.0,
-      "gap_to_public_baseline": -416.0,
-      "submission_count": 289,
-      "hours_since_last_submission": 0.06
-    },
-    {
-      "rank": 58,
-      "score": 124417.0,
-      "gap_to_leader": 2095.0,
-      "gap_to_public_baseline": -401.0,
-      "submission_count": 68,
-      "hours_since_last_submission": 86.08
-    },
-    {
-      "rank": 59,
-      "score": 124418.0,
-      "gap_to_leader": 2096.0,
-      "gap_to_public_baseline": -400.0,
-      "submission_count": 199,
-      "hours_since_last_submission": 5.18
-    },
-    {
-      "rank": 60,
-      "score": 124446.0,
-      "gap_to_leader": 2124.0,
-      "gap_to_public_baseline": -372.0,
-      "submission_count": 84,
-      "hours_since_last_submission": 1.95
-    },
-    {
-      "rank": 61,
-      "score": 124449.0,
-      "gap_to_leader": 2127.0,
-      "gap_to_public_baseline": -369.0,
-      "submission_count": 265,
-      "hours_since_last_submission": 1.36
-    },
-    {
-      "rank": 62,
-      "score": 124461.0,
-      "gap_to_leader": 2139.0,
-      "gap_to_public_baseline": -357.0,
-      "submission_count": 36,
-      "hours_since_last_submission": 1.87
-    },
-    {
-      "rank": 63,
-      "score": 124499.0,
-      "gap_to_leader": 2177.0,
-      "gap_to_public_baseline": -319.0,
-      "submission_count": 64,
-      "hours_since_last_submission": 2.75
-    },
-    {
-      "rank": 64,
-      "score": 124507.0,
-      "gap_to_leader": 2185.0,
-      "gap_to_public_baseline": -311.0,
-      "submission_count": 11,
-      "hours_since_last_submission": 16.31
-    },
-    {
-      "rank": 65,
-      "score": 124510.0,
-      "gap_to_leader": 2188.0,
-      "gap_to_public_baseline": -308.0,
-      "submission_count": 22,
-      "hours_since_last_submission": 251.15
-    },
-    {
-      "rank": 66,
-      "score": 124511.0,
-      "gap_to_leader": 2189.0,
-      "gap_to_public_baseline": -307.0,
-      "submission_count": 44,
-      "hours_since_last_submission": 3.96
-    },
-    {
-      "rank": 67,
-      "score": 124514.0,
-      "gap_to_leader": 2192.0,
-      "gap_to_public_baseline": -304.0,
-      "submission_count": 35,
-      "hours_since_last_submission": 13.05
-    },
-    {
-      "rank": 68,
-      "score": 124516.0,
-      "gap_to_leader": 2194.0,
-      "gap_to_public_baseline": -302.0,
-      "submission_count": 362,
-      "hours_since_last_submission": 5.19
-    },
-    {
-      "rank": 69,
-      "score": 124523.0,
-      "gap_to_leader": 2201.0,
-      "gap_to_public_baseline": -295.0,
-      "submission_count": 628,
-      "hours_since_last_submission": 1.07
-    },
-    {
-      "rank": 70,
-      "score": 124524.0,
-      "gap_to_leader": 2202.0,
-      "gap_to_public_baseline": -294.0,
-      "submission_count": 416,
-      "hours_since_last_submission": 0.47
-    },
-    {
-      "rank": 71,
-      "score": 124527.0,
-      "gap_to_leader": 2205.0,
-      "gap_to_public_baseline": -291.0,
-      "submission_count": 24,
-      "hours_since_last_submission": 4.81
-    },
-    {
-      "rank": 72,
-      "score": 124529.0,
-      "gap_to_leader": 2207.0,
-      "gap_to_public_baseline": -289.0,
-      "submission_count": 278,
-      "hours_since_last_submission": 1.14
-    },
-    {
-      "rank": 73,
-      "score": 124531.0,
-      "gap_to_leader": 2209.0,
-      "gap_to_public_baseline": -287.0,
-      "submission_count": 1119,
-      "hours_since_last_submission": 3.3
-    },
-    {
-      "rank": 74,
-      "score": 124541.0,
-      "gap_to_leader": 2219.0,
-      "gap_to_public_baseline": -277.0,
-      "submission_count": 177,
-      "hours_since_last_submission": 4.49
-    },
-    {
-      "rank": 75,
-      "score": 124552.0,
-      "gap_to_leader": 2230.0,
-      "gap_to_public_baseline": -266.0,
-      "submission_count": 119,
-      "hours_since_last_submission": 5.08
-    },
-    {
-      "rank": 76,
-      "score": 124557.0,
-      "gap_to_leader": 2235.0,
-      "gap_to_public_baseline": -261.0,
-      "submission_count": 676,
-      "hours_since_last_submission": 0.79
-    },
-    {
-      "rank": 77,
-      "score": 124567.0,
-      "gap_to_leader": 2245.0,
-      "gap_to_public_baseline": -251.0,
-      "submission_count": 302,
-      "hours_since_last_submission": 3.75
-    },
-    {
-      "rank": 78,
-      "score": 124568.0,
-      "gap_to_leader": 2246.0,
-      "gap_to_public_baseline": -250.0,
-      "submission_count": 140,
-      "hours_since_last_submission": 2.97
-    },
-    {
-      "rank": 79,
-      "score": 124573.0,
-      "gap_to_leader": 2251.0,
-      "gap_to_public_baseline": -245.0,
-      "submission_count": 56,
-      "hours_since_last_submission": 6.83
-    },
-    {
-      "rank": 80,
-      "score": 124573.0,
-      "gap_to_leader": 2251.0,
-      "gap_to_public_baseline": -245.0,
-      "submission_count": 1384,
-      "hours_since_last_submission": 2.52
-    },
-    {
-      "rank": 81,
-      "score": 124573.0,
-      "gap_to_leader": 2251.0,
-      "gap_to_public_baseline": -245.0,
-      "submission_count": 92,
-      "hours_since_last_submission": 0.84
-    },
-    {
-      "rank": 82,
-      "score": 124579.0,
-      "gap_to_leader": 2257.0,
-      "gap_to_public_baseline": -239.0,
-      "submission_count": 181,
-      "hours_since_last_submission": 99.08
-    },
-    {
-      "rank": 83,
-      "score": 124596.0,
-      "gap_to_leader": 2274.0,
-      "gap_to_public_baseline": -222.0,
-      "submission_count": 82,
-      "hours_since_last_submission": 0.11
-    },
-    {
-      "rank": 84,
-      "score": 124600.0,
-      "gap_to_leader": 2278.0,
-      "gap_to_public_baseline": -218.0,
-      "submission_count": 3,
-      "hours_since_last_submission": 9.66
-    },
-    {
-      "rank": 85,
-      "score": 124600.0,
-      "gap_to_leader": 2278.0,
-      "gap_to_public_baseline": -218.0,
-      "submission_count": 354,
-      "hours_since_last_submission": 5.58
-    },
-    {
-      "rank": 86,
-      "score": 124600.0,
-      "gap_to_leader": 2278.0,
-      "gap_to_public_baseline": -218.0,
-      "submission_count": 303,
-      "hours_since_last_submission": 2.23
-    },
-    {
-      "rank": 87,
-      "score": 124604.0,
-      "gap_to_leader": 2282.0,
-      "gap_to_public_baseline": -214.0,
-      "submission_count": 153,
-      "hours_since_last_submission": 1.9
-    },
-    {
-      "rank": 88,
-      "score": 124606.0,
-      "gap_to_leader": 2284.0,
-      "gap_to_public_baseline": -212.0,
-      "submission_count": 27,
-      "hours_since_last_submission": 0.17
-    },
-    {
-      "rank": 89,
-      "score": 124610.0,
-      "gap_to_leader": 2288.0,
-      "gap_to_public_baseline": -208.0,
-      "submission_count": 463,
-      "hours_since_last_submission": 1.14
-    },
-    {
-      "rank": 90,
-      "score": 124612.0,
-      "gap_to_leader": 2290.0,
-      "gap_to_public_baseline": -206.0,
-      "submission_count": 139,
-      "hours_since_last_submission": 0.1
-    },
-    {
-      "rank": 91,
-      "score": 124620.0,
-      "gap_to_leader": 2298.0,
-      "gap_to_public_baseline": -198.0,
-      "submission_count": 228,
-      "hours_since_last_submission": 2.09
-    },
-    {
-      "rank": 92,
-      "score": 124621.0,
-      "gap_to_leader": 2299.0,
-      "gap_to_public_baseline": -197.0,
-      "submission_count": 454,
-      "hours_since_last_submission": 2.37
-    },
-    {
-      "rank": 93,
-      "score": 124622.0,
-      "gap_to_leader": 2300.0,
-      "gap_to_public_baseline": -196.0,
-      "submission_count": 839,
-      "hours_since_last_submission": 0.03
-    },
-    {
-      "rank": 94,
-      "score": 124629.0,
-      "gap_to_leader": 2307.0,
-      "gap_to_public_baseline": -189.0,
-      "submission_count": 408,
-      "hours_since_last_submission": 0.22
-    },
-    {
-      "rank": 95,
-      "score": 124632.0,
-      "gap_to_leader": 2310.0,
-      "gap_to_public_baseline": -186.0,
-      "submission_count": 190,
-      "hours_since_last_submission": 137.6
-    },
-    {
-      "rank": 96,
-      "score": 124639.0,
-      "gap_to_leader": 2317.0,
-      "gap_to_public_baseline": -179.0,
-      "submission_count": 132,
-      "hours_since_last_submission": 5.35
-    },
-    {
-      "rank": 97,
-      "score": 124640.0,
-      "gap_to_leader": 2318.0,
-      "gap_to_public_baseline": -178.0,
-      "submission_count": 17,
-      "hours_since_last_submission": 17.73
-    },
-    {
-      "rank": 98,
-      "score": 124641.0,
-      "gap_to_leader": 2319.0,
-      "gap_to_public_baseline": -177.0,
-      "submission_count": 257,
-      "hours_since_last_submission": 5.04
-    },
-    {
-      "rank": 99,
-      "score": 124644.0,
-      "gap_to_leader": 2322.0,
-      "gap_to_public_baseline": -174.0,
-      "submission_count": 996,
-      "hours_since_last_submission": 0.06
-    },
-    {
-      "rank": 100,
-      "score": 124647.0,
-      "gap_to_leader": 2325.0,
-      "gap_to_public_baseline": -171.0,
-      "submission_count": 665,
-      "hours_since_last_submission": 4.63
-    },
-    {
-      "rank": 105,
-      "score": 124665.0,
-      "gap_to_leader": 2343.0,
-      "gap_to_public_baseline": -153.0,
-      "submission_count": 243,
-      "hours_since_last_submission": 4.69
-    },
-    {
-      "rank": 110,
-      "score": 124685.0,
-      "gap_to_leader": 2363.0,
-      "gap_to_public_baseline": -133.0,
-      "submission_count": 20,
-      "hours_since_last_submission": 8.6
-    },
-    {
-      "rank": 115,
-      "score": 124693.0,
-      "gap_to_leader": 2371.0,
-      "gap_to_public_baseline": -125.0,
-      "submission_count": 321,
-      "hours_since_last_submission": 2.38
-    },
-    {
-      "rank": 120,
-      "score": 124709.0,
-      "gap_to_leader": 2387.0,
-      "gap_to_public_baseline": -109.0,
-      "submission_count": 338,
-      "hours_since_last_submission": 1.34
-    },
-    {
-      "rank": 125,
-      "score": 124714.0,
-      "gap_to_leader": 2392.0,
-      "gap_to_public_baseline": -104.0,
-      "submission_count": 113,
-      "hours_since_last_submission": 4.29
-    },
-    {
-      "rank": 130,
-      "score": 124724.0,
-      "gap_to_leader": 2402.0,
-      "gap_to_public_baseline": -94.0,
-      "submission_count": 167,
-      "hours_since_last_submission": 1.61
-    },
-    {
-      "rank": 135,
-      "score": 124730.0,
-      "gap_to_leader": 2408.0,
-      "gap_to_public_baseline": -88.0,
-      "submission_count": 213,
-      "hours_since_last_submission": 1.68
-    },
-    {
-      "rank": 140,
-      "score": 124735.0,
-      "gap_to_leader": 2413.0,
-      "gap_to_public_baseline": -83.0,
-      "submission_count": 456,
-      "hours_since_last_submission": 13.02
-    },
-    {
-      "rank": 145,
-      "score": 124743.0,
-      "gap_to_leader": 2421.0,
-      "gap_to_public_baseline": -75.0,
-      "submission_count": 2095,
-      "hours_since_last_submission": 0.58
-    },
-    {
-      "rank": 150,
-      "score": 124749.0,
-      "gap_to_leader": 2427.0,
-      "gap_to_public_baseline": -69.0,
-      "submission_count": 779,
-      "hours_since_last_submission": 1.12
-    },
-    {
-      "rank": 155,
-      "score": 124754.0,
-      "gap_to_leader": 2432.0,
-      "gap_to_public_baseline": -64.0,
-      "submission_count": 30,
-      "hours_since_last_submission": 0.27
-    },
-    {
-      "rank": 160,
-      "score": 124759.0,
-      "gap_to_leader": 2437.0,
-      "gap_to_public_baseline": -59.0,
-      "submission_count": 264,
-      "hours_since_last_submission": 2.39
-    },
-    {
-      "rank": 165,
-      "score": 124764.0,
-      "gap_to_leader": 2442.0,
-      "gap_to_public_baseline": -54.0,
-      "submission_count": 38,
-      "hours_since_last_submission": 17.36
-    },
-    {
-      "rank": 170,
-      "score": 124765.0,
-      "gap_to_leader": 2443.0,
-      "gap_to_public_baseline": -53.0,
-      "submission_count": 155,
-      "hours_since_last_submission": 0.91
-    },
-    {
-      "rank": 175,
-      "score": 124769.0,
-      "gap_to_leader": 2447.0,
-      "gap_to_public_baseline": -49.0,
-      "submission_count": 133,
-      "hours_since_last_submission": 2.3
-    },
-    {
-      "rank": 180,
-      "score": 124771.0,
-      "gap_to_leader": 2449.0,
-      "gap_to_public_baseline": -47.0,
-      "submission_count": 315,
-      "hours_since_last_submission": 0.08
-    },
-    {
-      "rank": 185,
-      "score": 124775.0,
-      "gap_to_leader": 2453.0,
-      "gap_to_public_baseline": -43.0,
-      "submission_count": 33,
-      "hours_since_last_submission": 3.18
-    },
-    {
-      "rank": 190,
-      "score": 124777.0,
-      "gap_to_leader": 2455.0,
-      "gap_to_public_baseline": -41.0,
-      "submission_count": 153,
-      "hours_since_last_submission": 1.09
-    },
-    {
-      "rank": 195,
-      "score": 124779.0,
-      "gap_to_leader": 2457.0,
-      "gap_to_public_baseline": -39.0,
+      "rank": 2,
+      "score": 121778.0,
+      "gap_to_leader": 978.0,
+      "gap_to_public_baseline": -2718.0,
+      "submission_count": 122,
+      "hours_since_last_submission": 9.07
+    },
+    {
+      "rank": 3,
+      "score": 121897.0,
+      "gap_to_leader": 1097.0,
+      "gap_to_public_baseline": -2599.0,
       "submission_count": 135,
-      "hours_since_last_submission": 0.87
+      "hours_since_last_submission": 10.01
     },
     {
-      "rank": 200,
-      "score": 124781.0,
-      "gap_to_leader": 2459.0,
-      "gap_to_public_baseline": -37.0,
-      "submission_count": 621,
-      "hours_since_last_submission": 2.53
+      "rank": 4,
+      "score": 122039.0,
+      "gap_to_leader": 1239.0,
+      "gap_to_public_baseline": -2457.0,
+      "submission_count": 53,
+      "hours_since_last_submission": 17.76
     },
     {
-      "rank": 205,
-      "score": 124783.0,
-      "gap_to_leader": 2461.0,
-      "gap_to_public_baseline": -35.0,
-      "submission_count": 104,
-      "hours_since_last_submission": 2.1
+      "rank": 5,
+      "score": 122425.0,
+      "gap_to_leader": 1625.0,
+      "gap_to_public_baseline": -2071.0,
+      "submission_count": 734,
+      "hours_since_last_submission": 76.72
     },
     {
-      "rank": 210,
-      "score": 124789.0,
-      "gap_to_leader": 2467.0,
-      "gap_to_public_baseline": -29.0,
-      "submission_count": 171,
-      "hours_since_last_submission": 2.22
+      "rank": 6,
+      "score": 122586.0,
+      "gap_to_leader": 1786.0,
+      "gap_to_public_baseline": -1910.0,
+      "submission_count": 235,
+      "hours_since_last_submission": 164.56
     },
     {
-      "rank": 215,
-      "score": 124791.0,
-      "gap_to_leader": 2469.0,
-      "gap_to_public_baseline": -27.0,
-      "submission_count": 54,
-      "hours_since_last_submission": 7.99
+      "rank": 7,
+      "score": 122625.0,
+      "gap_to_leader": 1825.0,
+      "gap_to_public_baseline": -1871.0,
+      "submission_count": 259,
+      "hours_since_last_submission": 17.75
     },
     {
-      "rank": 220,
-      "score": 124792.0,
-      "gap_to_leader": 2470.0,
-      "gap_to_public_baseline": -26.0,
-      "submission_count": 55,
-      "hours_since_last_submission": 5.14
+      "rank": 8,
+      "score": 122723.0,
+      "gap_to_leader": 1923.0,
+      "gap_to_public_baseline": -1773.0,
+      "submission_count": 337,
+      "hours_since_last_submission": 14.4
     },
     {
-      "rank": 225,
-      "score": 124793.0,
-      "gap_to_leader": 2471.0,
-      "gap_to_public_baseline": -25.0,
-      "submission_count": 328,
-      "hours_since_last_submission": 2.41
+      "rank": 9,
+      "score": 122729.0,
+      "gap_to_leader": 1929.0,
+      "gap_to_public_baseline": -1767.0,
+      "submission_count": 1072,
+      "hours_since_last_submission": 0.3
     },
     {
-      "rank": 230,
-      "score": 124796.0,
-      "gap_to_leader": 2474.0,
-      "gap_to_public_baseline": -22.0,
-      "submission_count": 303,
-      "hours_since_last_submission": 1.46
+      "rank": 10,
+      "score": 122839.0,
+      "gap_to_leader": 2039.0,
+      "gap_to_public_baseline": -1657.0,
+      "submission_count": 305,
+      "hours_since_last_submission": 1.44
     },
     {
-      "rank": 235,
-      "score": 124798.0,
-      "gap_to_leader": 2476.0,
-      "gap_to_public_baseline": -20.0,
-      "submission_count": 8,
-      "hours_since_last_submission": 27.99
+      "rank": 11,
+      "score": 122978.0,
+      "gap_to_leader": 2178.0,
+      "gap_to_public_baseline": -1518.0,
+      "submission_count": 330,
+      "hours_since_last_submission": 92.9
     },
     {
-      "rank": 240,
-      "score": 124799.0,
-      "gap_to_leader": 2477.0,
-      "gap_to_public_baseline": -19.0,
-      "submission_count": 236,
-      "hours_since_last_submission": 5.18
+      "rank": 12,
+      "score": 122985.0,
+      "gap_to_leader": 2185.0,
+      "gap_to_public_baseline": -1511.0,
+      "submission_count": 138,
+      "hours_since_last_submission": 2.21
     },
     {
-      "rank": 245,
-      "score": 124800.0,
-      "gap_to_leader": 2478.0,
-      "gap_to_public_baseline": -18.0,
-      "submission_count": 186,
-      "hours_since_last_submission": 2.29
-    },
-    {
-      "rank": 250,
-      "score": 124801.0,
-      "gap_to_leader": 2479.0,
-      "gap_to_public_baseline": -17.0,
-      "submission_count": 50,
-      "hours_since_last_submission": 4.41
-    },
-    {
-      "rank": 255,
-      "score": 124802.0,
-      "gap_to_leader": 2480.0,
-      "gap_to_public_baseline": -16.0,
-      "submission_count": 43,
-      "hours_since_last_submission": 0.44
-    },
-    {
-      "rank": 260,
-      "score": 124805.0,
-      "gap_to_leader": 2483.0,
-      "gap_to_public_baseline": -13.0,
-      "submission_count": 246,
-      "hours_since_last_submission": 11.19
-    },
-    {
-      "rank": 265,
-      "score": 124806.0,
-      "gap_to_leader": 2484.0,
-      "gap_to_public_baseline": -12.0,
-      "submission_count": 118,
-      "hours_since_last_submission": 6.67
-    },
-    {
-      "rank": 270,
-      "score": 124806.0,
-      "gap_to_leader": 2484.0,
-      "gap_to_public_baseline": -12.0,
-      "submission_count": 130,
+      "rank": 13,
+      "score": 123085.0,
+      "gap_to_leader": 2285.0,
+      "gap_to_public_baseline": -1411.0,
+      "submission_count": 1056,
       "hours_since_last_submission": 0.28
     },
     {
-      "rank": 275,
-      "score": 124807.0,
-      "gap_to_leader": 2485.0,
-      "gap_to_public_baseline": -11.0,
-      "submission_count": 150,
-      "hours_since_last_submission": 1.27
+      "rank": 14,
+      "score": 123160.0,
+      "gap_to_leader": 2360.0,
+      "gap_to_public_baseline": -1336.0,
+      "submission_count": 588,
+      "hours_since_last_submission": 10.31
     },
     {
-      "rank": 280,
-      "score": 124808.0,
-      "gap_to_leader": 2486.0,
-      "gap_to_public_baseline": -10.0,
-      "submission_count": 56,
-      "hours_since_last_submission": 2.24
+      "rank": 15,
+      "score": 123177.0,
+      "gap_to_leader": 2377.0,
+      "gap_to_public_baseline": -1319.0,
+      "submission_count": 159,
+      "hours_since_last_submission": 0.86
     },
     {
-      "rank": 285,
-      "score": 124808.0,
-      "gap_to_leader": 2486.0,
-      "gap_to_public_baseline": -10.0,
-      "submission_count": 75,
-      "hours_since_last_submission": 1.45
-    },
-    {
-      "rank": 290,
-      "score": 124809.0,
-      "gap_to_leader": 2487.0,
-      "gap_to_public_baseline": -9.0,
-      "submission_count": 13,
-      "hours_since_last_submission": 4.92
-    },
-    {
-      "rank": 295,
-      "score": 124809.0,
-      "gap_to_leader": 2487.0,
-      "gap_to_public_baseline": -9.0,
-      "submission_count": 574,
-      "hours_since_last_submission": 2.42
-    },
-    {
-      "rank": 300,
-      "score": 124810.0,
-      "gap_to_leader": 2488.0,
-      "gap_to_public_baseline": -8.0,
-      "submission_count": 282,
-      "hours_since_last_submission": 2.38
-    },
-    {
-      "rank": 305,
-      "score": 124810.0,
-      "gap_to_leader": 2488.0,
-      "gap_to_public_baseline": -8.0,
-      "submission_count": 141,
-      "hours_since_last_submission": 0.5
-    },
-    {
-      "rank": 310,
-      "score": 124811.0,
-      "gap_to_leader": 2489.0,
-      "gap_to_public_baseline": -7.0,
-      "submission_count": 133,
-      "hours_since_last_submission": 2.32
-    },
-    {
-      "rank": 315,
-      "score": 124811.0,
-      "gap_to_leader": 2489.0,
-      "gap_to_public_baseline": -7.0,
-      "submission_count": 35,
-      "hours_since_last_submission": 1.37
-    },
-    {
-      "rank": 320,
-      "score": 124812.0,
-      "gap_to_leader": 2490.0,
-      "gap_to_public_baseline": -6.0,
-      "submission_count": 30,
-      "hours_since_last_submission": 1.87
-    },
-    {
-      "rank": 325,
-      "score": 124813.0,
-      "gap_to_leader": 2491.0,
-      "gap_to_public_baseline": -5.0,
-      "submission_count": 49,
-      "hours_since_last_submission": 6.03
-    },
-    {
-      "rank": 330,
-      "score": 124813.0,
-      "gap_to_leader": 2491.0,
-      "gap_to_public_baseline": -5.0,
-      "submission_count": 286,
-      "hours_since_last_submission": 1.9
-    },
-    {
-      "rank": 335,
-      "score": 124814.0,
-      "gap_to_leader": 2492.0,
-      "gap_to_public_baseline": -4.0,
-      "submission_count": 188,
-      "hours_since_last_submission": 3.86
-    },
-    {
-      "rank": 340,
-      "score": 124814.0,
-      "gap_to_leader": 2492.0,
-      "gap_to_public_baseline": -4.0,
-      "submission_count": 65,
-      "hours_since_last_submission": 1.92
-    },
-    {
-      "rank": 345,
-      "score": 124814.0,
-      "gap_to_leader": 2492.0,
-      "gap_to_public_baseline": -4.0,
-      "submission_count": 276,
-      "hours_since_last_submission": 0.84
-    },
-    {
-      "rank": 350,
-      "score": 124815.0,
-      "gap_to_leader": 2493.0,
-      "gap_to_public_baseline": -3.0,
-      "submission_count": 187,
-      "hours_since_last_submission": 7.38
-    },
-    {
-      "rank": 355,
-      "score": 124815.0,
-      "gap_to_leader": 2493.0,
-      "gap_to_public_baseline": -3.0,
-      "submission_count": 253,
-      "hours_since_last_submission": 2.07
-    },
-    {
-      "rank": 360,
-      "score": 124816.0,
-      "gap_to_leader": 2494.0,
-      "gap_to_public_baseline": -2.0,
-      "submission_count": 45,
-      "hours_since_last_submission": 2.47
-    },
-    {
-      "rank": 365,
-      "score": 124816.0,
-      "gap_to_leader": 2494.0,
-      "gap_to_public_baseline": -2.0,
-      "submission_count": 35,
-      "hours_since_last_submission": 1.97
-    },
-    {
-      "rank": 370,
-      "score": 124816.0,
-      "gap_to_leader": 2494.0,
-      "gap_to_public_baseline": -2.0,
-      "submission_count": 9,
-      "hours_since_last_submission": 1.14
-    },
-    {
-      "rank": 375,
-      "score": 124817.0,
-      "gap_to_leader": 2495.0,
-      "gap_to_public_baseline": -1.0,
-      "submission_count": 429,
-      "hours_since_last_submission": 5.27
-    },
-    {
-      "rank": 380,
-      "score": 124817.0,
-      "gap_to_leader": 2495.0,
-      "gap_to_public_baseline": -1.0,
-      "submission_count": 59,
-      "hours_since_last_submission": 2.59
-    },
-    {
-      "rank": 385,
-      "score": 124817.0,
-      "gap_to_leader": 2495.0,
-      "gap_to_public_baseline": -1.0,
-      "submission_count": 547,
-      "hours_since_last_submission": 2.41
-    },
-    {
-      "rank": 390,
-      "score": 124817.0,
-      "gap_to_leader": 2495.0,
-      "gap_to_public_baseline": -1.0,
-      "submission_count": 230,
-      "hours_since_last_submission": 1.94
-    },
-    {
-      "rank": 395,
-      "score": 124817.0,
-      "gap_to_leader": 2495.0,
-      "gap_to_public_baseline": -1.0,
-      "submission_count": 80,
-      "hours_since_last_submission": 1.21
-    },
-    {
-      "rank": 400,
-      "score": 124817.0,
-      "gap_to_leader": 2495.0,
-      "gap_to_public_baseline": -1.0,
-      "submission_count": 90,
-      "hours_since_last_submission": 0.67
-    },
-    {
-      "rank": 405,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 7,
-      "hours_since_last_submission": 5.37
-    },
-    {
-      "rank": 410,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 4,
-      "hours_since_last_submission": 4.7
-    },
-    {
-      "rank": 415,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 847,
-      "hours_since_last_submission": 2.62
-    },
-    {
-      "rank": 420,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 1271,
-      "hours_since_last_submission": 2.6
-    },
-    {
-      "rank": 425,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 345,
-      "hours_since_last_submission": 2.58
-    },
-    {
-      "rank": 430,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 593,
-      "hours_since_last_submission": 2.57
-    },
-    {
-      "rank": 435,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 548,
-      "hours_since_last_submission": 2.55
-    },
-    {
-      "rank": 440,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 210,
-      "hours_since_last_submission": 2.53
-    },
-    {
-      "rank": 445,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 1314,
-      "hours_since_last_submission": 2.03
-    },
-    {
-      "rank": 450,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
+      "rank": 16,
+      "score": 123191.0,
+      "gap_to_leader": 2391.0,
+      "gap_to_public_baseline": -1305.0,
       "submission_count": 32,
-      "hours_since_last_submission": 0.02
+      "hours_since_last_submission": 3.64
     },
     {
-      "rank": 455,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 27,
-      "hours_since_last_submission": 2.49
+      "rank": 17,
+      "score": 123251.0,
+      "gap_to_leader": 2451.0,
+      "gap_to_public_baseline": -1245.0,
+      "submission_count": 896,
+      "hours_since_last_submission": 0.64
     },
     {
-      "rank": 460,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 12,
-      "hours_since_last_submission": 2.47
+      "rank": 18,
+      "score": 123272.0,
+      "gap_to_leader": 2472.0,
+      "gap_to_public_baseline": -1224.0,
+      "submission_count": 13,
+      "hours_since_last_submission": 147.21
     },
     {
-      "rank": 465,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 84,
-      "hours_since_last_submission": 2.46
+      "rank": 19,
+      "score": 123273.0,
+      "gap_to_leader": 2473.0,
+      "gap_to_public_baseline": -1223.0,
+      "submission_count": 212,
+      "hours_since_last_submission": 8.32
     },
     {
-      "rank": 470,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 659,
+      "rank": 20,
+      "score": 123313.0,
+      "gap_to_leader": 2513.0,
+      "gap_to_public_baseline": -1183.0,
+      "submission_count": 941,
+      "hours_since_last_submission": 1.16
+    },
+    {
+      "rank": 21,
+      "score": 123339.0,
+      "gap_to_leader": 2539.0,
+      "gap_to_public_baseline": -1157.0,
+      "submission_count": 168,
+      "hours_since_last_submission": 12.66
+    },
+    {
+      "rank": 22,
+      "score": 123356.0,
+      "gap_to_leader": 2556.0,
+      "gap_to_public_baseline": -1140.0,
+      "submission_count": 341,
+      "hours_since_last_submission": 12.66
+    },
+    {
+      "rank": 23,
+      "score": 123376.0,
+      "gap_to_leader": 2576.0,
+      "gap_to_public_baseline": -1120.0,
+      "submission_count": 106,
+      "hours_since_last_submission": 1.01
+    },
+    {
+      "rank": 24,
+      "score": 123412.0,
+      "gap_to_leader": 2612.0,
+      "gap_to_public_baseline": -1084.0,
+      "submission_count": 8,
       "hours_since_last_submission": 2.43
     },
     {
-      "rank": 475,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 100,
-      "hours_since_last_submission": 2.41
+      "rank": 25,
+      "score": 123444.0,
+      "gap_to_leader": 2644.0,
+      "gap_to_public_baseline": -1052.0,
+      "submission_count": 121,
+      "hours_since_last_submission": 3.25
     },
     {
-      "rank": 480,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 36,
-      "hours_since_last_submission": 2.39
+      "rank": 26,
+      "score": 123498.0,
+      "gap_to_leader": 2698.0,
+      "gap_to_public_baseline": -998.0,
+      "submission_count": 12,
+      "hours_since_last_submission": 11.87
     },
     {
-      "rank": 485,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 34,
-      "hours_since_last_submission": 2.36
+      "rank": 27,
+      "score": 123518.0,
+      "gap_to_leader": 2718.0,
+      "gap_to_public_baseline": -978.0,
+      "submission_count": 147,
+      "hours_since_last_submission": 0.4
     },
     {
-      "rank": 490,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
-      "gap_to_public_baseline": 0.0,
-      "submission_count": 39,
+      "rank": 28,
+      "score": 123543.0,
+      "gap_to_leader": 2743.0,
+      "gap_to_public_baseline": -953.0,
+      "submission_count": 38,
+      "hours_since_last_submission": 9.71
+    },
+    {
+      "rank": 29,
+      "score": 123560.0,
+      "gap_to_leader": 2760.0,
+      "gap_to_public_baseline": -936.0,
+      "submission_count": 26,
+      "hours_since_last_submission": 23.76
+    },
+    {
+      "rank": 30,
+      "score": 123563.0,
+      "gap_to_leader": 2763.0,
+      "gap_to_public_baseline": -933.0,
+      "submission_count": 281,
+      "hours_since_last_submission": 41.84
+    },
+    {
+      "rank": 31,
+      "score": 123574.0,
+      "gap_to_leader": 2774.0,
+      "gap_to_public_baseline": -922.0,
+      "submission_count": 5,
+      "hours_since_last_submission": 107.87
+    },
+    {
+      "rank": 32,
+      "score": 123602.0,
+      "gap_to_leader": 2802.0,
+      "gap_to_public_baseline": -894.0,
+      "submission_count": 922,
+      "hours_since_last_submission": 0.92
+    },
+    {
+      "rank": 33,
+      "score": 123635.0,
+      "gap_to_leader": 2835.0,
+      "gap_to_public_baseline": -861.0,
+      "submission_count": 449,
+      "hours_since_last_submission": 0.03
+    },
+    {
+      "rank": 34,
+      "score": 123667.0,
+      "gap_to_leader": 2867.0,
+      "gap_to_public_baseline": -829.0,
+      "submission_count": 134,
+      "hours_since_last_submission": 24.0
+    },
+    {
+      "rank": 35,
+      "score": 123675.0,
+      "gap_to_leader": 2875.0,
+      "gap_to_public_baseline": -821.0,
+      "submission_count": 33,
+      "hours_since_last_submission": 3.26
+    },
+    {
+      "rank": 36,
+      "score": 123708.0,
+      "gap_to_leader": 2908.0,
+      "gap_to_public_baseline": -788.0,
+      "submission_count": 834,
+      "hours_since_last_submission": 0.05
+    },
+    {
+      "rank": 37,
+      "score": 123719.0,
+      "gap_to_leader": 2919.0,
+      "gap_to_public_baseline": -777.0,
+      "submission_count": 1037,
+      "hours_since_last_submission": 0.59
+    },
+    {
+      "rank": 38,
+      "score": 123738.0,
+      "gap_to_leader": 2938.0,
+      "gap_to_public_baseline": -758.0,
+      "submission_count": 150,
+      "hours_since_last_submission": 0.25
+    },
+    {
+      "rank": 39,
+      "score": 123746.0,
+      "gap_to_leader": 2946.0,
+      "gap_to_public_baseline": -750.0,
+      "submission_count": 677,
+      "hours_since_last_submission": 0.07
+    },
+    {
+      "rank": 40,
+      "score": 123754.0,
+      "gap_to_leader": 2954.0,
+      "gap_to_public_baseline": -742.0,
+      "submission_count": 952,
+      "hours_since_last_submission": 0.02
+    },
+    {
+      "rank": 41,
+      "score": 123770.0,
+      "gap_to_leader": 2970.0,
+      "gap_to_public_baseline": -726.0,
+      "submission_count": 363,
+      "hours_since_last_submission": 219.62
+    },
+    {
+      "rank": 42,
+      "score": 123782.0,
+      "gap_to_leader": 2982.0,
+      "gap_to_public_baseline": -714.0,
+      "submission_count": 87,
+      "hours_since_last_submission": 1.03
+    },
+    {
+      "rank": 43,
+      "score": 123784.0,
+      "gap_to_leader": 2984.0,
+      "gap_to_public_baseline": -712.0,
+      "submission_count": 777,
+      "hours_since_last_submission": 0.22
+    },
+    {
+      "rank": 44,
+      "score": 123867.0,
+      "gap_to_leader": 3067.0,
+      "gap_to_public_baseline": -629.0,
+      "submission_count": 277,
+      "hours_since_last_submission": 0.2
+    },
+    {
+      "rank": 45,
+      "score": 123880.0,
+      "gap_to_leader": 3080.0,
+      "gap_to_public_baseline": -616.0,
+      "submission_count": 119,
+      "hours_since_last_submission": 2.73
+    },
+    {
+      "rank": 46,
+      "score": 123892.0,
+      "gap_to_leader": 3092.0,
+      "gap_to_public_baseline": -604.0,
+      "submission_count": 31,
+      "hours_since_last_submission": 44.82
+    },
+    {
+      "rank": 47,
+      "score": 123900.0,
+      "gap_to_leader": 3100.0,
+      "gap_to_public_baseline": -596.0,
+      "submission_count": 8,
+      "hours_since_last_submission": 93.96
+    },
+    {
+      "rank": 48,
+      "score": 123908.0,
+      "gap_to_leader": 3108.0,
+      "gap_to_public_baseline": -588.0,
+      "submission_count": 57,
+      "hours_since_last_submission": 10.85
+    },
+    {
+      "rank": 49,
+      "score": 123909.0,
+      "gap_to_leader": 3109.0,
+      "gap_to_public_baseline": -587.0,
+      "submission_count": 262,
+      "hours_since_last_submission": 13.0
+    },
+    {
+      "rank": 50,
+      "score": 123920.0,
+      "gap_to_leader": 3120.0,
+      "gap_to_public_baseline": -576.0,
+      "submission_count": 17,
+      "hours_since_last_submission": 0.87
+    },
+    {
+      "rank": 51,
+      "score": 123939.0,
+      "gap_to_leader": 3139.0,
+      "gap_to_public_baseline": -557.0,
+      "submission_count": 33,
+      "hours_since_last_submission": 12.91
+    },
+    {
+      "rank": 52,
+      "score": 123984.0,
+      "gap_to_leader": 3184.0,
+      "gap_to_public_baseline": -512.0,
+      "submission_count": 365,
+      "hours_since_last_submission": 238.41
+    },
+    {
+      "rank": 53,
+      "score": 123990.0,
+      "gap_to_leader": 3190.0,
+      "gap_to_public_baseline": -506.0,
+      "submission_count": 899,
+      "hours_since_last_submission": 0.36
+    },
+    {
+      "rank": 54,
+      "score": 123992.0,
+      "gap_to_leader": 3192.0,
+      "gap_to_public_baseline": -504.0,
+      "submission_count": 133,
+      "hours_since_last_submission": 1.36
+    },
+    {
+      "rank": 55,
+      "score": 124004.0,
+      "gap_to_leader": 3204.0,
+      "gap_to_public_baseline": -492.0,
+      "submission_count": 1,
+      "hours_since_last_submission": 0.07
+    },
+    {
+      "rank": 56,
+      "score": 124008.0,
+      "gap_to_leader": 3208.0,
+      "gap_to_public_baseline": -488.0,
+      "submission_count": 25,
+      "hours_since_last_submission": 47.64
+    },
+    {
+      "rank": 57,
+      "score": 124024.0,
+      "gap_to_leader": 3224.0,
+      "gap_to_public_baseline": -472.0,
+      "submission_count": 158,
+      "hours_since_last_submission": 2.61
+    },
+    {
+      "rank": 58,
+      "score": 124030.0,
+      "gap_to_leader": 3230.0,
+      "gap_to_public_baseline": -466.0,
+      "submission_count": 30,
+      "hours_since_last_submission": 0.43
+    },
+    {
+      "rank": 59,
+      "score": 124086.0,
+      "gap_to_leader": 3286.0,
+      "gap_to_public_baseline": -410.0,
+      "submission_count": 98,
+      "hours_since_last_submission": 12.87
+    },
+    {
+      "rank": 60,
+      "score": 124088.0,
+      "gap_to_leader": 3288.0,
+      "gap_to_public_baseline": -408.0,
+      "submission_count": 95,
+      "hours_since_last_submission": 0.54
+    },
+    {
+      "rank": 61,
+      "score": 124095.0,
+      "gap_to_leader": 3295.0,
+      "gap_to_public_baseline": -401.0,
+      "submission_count": 451,
+      "hours_since_last_submission": 50.72
+    },
+    {
+      "rank": 62,
+      "score": 124096.0,
+      "gap_to_leader": 3296.0,
+      "gap_to_public_baseline": -400.0,
+      "submission_count": 432,
+      "hours_since_last_submission": 0.6
+    },
+    {
+      "rank": 63,
+      "score": 124102.0,
+      "gap_to_leader": 3302.0,
+      "gap_to_public_baseline": -394.0,
+      "submission_count": 218,
+      "hours_since_last_submission": 0.71
+    },
+    {
+      "rank": 64,
+      "score": 124131.0,
+      "gap_to_leader": 3331.0,
+      "gap_to_public_baseline": -365.0,
+      "submission_count": 1,
+      "hours_since_last_submission": 0.43
+    },
+    {
+      "rank": 65,
+      "score": 124142.0,
+      "gap_to_leader": 3342.0,
+      "gap_to_public_baseline": -354.0,
+      "submission_count": 50,
+      "hours_since_last_submission": 22.0
+    },
+    {
+      "rank": 66,
+      "score": 124149.0,
+      "gap_to_leader": 3349.0,
+      "gap_to_public_baseline": -347.0,
+      "submission_count": 33,
+      "hours_since_last_submission": 2.81
+    },
+    {
+      "rank": 67,
+      "score": 124153.0,
+      "gap_to_leader": 3353.0,
+      "gap_to_public_baseline": -343.0,
+      "submission_count": 576,
+      "hours_since_last_submission": 0.88
+    },
+    {
+      "rank": 68,
+      "score": 124160.0,
+      "gap_to_leader": 3360.0,
+      "gap_to_public_baseline": -336.0,
+      "submission_count": 201,
+      "hours_since_last_submission": 1.9
+    },
+    {
+      "rank": 69,
+      "score": 124162.0,
+      "gap_to_leader": 3362.0,
+      "gap_to_public_baseline": -334.0,
+      "submission_count": 184,
       "hours_since_last_submission": 2.3
     },
     {
-      "rank": 495,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
+      "rank": 70,
+      "score": 124163.0,
+      "gap_to_leader": 3363.0,
+      "gap_to_public_baseline": -333.0,
+      "submission_count": 2098,
+      "hours_since_last_submission": 0.4
+    },
+    {
+      "rank": 71,
+      "score": 124174.0,
+      "gap_to_leader": 3374.0,
+      "gap_to_public_baseline": -322.0,
+      "submission_count": 30,
+      "hours_since_last_submission": 8.83
+    },
+    {
+      "rank": 72,
+      "score": 124188.0,
+      "gap_to_leader": 3388.0,
+      "gap_to_public_baseline": -308.0,
+      "submission_count": 91,
+      "hours_since_last_submission": 7.97
+    },
+    {
+      "rank": 73,
+      "score": 124197.0,
+      "gap_to_leader": 3397.0,
+      "gap_to_public_baseline": -299.0,
+      "submission_count": 1153,
+      "hours_since_last_submission": 14.44
+    },
+    {
+      "rank": 74,
+      "score": 124198.0,
+      "gap_to_leader": 3398.0,
+      "gap_to_public_baseline": -298.0,
+      "submission_count": 310,
+      "hours_since_last_submission": 1.19
+    },
+    {
+      "rank": 75,
+      "score": 124199.0,
+      "gap_to_leader": 3399.0,
+      "gap_to_public_baseline": -297.0,
+      "submission_count": 65,
+      "hours_since_last_submission": 2.3
+    },
+    {
+      "rank": 76,
+      "score": 124224.0,
+      "gap_to_leader": 3424.0,
+      "gap_to_public_baseline": -272.0,
+      "submission_count": 522,
+      "hours_since_last_submission": 0.17
+    },
+    {
+      "rank": 77,
+      "score": 124236.0,
+      "gap_to_leader": 3436.0,
+      "gap_to_public_baseline": -260.0,
+      "submission_count": 117,
+      "hours_since_last_submission": 0.38
+    },
+    {
+      "rank": 78,
+      "score": 124237.0,
+      "gap_to_leader": 3437.0,
+      "gap_to_public_baseline": -259.0,
+      "submission_count": 2,
+      "hours_since_last_submission": 117.47
+    },
+    {
+      "rank": 79,
+      "score": 124238.0,
+      "gap_to_leader": 3438.0,
+      "gap_to_public_baseline": -258.0,
+      "submission_count": 340,
+      "hours_since_last_submission": 11.71
+    },
+    {
+      "rank": 80,
+      "score": 124239.0,
+      "gap_to_leader": 3439.0,
+      "gap_to_public_baseline": -257.0,
+      "submission_count": 41,
+      "hours_since_last_submission": 5.36
+    },
+    {
+      "rank": 81,
+      "score": 124245.0,
+      "gap_to_leader": 3445.0,
+      "gap_to_public_baseline": -251.0,
+      "submission_count": 4,
+      "hours_since_last_submission": 6.0
+    },
+    {
+      "rank": 82,
+      "score": 124250.0,
+      "gap_to_leader": 3450.0,
+      "gap_to_public_baseline": -246.0,
+      "submission_count": 47,
+      "hours_since_last_submission": 1.89
+    },
+    {
+      "rank": 83,
+      "score": 124256.0,
+      "gap_to_leader": 3456.0,
+      "gap_to_public_baseline": -240.0,
+      "submission_count": 487,
+      "hours_since_last_submission": 1.09
+    },
+    {
+      "rank": 84,
+      "score": 124256.0,
+      "gap_to_leader": 3456.0,
+      "gap_to_public_baseline": -240.0,
+      "submission_count": 165,
+      "hours_since_last_submission": 0.37
+    },
+    {
+      "rank": 85,
+      "score": 124263.0,
+      "gap_to_leader": 3463.0,
+      "gap_to_public_baseline": -233.0,
+      "submission_count": 193,
+      "hours_since_last_submission": 24.42
+    },
+    {
+      "rank": 86,
+      "score": 124264.0,
+      "gap_to_leader": 3464.0,
+      "gap_to_public_baseline": -232.0,
+      "submission_count": 307,
+      "hours_since_last_submission": 0.95
+    },
+    {
+      "rank": 87,
+      "score": 124270.0,
+      "gap_to_leader": 3470.0,
+      "gap_to_public_baseline": -226.0,
+      "submission_count": 12,
+      "hours_since_last_submission": 13.63
+    },
+    {
+      "rank": 88,
+      "score": 124273.0,
+      "gap_to_leader": 3473.0,
+      "gap_to_public_baseline": -223.0,
+      "submission_count": 477,
+      "hours_since_last_submission": 0.65
+    },
+    {
+      "rank": 89,
+      "score": 124275.0,
+      "gap_to_leader": 3475.0,
+      "gap_to_public_baseline": -221.0,
+      "submission_count": 367,
+      "hours_since_last_submission": 11.0
+    },
+    {
+      "rank": 90,
+      "score": 124285.0,
+      "gap_to_leader": 3485.0,
+      "gap_to_public_baseline": -211.0,
+      "submission_count": 69,
+      "hours_since_last_submission": 52.52
+    },
+    {
+      "rank": 91,
+      "score": 124290.0,
+      "gap_to_leader": 3490.0,
+      "gap_to_public_baseline": -206.0,
+      "submission_count": 14,
+      "hours_since_last_submission": 0.66
+    },
+    {
+      "rank": 92,
+      "score": 124292.0,
+      "gap_to_leader": 3492.0,
+      "gap_to_public_baseline": -204.0,
+      "submission_count": 94,
+      "hours_since_last_submission": 10.86
+    },
+    {
+      "rank": 93,
+      "score": 124298.0,
+      "gap_to_leader": 3498.0,
+      "gap_to_public_baseline": -198.0,
+      "submission_count": 13,
+      "hours_since_last_submission": 3.8
+    },
+    {
+      "rank": 94,
+      "score": 124301.0,
+      "gap_to_leader": 3501.0,
+      "gap_to_public_baseline": -195.0,
+      "submission_count": 260,
+      "hours_since_last_submission": 0.35
+    },
+    {
+      "rank": 95,
+      "score": 124315.0,
+      "gap_to_leader": 3515.0,
+      "gap_to_public_baseline": -181.0,
+      "submission_count": 7,
+      "hours_since_last_submission": 3.41
+    },
+    {
+      "rank": 96,
+      "score": 124331.0,
+      "gap_to_leader": 3531.0,
+      "gap_to_public_baseline": -165.0,
+      "submission_count": 67,
+      "hours_since_last_submission": 9.47
+    },
+    {
+      "rank": 97,
+      "score": 124338.0,
+      "gap_to_leader": 3538.0,
+      "gap_to_public_baseline": -158.0,
+      "submission_count": 20,
+      "hours_since_last_submission": 2.99
+    },
+    {
+      "rank": 98,
+      "score": 124338.0,
+      "gap_to_leader": 3538.0,
+      "gap_to_public_baseline": -158.0,
+      "submission_count": 299,
+      "hours_since_last_submission": 1.06
+    },
+    {
+      "rank": 99,
+      "score": 124339.0,
+      "gap_to_leader": 3539.0,
+      "gap_to_public_baseline": -157.0,
+      "submission_count": 127,
+      "hours_since_last_submission": 3.62
+    },
+    {
+      "rank": 100,
+      "score": 124339.0,
+      "gap_to_leader": 3539.0,
+      "gap_to_public_baseline": -157.0,
+      "submission_count": 1474,
+      "hours_since_last_submission": 1.01
+    },
+    {
+      "rank": 105,
+      "score": 124350.0,
+      "gap_to_leader": 3550.0,
+      "gap_to_public_baseline": -146.0,
+      "submission_count": 307,
+      "hours_since_last_submission": 18.52
+    },
+    {
+      "rank": 110,
+      "score": 124358.0,
+      "gap_to_leader": 3558.0,
+      "gap_to_public_baseline": -138.0,
+      "submission_count": 122,
+      "hours_since_last_submission": 5.32
+    },
+    {
+      "rank": 115,
+      "score": 124369.0,
+      "gap_to_leader": 3569.0,
+      "gap_to_public_baseline": -127.0,
+      "submission_count": 112,
+      "hours_since_last_submission": 2.0
+    },
+    {
+      "rank": 120,
+      "score": 124380.0,
+      "gap_to_leader": 3580.0,
+      "gap_to_public_baseline": -116.0,
+      "submission_count": 15,
+      "hours_since_last_submission": 10.5
+    },
+    {
+      "rank": 125,
+      "score": 124390.0,
+      "gap_to_leader": 3590.0,
+      "gap_to_public_baseline": -106.0,
+      "submission_count": 1,
+      "hours_since_last_submission": 10.26
+    },
+    {
+      "rank": 130,
+      "score": 124399.0,
+      "gap_to_leader": 3599.0,
+      "gap_to_public_baseline": -97.0,
+      "submission_count": 178,
+      "hours_since_last_submission": 1.03
+    },
+    {
+      "rank": 135,
+      "score": 124405.0,
+      "gap_to_leader": 3605.0,
+      "gap_to_public_baseline": -91.0,
+      "submission_count": 859,
+      "hours_since_last_submission": 23.85
+    },
+    {
+      "rank": 140,
+      "score": 124410.0,
+      "gap_to_leader": 3610.0,
+      "gap_to_public_baseline": -86.0,
+      "submission_count": 229,
+      "hours_since_last_submission": 1.43
+    },
+    {
+      "rank": 145,
+      "score": 124423.0,
+      "gap_to_leader": 3623.0,
+      "gap_to_public_baseline": -73.0,
+      "submission_count": 712,
+      "hours_since_last_submission": 0.52
+    },
+    {
+      "rank": 150,
+      "score": 124427.0,
+      "gap_to_leader": 3627.0,
+      "gap_to_public_baseline": -69.0,
+      "submission_count": 4,
+      "hours_since_last_submission": 5.19
+    },
+    {
+      "rank": 155,
+      "score": 124431.0,
+      "gap_to_leader": 3631.0,
+      "gap_to_public_baseline": -65.0,
+      "submission_count": 9,
+      "hours_since_last_submission": 6.55
+    },
+    {
+      "rank": 160,
+      "score": 124435.0,
+      "gap_to_leader": 3635.0,
+      "gap_to_public_baseline": -61.0,
+      "submission_count": 187,
+      "hours_since_last_submission": 0.04
+    },
+    {
+      "rank": 165,
+      "score": 124438.0,
+      "gap_to_leader": 3638.0,
+      "gap_to_public_baseline": -58.0,
+      "submission_count": 355,
+      "hours_since_last_submission": 0.27
+    },
+    {
+      "rank": 170,
+      "score": 124446.0,
+      "gap_to_leader": 3646.0,
+      "gap_to_public_baseline": -50.0,
+      "submission_count": 7,
+      "hours_since_last_submission": 7.12
+    },
+    {
+      "rank": 175,
+      "score": 124448.0,
+      "gap_to_leader": 3648.0,
+      "gap_to_public_baseline": -48.0,
+      "submission_count": 68,
+      "hours_since_last_submission": 0.63
+    },
+    {
+      "rank": 180,
+      "score": 124453.0,
+      "gap_to_leader": 3653.0,
+      "gap_to_public_baseline": -43.0,
+      "submission_count": 208,
+      "hours_since_last_submission": 13.44
+    },
+    {
+      "rank": 185,
+      "score": 124454.0,
+      "gap_to_leader": 3654.0,
+      "gap_to_public_baseline": -42.0,
+      "submission_count": 954,
+      "hours_since_last_submission": 0.87
+    },
+    {
+      "rank": 190,
+      "score": 124457.0,
+      "gap_to_leader": 3657.0,
+      "gap_to_public_baseline": -39.0,
+      "submission_count": 186,
+      "hours_since_last_submission": 0.08
+    },
+    {
+      "rank": 195,
+      "score": 124459.0,
+      "gap_to_leader": 3659.0,
+      "gap_to_public_baseline": -37.0,
+      "submission_count": 41,
+      "hours_since_last_submission": 12.81
+    },
+    {
+      "rank": 200,
+      "score": 124462.0,
+      "gap_to_leader": 3662.0,
+      "gap_to_public_baseline": -34.0,
+      "submission_count": 94,
+      "hours_since_last_submission": 0.87
+    },
+    {
+      "rank": 205,
+      "score": 124466.0,
+      "gap_to_leader": 3666.0,
+      "gap_to_public_baseline": -30.0,
+      "submission_count": 469,
+      "hours_since_last_submission": 0.93
+    },
+    {
+      "rank": 210,
+      "score": 124468.0,
+      "gap_to_leader": 3668.0,
+      "gap_to_public_baseline": -28.0,
+      "submission_count": 400,
+      "hours_since_last_submission": 15.86
+    },
+    {
+      "rank": 215,
+      "score": 124469.0,
+      "gap_to_leader": 3669.0,
+      "gap_to_public_baseline": -27.0,
+      "submission_count": 327,
+      "hours_since_last_submission": 1.78
+    },
+    {
+      "rank": 220,
+      "score": 124470.0,
+      "gap_to_leader": 3670.0,
+      "gap_to_public_baseline": -26.0,
+      "submission_count": 336,
+      "hours_since_last_submission": 1.1
+    },
+    {
+      "rank": 225,
+      "score": 124474.0,
+      "gap_to_leader": 3674.0,
+      "gap_to_public_baseline": -22.0,
+      "submission_count": 252,
+      "hours_since_last_submission": 1.39
+    },
+    {
+      "rank": 230,
+      "score": 124477.0,
+      "gap_to_leader": 3677.0,
+      "gap_to_public_baseline": -19.0,
+      "submission_count": 1,
+      "hours_since_last_submission": 8.53
+    },
+    {
+      "rank": 235,
+      "score": 124478.0,
+      "gap_to_leader": 3678.0,
+      "gap_to_public_baseline": -18.0,
+      "submission_count": 607,
+      "hours_since_last_submission": 0.96
+    },
+    {
+      "rank": 240,
+      "score": 124480.0,
+      "gap_to_leader": 3680.0,
+      "gap_to_public_baseline": -16.0,
+      "submission_count": 188,
+      "hours_since_last_submission": 2.53
+    },
+    {
+      "rank": 245,
+      "score": 124482.0,
+      "gap_to_leader": 3682.0,
+      "gap_to_public_baseline": -14.0,
+      "submission_count": 21,
+      "hours_since_last_submission": 33.08
+    },
+    {
+      "rank": 250,
+      "score": 124482.0,
+      "gap_to_leader": 3682.0,
+      "gap_to_public_baseline": -14.0,
+      "submission_count": 228,
+      "hours_since_last_submission": 0.89
+    },
+    {
+      "rank": 255,
+      "score": 124483.0,
+      "gap_to_leader": 3683.0,
+      "gap_to_public_baseline": -13.0,
+      "submission_count": 98,
+      "hours_since_last_submission": 4.41
+    },
+    {
+      "rank": 260,
+      "score": 124484.0,
+      "gap_to_leader": 3684.0,
+      "gap_to_public_baseline": -12.0,
+      "submission_count": 77,
+      "hours_since_last_submission": 0.52
+    },
+    {
+      "rank": 265,
+      "score": 124485.0,
+      "gap_to_leader": 3685.0,
+      "gap_to_public_baseline": -11.0,
+      "submission_count": 3,
+      "hours_since_last_submission": 1.68
+    },
+    {
+      "rank": 270,
+      "score": 124486.0,
+      "gap_to_leader": 3686.0,
+      "gap_to_public_baseline": -10.0,
+      "submission_count": 186,
+      "hours_since_last_submission": 1.0
+    },
+    {
+      "rank": 275,
+      "score": 124487.0,
+      "gap_to_leader": 3687.0,
+      "gap_to_public_baseline": -9.0,
+      "submission_count": 231,
+      "hours_since_last_submission": 2.02
+    },
+    {
+      "rank": 280,
+      "score": 124487.0,
+      "gap_to_leader": 3687.0,
+      "gap_to_public_baseline": -9.0,
+      "submission_count": 677,
+      "hours_since_last_submission": 0.84
+    },
+    {
+      "rank": 285,
+      "score": 124488.0,
+      "gap_to_leader": 3688.0,
+      "gap_to_public_baseline": -8.0,
+      "submission_count": 11,
+      "hours_since_last_submission": 1.79
+    },
+    {
+      "rank": 290,
+      "score": 124488.0,
+      "gap_to_leader": 3688.0,
+      "gap_to_public_baseline": -8.0,
+      "submission_count": 178,
+      "hours_since_last_submission": 0.6
+    },
+    {
+      "rank": 295,
+      "score": 124489.0,
+      "gap_to_leader": 3689.0,
+      "gap_to_public_baseline": -7.0,
+      "submission_count": 24,
+      "hours_since_last_submission": 1.51
+    },
+    {
+      "rank": 300,
+      "score": 124489.0,
+      "gap_to_leader": 3689.0,
+      "gap_to_public_baseline": -7.0,
+      "submission_count": 334,
+      "hours_since_last_submission": 0.43
+    },
+    {
+      "rank": 305,
+      "score": 124490.0,
+      "gap_to_leader": 3690.0,
+      "gap_to_public_baseline": -6.0,
+      "submission_count": 28,
+      "hours_since_last_submission": 0.93
+    },
+    {
+      "rank": 310,
+      "score": 124491.0,
+      "gap_to_leader": 3691.0,
+      "gap_to_public_baseline": -5.0,
+      "submission_count": 62,
+      "hours_since_last_submission": 12.12
+    },
+    {
+      "rank": 315,
+      "score": 124491.0,
+      "gap_to_leader": 3691.0,
+      "gap_to_public_baseline": -5.0,
+      "submission_count": 28,
+      "hours_since_last_submission": 0.93
+    },
+    {
+      "rank": 320,
+      "score": 124491.0,
+      "gap_to_leader": 3691.0,
+      "gap_to_public_baseline": -5.0,
+      "submission_count": 269,
+      "hours_since_last_submission": 0.59
+    },
+    {
+      "rank": 325,
+      "score": 124491.0,
+      "gap_to_leader": 3691.0,
+      "gap_to_public_baseline": -5.0,
+      "submission_count": 17,
+      "hours_since_last_submission": 0.1
+    },
+    {
+      "rank": 330,
+      "score": 124492.0,
+      "gap_to_leader": 3692.0,
+      "gap_to_public_baseline": -4.0,
+      "submission_count": 57,
+      "hours_since_last_submission": 1.06
+    },
+    {
+      "rank": 335,
+      "score": 124492.0,
+      "gap_to_leader": 3692.0,
+      "gap_to_public_baseline": -4.0,
+      "submission_count": 76,
+      "hours_since_last_submission": 0.08
+    },
+    {
+      "rank": 340,
+      "score": 124493.0,
+      "gap_to_leader": 3693.0,
+      "gap_to_public_baseline": -3.0,
+      "submission_count": 49,
+      "hours_since_last_submission": 1.09
+    },
+    {
+      "rank": 345,
+      "score": 124493.0,
+      "gap_to_leader": 3693.0,
+      "gap_to_public_baseline": -3.0,
+      "submission_count": 345,
+      "hours_since_last_submission": 0.89
+    },
+    {
+      "rank": 350,
+      "score": 124494.0,
+      "gap_to_leader": 3694.0,
+      "gap_to_public_baseline": -2.0,
+      "submission_count": 40,
+      "hours_since_last_submission": 2.24
+    },
+    {
+      "rank": 355,
+      "score": 124494.0,
+      "gap_to_leader": 3694.0,
+      "gap_to_public_baseline": -2.0,
+      "submission_count": 65,
+      "hours_since_last_submission": 1.07
+    },
+    {
+      "rank": 360,
+      "score": 124494.0,
+      "gap_to_leader": 3694.0,
+      "gap_to_public_baseline": -2.0,
+      "submission_count": 16,
+      "hours_since_last_submission": 0.75
+    },
+    {
+      "rank": 365,
+      "score": 124494.0,
+      "gap_to_leader": 3694.0,
+      "gap_to_public_baseline": -2.0,
+      "submission_count": 12,
+      "hours_since_last_submission": 0.3
+    },
+    {
+      "rank": 370,
+      "score": 124495.0,
+      "gap_to_leader": 3695.0,
+      "gap_to_public_baseline": -1.0,
+      "submission_count": 25,
+      "hours_since_last_submission": 11.36
+    },
+    {
+      "rank": 375,
+      "score": 124495.0,
+      "gap_to_leader": 3695.0,
+      "gap_to_public_baseline": -1.0,
+      "submission_count": 96,
+      "hours_since_last_submission": 1.45
+    },
+    {
+      "rank": 380,
+      "score": 124495.0,
+      "gap_to_leader": 3695.0,
+      "gap_to_public_baseline": -1.0,
+      "submission_count": 142,
+      "hours_since_last_submission": 1.05
+    },
+    {
+      "rank": 385,
+      "score": 124495.0,
+      "gap_to_leader": 3695.0,
+      "gap_to_public_baseline": -1.0,
+      "submission_count": 304,
+      "hours_since_last_submission": 1.01
+    },
+    {
+      "rank": 390,
+      "score": 124495.0,
+      "gap_to_leader": 3695.0,
+      "gap_to_public_baseline": -1.0,
+      "submission_count": 325,
+      "hours_since_last_submission": 0.77
+    },
+    {
+      "rank": 395,
+      "score": 124495.0,
+      "gap_to_leader": 3695.0,
+      "gap_to_public_baseline": -1.0,
+      "submission_count": 86,
+      "hours_since_last_submission": 0.71
+    },
+    {
+      "rank": 400,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
       "gap_to_public_baseline": 0.0,
-      "submission_count": 629,
-      "hours_since_last_submission": 2.28
+      "submission_count": 235,
+      "hours_since_last_submission": 0.96
+    },
+    {
+      "rank": 405,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 215,
+      "hours_since_last_submission": 1.62
+    },
+    {
+      "rank": 410,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 1067,
+      "hours_since_last_submission": 1.13
+    },
+    {
+      "rank": 415,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 813,
+      "hours_since_last_submission": 1.12
+    },
+    {
+      "rank": 420,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 24,
+      "hours_since_last_submission": 1.11
+    },
+    {
+      "rank": 425,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 155,
+      "hours_since_last_submission": 1.08
+    },
+    {
+      "rank": 430,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 190,
+      "hours_since_last_submission": 1.07
+    },
+    {
+      "rank": 435,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 53,
+      "hours_since_last_submission": 1.06
+    },
+    {
+      "rank": 440,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 607,
+      "hours_since_last_submission": 1.03
+    },
+    {
+      "rank": 445,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 392,
+      "hours_since_last_submission": 1.02
+    },
+    {
+      "rank": 450,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 226,
+      "hours_since_last_submission": 1.01
+    },
+    {
+      "rank": 455,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 56,
+      "hours_since_last_submission": 0.99
+    },
+    {
+      "rank": 460,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 434,
+      "hours_since_last_submission": 0.98
+    },
+    {
+      "rank": 465,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 343,
+      "hours_since_last_submission": 0.98
+    },
+    {
+      "rank": 470,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 72,
+      "hours_since_last_submission": 0.95
+    },
+    {
+      "rank": 475,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 56,
+      "hours_since_last_submission": 0.94
+    },
+    {
+      "rank": 480,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 4,
+      "hours_since_last_submission": 0.91
+    },
+    {
+      "rank": 485,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 354,
+      "hours_since_last_submission": 0.88
+    },
+    {
+      "rank": 490,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 419,
+      "hours_since_last_submission": 0.87
+    },
+    {
+      "rank": 495,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
+      "gap_to_public_baseline": 0.0,
+      "submission_count": 229,
+      "hours_since_last_submission": 0.86
     },
     {
       "rank": 500,
-      "score": 124818.0,
-      "gap_to_leader": 2496.0,
+      "score": 124496.0,
+      "gap_to_leader": 3696.0,
       "gap_to_public_baseline": 0.0,
-      "submission_count": 1111,
-      "hours_since_last_submission": 2.25
+      "submission_count": 123,
+      "hours_since_last_submission": 0.84
     }
   ],
   "public_kernel_milestones": [
     {
-      "kernel_ref": "ozertuu/santa-2026-sota-portfolio-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-124-818",
-      "title": "Santa 2026 | SOTA Portfolio | LB 124,818",
-      "author": "Ertuğrul Özer",
-      "public_lb_score": 124818,
-      "total_votes": 89,
-      "last_run_utc": "2026-12-10 12:28:14.357000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Multi-Engine & Portfolio Ensembling"
-      ],
-      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
-    },
-    {
-      "kernel_ref": "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-818",
-      "title": "Santa 2026 | Deep Rebuild Annealing | LB 124,818",
+      "kernel_ref": "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496",
+      "title": "Santa 2026 | Deep Rebuild Annealing | LB 124,496",
       "author": "goodpjw2008",
-      "public_lb_score": 124818,
-      "total_votes": 66,
-      "last_run_utc": "2026-12-10 12:21:45.177000",
+      "public_lb_score": 124496,
+      "total_votes": 98,
+      "last_run_utc": "2026-12-13 11:51:40.827000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Live Annealing & Local Search"
@@ -1600,13 +1585,13 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-818",
-      "title": "Santa 2026 | HYPERWALK Pollard-Rho | LB 124,818",
+      "kernel_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496",
+      "title": "Santa 2026 | HYPERWALK Pollard-Rho | LB 124,496",
       "author": "Sefa Çiçek",
-      "public_lb_score": 124818,
-      "total_votes": 36,
-      "last_run_utc": "2026-12-10 12:29:27.660000",
+      "public_lb_score": 124496,
+      "total_votes": 53,
+      "last_run_utc": "2026-12-13 12:04:37.443000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -1615,13 +1600,13 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-818",
-      "title": "Santa 2026 | Beam-Dict Open Frontier | LB 124,818",
+      "kernel_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496",
+      "title": "Santa 2026 | Beam-Dict Open Frontier | LB 124,496",
       "author": "Sefa Çiçek",
-      "public_lb_score": 124818,
-      "total_votes": 34,
-      "last_run_utc": "2026-12-10 12:29:31.617000",
+      "public_lb_score": 124496,
+      "total_votes": 36,
+      "last_run_utc": "2026-12-13 12:04:38.677000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Beam Search & Wider Dictionary"
@@ -1630,43 +1615,13 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-124-818",
-      "title": "search animated in 3blue1brown style | 124,818",
-      "author": "Victor Barbarich",
-      "public_lb_score": 124818,
-      "total_votes": 18,
-      "last_run_utc": "2026-12-10 13:11:48.570000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
-    },
-    {
-      "kernel_ref": "kuantumknight/santa-2026-elf-calculator-search-notes-124826",
-      "kaggle_url": "https://www.kaggle.com/code/kuantumknight/santa-2026-elf-calculator-search-notes-124826",
-      "title": "Santa 2026 Elf Calculator Search Notes | 124826",
-      "author": "Sarvesh M",
-      "public_lb_score": 124826,
-      "total_votes": 4,
-      "last_run_utc": "2026-12-10 07:43:32.937000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
-    },
-    {
-      "kernel_ref": "jinusun/santa-2026-lb-124-833-register-wall-atlas",
-      "kaggle_url": "https://www.kaggle.com/code/jinusun/santa-2026-lb-124-833-register-wall-atlas",
-      "title": "Santa 2026 | LB 124,833 | Register Wall Atlas",
+      "kernel_ref": "jinusun/santa-2026-lb-124-496-register-wall-atlas",
+      "kaggle_url": "https://www.kaggle.com/code/jinusun/santa-2026-lb-124-496-register-wall-atlas",
+      "title": "Santa 2026 | LB 124,496 | Register Wall Atlas",
       "author": "jindata",
-      "public_lb_score": 124833,
-      "total_votes": 26,
-      "last_run_utc": "2026-12-10 06:13:03.873000",
+      "public_lb_score": 124496,
+      "total_votes": 30,
+      "last_run_utc": "2026-12-13 12:17:40.273000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "48-Register Allocation & Compaction"
@@ -1675,13 +1630,13 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "raunakdey07/santa-2026-elf-calculator-124-833",
-      "kaggle_url": "https://www.kaggle.com/code/raunakdey07/santa-2026-elf-calculator-124-833",
-      "title": "Santa 2026 Elf Calculator | 124,833",
-      "author": "Raunak Dey",
-      "public_lb_score": 124833,
-      "total_votes": 9,
-      "last_run_utc": "2026-12-10 07:19:43.950000",
+      "kernel_ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-124-496",
+      "title": "search animated in 3blue1brown style | 124,496",
+      "author": "Victor Barbarich",
+      "public_lb_score": 124496,
+      "total_votes": 20,
+      "last_run_utc": "2026-12-13 12:12:01.177000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -1690,13 +1645,43 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "jakiduy/santa-2026-sota-portfolio-merge-lb-124-838",
-      "kaggle_url": "https://www.kaggle.com/code/jakiduy/santa-2026-sota-portfolio-merge-lb-124-838",
-      "title": "Santa 2026 | SOTA Portfolio Merge | LB 124,838",
-      "author": "Jakiduy",
-      "public_lb_score": 124838,
-      "total_votes": 14,
-      "last_run_utc": "2026-12-10 05:17:16.417000",
+      "kernel_ref": "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-496",
+      "title": "Santa 2026 | 20 Dead Ends, Measured | LB 124,496",
+      "author": "Omralinov Tamerlan",
+      "public_lb_score": 124496,
+      "total_votes": 4,
+      "last_run_utc": "2026-12-13 12:22:57.640000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
+    },
+    {
+      "kernel_ref": "minoriendou/santa-2026-124-498-by-rebuilding-five-targets",
+      "kaggle_url": "https://www.kaggle.com/code/minoriendou/santa-2026-124-498-by-rebuilding-five-targets",
+      "title": "Santa 2026 | 124,498 by rebuilding five targets",
+      "author": "Bonoron",
+      "public_lb_score": 124498,
+      "total_votes": 2,
+      "last_run_utc": "2026-12-13 10:20:35.617000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
+    },
+    {
+      "kernel_ref": "ozertuu/santa-2026-sota-portfolio-lb-124-529",
+      "kaggle_url": "https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-124-529",
+      "title": "Santa 2026 | SOTA Portfolio | LB 124,529",
+      "author": "Ertuğrul Özer",
+      "public_lb_score": 124529,
+      "total_votes": 111,
+      "last_run_utc": "2026-12-12 16:26:00.603000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Multi-Engine & Portfolio Ensembling"
@@ -1705,13 +1690,13 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "bytetraveller/santa-2026-124842-verified-frontier",
-      "kaggle_url": "https://www.kaggle.com/code/bytetraveller/santa-2026-124842-verified-frontier",
-      "title": "Santa 2026 124842 Verified Frontier",
-      "author": "ByteTraveller",
-      "public_lb_score": 124842,
-      "total_votes": 16,
-      "last_run_utc": "2026-12-10 01:56:32.840000",
+      "kernel_ref": "lightningv08/124-530-santa-2026-cuda-meet-in-the-middle",
+      "kaggle_url": "https://www.kaggle.com/code/lightningv08/124-530-santa-2026-cuda-meet-in-the-middle",
+      "title": "124,530 | Santa 2026 · CUDA Meet-in-the-Middle",
+      "author": "Vladislav Lavrentev",
+      "public_lb_score": 124530,
+      "total_votes": 23,
+      "last_run_utc": "2026-12-12 15:41:24.467000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -1720,18 +1705,18 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
-      "kernel_ref": "deepios/santa-2026-124-848-frontier-what-does-not-work",
-      "kaggle_url": "https://www.kaggle.com/code/deepios/santa-2026-124-848-frontier-what-does-not-work",
-      "title": "Santa 2026 | 124,848 frontier + what does not work",
-      "author": "醇久",
-      "public_lb_score": 124848,
-      "total_votes": 2,
-      "last_run_utc": "2026-12-09 21:18:51.920000",
+      "kernel_ref": "jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "kaggle_url": "https://www.kaggle.com/code/jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "title": "Santa 2026 | SOTA Portfolio Merge | LB 124,795",
+      "author": "Jakiduy",
+      "public_lb_score": 124795,
+      "total_votes": 14,
+      "last_run_utc": "2026-12-13 04:51:16.950000",
       "is_recent_72h": true,
       "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
+        "Multi-Engine & Portfolio Ensembling"
       ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
     },
     {
@@ -1740,9 +1725,9 @@
       "title": "Santa 2026 | Exact Portfolio Frontier [124906]",
       "author": "Pratham Jain",
       "public_lb_score": 124906,
-      "total_votes": 56,
+      "total_votes": 57,
       "last_run_utc": "2026-12-09 16:53:18.513000",
-      "is_recent_72h": true,
+      "is_recent_72h": false,
       "paradigm_tags": [
         "Multi-Engine & Portfolio Ensembling",
         "LNS & CP-SAT Recombination"
@@ -1756,9 +1741,9 @@
       "title": "Santa 2026 | Triwalk Live Annealing | LB 125,012",
       "author": "goodpjw2008",
       "public_lb_score": 125012,
-      "total_votes": 176,
+      "total_votes": 182,
       "last_run_utc": "2026-12-08 12:26:49.640000",
-      "is_recent_72h": true,
+      "is_recent_72h": false,
       "paradigm_tags": [
         "Live Annealing & Local Search"
       ],
@@ -1786,9 +1771,24 @@
       "title": "Santa 2026 | LB 125,180 · 220 Puzzles at the Wall",
       "author": "Georgy Mamarin",
       "public_lb_score": 125180,
-      "total_votes": 24,
+      "total_votes": 25,
       "last_run_utc": "2026-12-05 14:56:36.277000",
       "is_recent_72h": false,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier"
+    },
+    {
+      "kernel_ref": "chenshiyo/santa-2026-lb-125-228-instruction-budget",
+      "kaggle_url": "https://www.kaggle.com/code/chenshiyo/santa-2026-lb-125-228-instruction-budget",
+      "title": "Santa 2026 | LB 125,228 — Instruction Budget",
+      "author": "chenshiyo",
+      "public_lb_score": 125228,
+      "total_votes": 2,
+      "last_run_utc": "2026-12-13 11:54:42.917000",
+      "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
       ],
@@ -1816,7 +1816,7 @@
       "title": "Santa 2026 | Multi-Engine Frontier | LB 127,305",
       "author": "Ertuğrul Özer",
       "public_lb_score": 127305,
-      "total_votes": 135,
+      "total_votes": 136,
       "last_run_utc": "2026-11-27 15:37:33.347000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -1846,7 +1846,7 @@
       "title": "Santa 2026 | Value-Set Walk, Proved | 127,984",
       "author": "Ross Wade",
       "public_lb_score": 127984,
-      "total_votes": 19,
+      "total_votes": 20,
       "last_run_utc": "2026-11-26 10:35:36.850000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -1876,7 +1876,7 @@
       "title": "Santa 2026: Claude Coding | LB: 128524",
       "author": "wilan",
       "public_lb_score": 128524,
-      "total_votes": 46,
+      "total_votes": 47,
       "last_run_utc": "2026-11-23 11:28:35.177000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -1953,9 +1953,9 @@
       "title": "Santa 2026 | Triwalk Live Annealing | LB 125,012",
       "author": "goodpjw2008",
       "public_lb_score": 125012,
-      "total_votes": 176,
+      "total_votes": 182,
       "last_run_utc": "2026-12-08 12:26:49.640000",
-      "is_recent_72h": true,
+      "is_recent_72h": false,
       "paradigm_tags": [
         "Live Annealing & Local Search"
       ],
@@ -1971,7 +1971,7 @@
       "title": "Santa 2026 | Multi-Engine Frontier | LB 127,305",
       "author": "Ertuğrul Özer",
       "public_lb_score": 127305,
-      "total_votes": 135,
+      "total_votes": 136,
       "last_run_utc": "2026-11-27 15:37:33.347000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2007,7 +2007,7 @@
       "title": "Santa 2026 | Best public score + dataset + fails",
       "author": "Asterios Panoras",
       "public_lb_score": null,
-      "total_votes": 114,
+      "total_votes": 116,
       "last_run_utc": "2026-11-20 15:28:20.417000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2021,13 +2021,31 @@
       "digest_source": "Verified Source Digest"
     },
     {
+      "kernel_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "kaggle_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "title": "Rudolph the Red-Nosed Register Allocator",
+      "author": "alex chilton",
+      "public_lb_score": null,
+      "total_votes": 113,
+      "last_run_utc": "2026-12-13 13:00:59.780000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "48-Register Allocation & Compaction"
+      ],
+      "primary_paradigm": "48-Register Allocation & Compaction",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Next-use / Belady-inspired 48-register allocator + self-contained C++ solver.",
+      "expanded_takeaway": "Walks cleanly through an exact verifier, 5-family puzzle EDA, and an in-notebook C++ solver centered on next-use register eviction—a must-read for register-constrained scheduling.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
       "kernel_ref": "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
       "kaggle_url": "https://www.kaggle.com/code/evgendvorkin/santa-2026-inside-the-elf-s-calculator",
       "title": "Santa 2026 | Inside the Elf's Calculator 🔍",
       "author": "Дворкин Евгений Владимирович",
       "public_lb_score": null,
-      "total_votes": 108,
-      "last_run_utc": "2026-12-10 13:50:17.120000",
+      "total_votes": 112,
+      "last_run_utc": "2026-12-13 09:28:18.603000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Fast Validators, Audits & EDA"
@@ -2039,12 +2057,30 @@
       "digest_source": "Verified Source Digest"
     },
     {
+      "kernel_ref": "ozertuu/santa-2026-sota-portfolio-lb-124-529",
+      "kaggle_url": "https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-124-529",
+      "title": "Santa 2026 | SOTA Portfolio | LB 124,529",
+      "author": "Ertuğrul Özer",
+      "public_lb_score": 124529,
+      "total_votes": 111,
+      "last_run_utc": "2026-12-12 16:26:00.603000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Multi-Engine & Portfolio Ensembling"
+      ],
+      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "Per-puzzle verified best-of portfolio tracking the current public frontier.",
+      "expanded_takeaway": "Consolidates verified shortest valid programs across public engines into a single reproducible portfolio baseline. Useful as a clean benchmark anchor when evaluating whether a new local solver beats the merged public wall.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
       "kernel_ref": "asteriospanoras/santa-2026-10-hours-made-61-of-the-savings",
       "kaggle_url": "https://www.kaggle.com/code/asteriospanoras/santa-2026-10-hours-made-61-of-the-savings",
       "title": "Santa 2026 | 10 Hours Made 61 % of the Savings",
       "author": "Asterios Panoras",
       "public_lb_score": null,
-      "total_votes": 97,
+      "total_votes": 100,
       "last_run_utc": "2026-12-06 01:32:05.457000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2057,39 +2093,21 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
-      "kaggle_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
-      "title": "Rudolph the Red-Nosed Register Allocator",
-      "author": "alex chilton",
-      "public_lb_score": null,
-      "total_votes": 91,
-      "last_run_utc": "2026-12-10 15:01:00.247000",
+      "kernel_ref": "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496",
+      "title": "Santa 2026 | Deep Rebuild Annealing | LB 124,496",
+      "author": "goodpjw2008",
+      "public_lb_score": 124496,
+      "total_votes": 98,
+      "last_run_utc": "2026-12-13 11:51:40.827000",
       "is_recent_72h": true,
       "paradigm_tags": [
-        "48-Register Allocation & Compaction"
+        "Live Annealing & Local Search"
       ],
-      "primary_paradigm": "48-Register Allocation & Compaction",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Next-use / Belady-inspired 48-register allocator + self-contained C++ solver.",
-      "expanded_takeaway": "Walks cleanly through an exact verifier, 5-family puzzle EDA, and an in-notebook C++ solver centered on next-use register eviction—a must-read for register-constrained scheduling.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "ozertuu/santa-2026-sota-portfolio-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-124-818",
-      "title": "Santa 2026 | SOTA Portfolio | LB 124,818",
-      "author": "Ertuğrul Özer",
-      "public_lb_score": 124818,
-      "total_votes": 89,
-      "last_run_utc": "2026-12-10 12:28:14.357000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Multi-Engine & Portfolio Ensembling"
-      ],
-      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
+      "primary_paradigm": "Live Annealing & Local Search",
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Per-puzzle verified best-of portfolio tracking the current public frontier.",
-      "expanded_takeaway": "Consolidates verified shortest valid programs across public engines into a single reproducible portfolio baseline. Useful as a clean benchmark anchor when evaluating whether a new local solver beats the merged public wall.",
+      "key_mechanism": "C++20 triwalk deep-rebuild annealing over unordered value sets + live 90s demo.",
+      "expanded_takeaway": "Compiles triwalk.cpp (C++20) to run heated swap-and-deep-rebuild simulated annealing over unordered value sets—removing a value and its exclusive cone to re-derive it via 1-to-4 new intermediates—verified by an exact referee down to the sub-125k frontier.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2117,8 +2135,8 @@
       "title": "🔓 Cut & Regrow | Value-Set Search, Santa 2026",
       "author": "AlekseiProvorov",
       "public_lb_score": null,
-      "total_votes": 85,
-      "last_run_utc": "2026-12-10 12:19:11.070000",
+      "total_votes": 86,
+      "last_run_utc": "2026-12-13 12:01:51.160000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -2137,7 +2155,7 @@
       "public_lb_score": 132391,
       "total_votes": 81,
       "last_run_utc": "2026-12-10 06:03:54.193000",
-      "is_recent_72h": true,
+      "is_recent_72h": false,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
       ],
@@ -2189,7 +2207,7 @@
       "title": "Santa 2026 Arithmetic Graph Rewrites",
       "author": "Bikram Basnet",
       "public_lb_score": null,
-      "total_votes": 71,
+      "total_votes": 73,
       "last_run_utc": "2026-11-20 15:57:51.517000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2202,31 +2220,13 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-818",
-      "title": "Santa 2026 | Deep Rebuild Annealing | LB 124,818",
-      "author": "goodpjw2008",
-      "public_lb_score": 124818,
-      "total_votes": 66,
-      "last_run_utc": "2026-12-10 12:21:45.177000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Live Annealing & Local Search"
-      ],
-      "primary_paradigm": "Live Annealing & Local Search",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "C++20 triwalk deep-rebuild annealing over unordered value sets + live 90s demo.",
-      "expanded_takeaway": "Compiles triwalk.cpp (C++20) to run heated swap-and-deep-rebuild simulated annealing over unordered value sets—removing a value and its exclusive cone to re-derive it via 1-to-4 new intermediates—verified by an exact referee down to the sub-125k frontier.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
       "kernel_ref": "viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it",
       "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it",
       "title": "100k is probably out of reach. trying to prove it",
       "author": "Victor Barbarich",
       "public_lb_score": null,
-      "total_votes": 65,
-      "last_run_utc": "2026-12-10 10:07:57.420000",
+      "total_votes": 70,
+      "last_run_utc": "2026-12-13 12:08:40.853000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -2243,9 +2243,9 @@
       "title": "Santa 2026 | Exact Portfolio Frontier [124906]",
       "author": "Pratham Jain",
       "public_lb_score": 124906,
-      "total_votes": 56,
+      "total_votes": 57,
       "last_run_utc": "2026-12-09 16:53:18.513000",
-      "is_recent_72h": true,
+      "is_recent_72h": false,
       "paradigm_tags": [
         "Multi-Engine & Portfolio Ensembling",
         "LNS & CP-SAT Recombination"
@@ -2280,7 +2280,7 @@
       "title": "Santa 2026 | 🎄 Best Public Score, a Gift per Run",
       "author": "Asterios Panoras",
       "public_lb_score": null,
-      "total_votes": 54,
+      "total_votes": 55,
       "last_run_utc": "2026-11-23 07:03:32.787000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2291,6 +2291,24 @@
       "paradigm_generation": "Diagnostic / Technique Study",
       "key_mechanism": "Iterative public frontier refinement harvesting incremental per-run savings.",
       "expanded_takeaway": "Tracks incremental puzzle-by-puzzle savings across successive public runs, illustrating how small verified improvements accumulate across the 1,000-puzzle sum.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496",
+      "title": "Santa 2026 | HYPERWALK Pollard-Rho | LB 124,496",
+      "author": "Sefa Çiçek",
+      "public_lb_score": 124496,
+      "total_votes": 53,
+      "last_run_utc": "2026-12-13 12:04:37.443000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "HYPERWALK v3 unbounded annealing + Pollard-Rho & 7.06 bits/step counting floor.",
+      "expanded_takeaway": "Combines register-aware value-set annealing with Pollard-Rho factorization shortcuts and maps all 1,000 frontier puzzles against the exact 48-register m(3m+1) information-theoretic counting floor.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2336,7 +2354,7 @@
       "title": "Elf Calculator With Register Reuse",
       "author": "Tony Li",
       "public_lb_score": null,
-      "total_votes": 50,
+      "total_votes": 51,
       "last_run_utc": "2026-11-18 02:57:32.877000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2372,7 +2390,7 @@
       "title": "Santa 2026: Claude Coding | LB: 128524",
       "author": "wilan",
       "public_lb_score": 128524,
-      "total_votes": 46,
+      "total_votes": 47,
       "last_run_utc": "2026-11-23 11:28:35.177000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2385,14 +2403,32 @@
       "digest_source": "Verified Source Digest"
     },
     {
+      "kernel_ref": "avazaku/elf-calc-live-range-compactor",
+      "kaggle_url": "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
+      "title": "Elf Calc | Live Range Compactor",
+      "author": "Sargis Khachatryan",
+      "public_lb_score": null,
+      "total_votes": 47,
+      "last_run_utc": "2026-12-13 09:39:30.157000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "48-Register Allocation & Compaction"
+      ],
+      "primary_paradigm": "48-Register Allocation & Compaction",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Live-range scheduler compacting concurrent register lifetimes under 48 slots.",
+      "expanded_takeaway": "Applies a live-range compaction scheduler to reorder arithmetic traces and minimize peak concurrent live values, unlocking shorter DAGs that otherwise spill past 48 registers.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
       "kernel_ref": "amanatar/santa-2026-fast-validator-eda-sota-baseline",
       "kaggle_url": "https://www.kaggle.com/code/amanatar/santa-2026-fast-validator-eda-sota-baseline",
       "title": "Santa 2026: Fast Validator, EDA & SOTA Baseline",
       "author": "Aman Atar",
       "public_lb_score": null,
       "total_votes": 46,
-      "last_run_utc": "2026-12-07 07:02:38.113000",
-      "is_recent_72h": false,
+      "last_run_utc": "2026-12-13 10:45:12.900000",
+      "is_recent_72h": true,
       "paradigm_tags": [
         "Multi-Engine & Portfolio Ensembling",
         "Fast Validators, Audits & EDA",
@@ -2402,24 +2438,6 @@
       "paradigm_generation": "Diagnostic / Technique Study",
       "key_mechanism": "Zero-trust multi-basin merge + live 4-thread C++20 elf_hyperwalk_cf & --fit48 rescue.",
       "expanded_takeaway": "Replays all attached public banks through a zero-trust referee into a multi-basin pool, then compiles and runs a 4-thread ISO C++20 triple-hypergraph solver with live 48-register rescue directly inside Kaggle CPU runtime.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "avazaku/elf-calc-live-range-compactor",
-      "kaggle_url": "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
-      "title": "Elf Calc | Live Range Compactor",
-      "author": "Sargis Khachatryan",
-      "public_lb_score": null,
-      "total_votes": 45,
-      "last_run_utc": "2026-12-09 15:17:17.120000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "48-Register Allocation & Compaction"
-      ],
-      "primary_paradigm": "48-Register Allocation & Compaction",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Live-range scheduler compacting concurrent register lifetimes under 48 slots.",
-      "expanded_takeaway": "Applies a live-range compaction scheduler to reorder arithmetic traces and minimize peak concurrent live values, unlocking shorter DAGs that otherwise spill past 48 registers.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2459,21 +2477,22 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-818",
-      "title": "Santa 2026 | HYPERWALK Pollard-Rho | LB 124,818",
-      "author": "Sefa Çiçek",
-      "public_lb_score": 124818,
-      "total_votes": 36,
-      "last_run_utc": "2026-12-10 12:29:27.660000",
+      "kernel_ref": "zhurunda/santa-2026-verified-frontier-cf-audit",
+      "kaggle_url": "https://www.kaggle.com/code/zhurunda/santa-2026-verified-frontier-cf-audit",
+      "title": "Santa 2026 Verified Frontier CF Audit",
+      "author": "ZhuRunda",
+      "public_lb_score": null,
+      "total_votes": 39,
+      "last_run_utc": "2026-12-13 12:09:22.443000",
       "is_recent_72h": true,
       "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
+        "Backward, Overshoot & Algebraic CF",
+        "Fast Validators, Audits & EDA"
       ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "HYPERWALK v3 unbounded annealing + Pollard-Rho & 7.06 bits/step counting floor.",
-      "expanded_takeaway": "Combines register-aware value-set annealing with Pollard-Rho factorization shortcuts and maps all 1,000 frontier puzzles against the exact 48-register m(3m+1) information-theoretic counting floor.",
+      "primary_paradigm": "Backward, Overshoot & Algebraic CF",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Verified 125,110 frontier replay paired with Continued-Fraction & register audit.",
+      "expanded_takeaway": "Combines an exact replay of the 125,110 public frontier with a Continued-Fraction (CF) hidden-seed and register-wall diagnostic audit synced to a companion verified-programs dataset.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2482,7 +2501,7 @@
       "title": "Sorry for my leakage!!! It’s all my AI’s fault!",
       "author": "tkm2261",
       "public_lb_score": null,
-      "total_votes": 36,
+      "total_votes": 38,
       "last_run_utc": "2026-11-23 05:40:33.137000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2495,13 +2514,13 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-818",
-      "title": "Santa 2026 | Beam-Dict Open Frontier | LB 124,818",
+      "kernel_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496",
+      "title": "Santa 2026 | Beam-Dict Open Frontier | LB 124,496",
       "author": "Sefa Çiçek",
-      "public_lb_score": 124818,
-      "total_votes": 34,
-      "last_run_utc": "2026-12-10 12:29:31.617000",
+      "public_lb_score": 124496,
+      "total_votes": 36,
+      "last_run_utc": "2026-12-13 12:04:38.677000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Beam Search & Wider Dictionary"
@@ -2510,6 +2529,42 @@
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
       "key_mechanism": "Beam-dictionary search engine paired with verified open-frontier merge.",
       "expanded_takeaway": "Pairs a beam-dictionary synthesis engine with verified open-frontier tracking, showing how far structured beam-and-dictionary expansion extends toward the 125.1k wall.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "dennis6886/santa-2026-public-program-portfolio",
+      "kaggle_url": "https://www.kaggle.com/code/dennis6886/santa-2026-public-program-portfolio",
+      "title": "Santa 2026 Public Program Portfolio",
+      "author": "奶龙",
+      "public_lb_score": null,
+      "total_votes": 36,
+      "last_run_utc": "2026-12-13 12:09:03.330000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Multi-Engine & Portfolio Ensembling"
+      ],
+      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "SHA-256 checked exact-replayed public portfolio emitting per_puzzle_sources.csv.",
+      "expanded_takeaway": "Replays all 1,000 merged public programs against SHA-256-verified puzzles.csv under exact 48-register rules, tracking per-version step deltas and exporting full per_puzzle_sources.csv attribution alongside submission.csv.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "prvsiyan/santa-is-not-happy",
+      "kaggle_url": "https://www.kaggle.com/code/prvsiyan/santa-is-not-happy",
+      "title": "Santa is not happy",
+      "author": "prvsiyan",
+      "public_lb_score": null,
+      "total_votes": 36,
+      "last_run_utc": "2026-12-13 08:50:36.773000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Self-updating public frontier merge with standalone validator & holder attribution.",
+      "expanded_takeaway": "Replays attached public program outputs through an independent Python validator, retains the shortest valid program per puzzle, and emits source_table.csv attributing every puzzle's frontier holder.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2531,30 +2586,12 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "prvsiyan/santa-is-not-happy",
-      "kaggle_url": "https://www.kaggle.com/code/prvsiyan/santa-is-not-happy",
-      "title": "Santa is not happy",
-      "author": "prvsiyan",
-      "public_lb_score": null,
-      "total_votes": 32,
-      "last_run_utc": "2026-12-10 14:47:37.837000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Self-updating public frontier merge with standalone validator & holder attribution.",
-      "expanded_takeaway": "Replays attached public program outputs through an independent Python validator, retains the shortest valid program per puzzle, and emits source_table.csv attributing every puzzle's frontier holder.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
       "kernel_ref": "atakanaldemir/santa-2026-joint-recipes-for-large-puzzles",
       "kaggle_url": "https://www.kaggle.com/code/atakanaldemir/santa-2026-joint-recipes-for-large-puzzles",
       "title": "Santa 2026 | Joint Recipes for Large Puzzles",
       "author": "Atakan Aldemir",
       "public_lb_score": null,
-      "total_votes": 32,
+      "total_votes": 33,
       "last_run_utc": "2026-11-25 21:41:05.143000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2572,7 +2609,7 @@
       "title": "Public Merge",
       "author": "Ángel Jacinto Sánchez Ruiz",
       "public_lb_score": null,
-      "total_votes": 32,
+      "total_votes": 33,
       "last_run_utc": "2026-11-21 10:35:28.207000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2585,32 +2622,13 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "zhurunda/santa-2026-verified-frontier-cf-audit",
-      "kaggle_url": "https://www.kaggle.com/code/zhurunda/santa-2026-verified-frontier-cf-audit",
-      "title": "Santa 2026 Verified Frontier CF Audit",
-      "author": "ZhuRunda",
-      "public_lb_score": null,
-      "total_votes": 31,
-      "last_run_utc": "2026-12-10 12:48:16.953000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Backward, Overshoot & Algebraic CF",
-        "Fast Validators, Audits & EDA"
-      ],
-      "primary_paradigm": "Backward, Overshoot & Algebraic CF",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Verified 125,110 frontier replay paired with Continued-Fraction & register audit.",
-      "expanded_takeaway": "Combines an exact replay of the 125,110 public frontier with a Continued-Fraction (CF) hidden-seed and register-wall diagnostic audit synced to a companion verified-programs dataset.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
       "kernel_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
       "kaggle_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
       "title": "🐈‍⬛ Santa 2026 | The Elf Calculator X-Ray",
       "author": "Krizsó Gergely",
       "public_lb_score": null,
-      "total_votes": 30,
-      "last_run_utc": "2026-12-08 17:24:18.793000",
+      "total_votes": 31,
+      "last_run_utc": "2026-12-12 07:05:14.620000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -2619,6 +2637,42 @@
       "paradigm_generation": "Diagnostic / Technique Study",
       "key_mechanism": "Register-by-register visual X-ray & exclusive-vs-shared cost breakdown (125,110).",
       "expanded_takeaway": "Visualizes step-by-step register execution on the 125,110 frontier (4.651 ops/new target), separates exclusive target cost from shared scaffolding, and evaluates in-place 48-register instruction rewrites.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "jinusun/santa-2026-lb-124-496-register-wall-atlas",
+      "kaggle_url": "https://www.kaggle.com/code/jinusun/santa-2026-lb-124-496-register-wall-atlas",
+      "title": "Santa 2026 | LB 124,496 | Register Wall Atlas",
+      "author": "jindata",
+      "public_lb_score": 124496,
+      "total_votes": 30,
+      "last_run_utc": "2026-12-13 12:17:40.273000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "48-Register Allocation & Compaction"
+      ],
+      "primary_paradigm": "48-Register Allocation & Compaction",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "48-register occupancy atlas across the live frontier with spill proofs.",
+      "expanded_takeaway": "Profiles live-value occupancy across all 1,000 frontier programs and exhibits concrete puzzles (such as scored_0129) where a shorter value-set exists mathematically yet exceeds the 48-register hardware wall.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "navneetprabhat/santa-2026-beam-dictionary-explained",
+      "kaggle_url": "https://www.kaggle.com/code/navneetprabhat/santa-2026-beam-dictionary-explained",
+      "title": "Santa 2026: [Beam + Dictionary] Explained",
+      "author": "Navneet Prabhat",
+      "public_lb_score": null,
+      "total_votes": 30,
+      "last_run_utc": "2026-12-13 07:10:25.970000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Beam Search & Wider Dictionary"
+      ],
+      "primary_paradigm": "Beam Search & Wider Dictionary",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Walkthrough of C++17 backward beam search + 0/1/2-op cheap-value dictionary.",
+      "expanded_takeaway": "Explains backward target synthesis using a cheap-value dictionary and beam pruning in compiled C++17, paired with an independent double-check validator and portfolio merge (125,149).",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2659,39 +2713,21 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "navneetprabhat/santa-2026-beam-dictionary-explained",
-      "kaggle_url": "https://www.kaggle.com/code/navneetprabhat/santa-2026-beam-dictionary-explained",
-      "title": "Santa 2026: [Beam + Dictionary] Explained",
-      "author": "Navneet Prabhat",
-      "public_lb_score": null,
-      "total_votes": 27,
-      "last_run_utc": "2026-12-10 07:07:12.797000",
-      "is_recent_72h": true,
+      "kernel_ref": "georgymamarin/santa-2026-lb-125-180-220-puzzles-at-the-wall",
+      "kaggle_url": "https://www.kaggle.com/code/georgymamarin/santa-2026-lb-125-180-220-puzzles-at-the-wall",
+      "title": "Santa 2026 | LB 125,180 · 220 Puzzles at the Wall",
+      "author": "Georgy Mamarin",
+      "public_lb_score": 125180,
+      "total_votes": 25,
+      "last_run_utc": "2026-12-05 14:56:36.277000",
+      "is_recent_72h": false,
       "paradigm_tags": [
-        "Beam Search & Wider Dictionary"
+        "Constructive Baselines & Starter Engines"
       ],
-      "primary_paradigm": "Beam Search & Wider Dictionary",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Walkthrough of C++17 backward beam search + 0/1/2-op cheap-value dictionary.",
-      "expanded_takeaway": "Explains backward target synthesis using a cheap-value dictionary and beam pruning in compiled C++17, paired with an independent double-check validator and portfolio merge (125,149).",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "jinusun/santa-2026-lb-124-833-register-wall-atlas",
-      "kaggle_url": "https://www.kaggle.com/code/jinusun/santa-2026-lb-124-833-register-wall-atlas",
-      "title": "Santa 2026 | LB 124,833 | Register Wall Atlas",
-      "author": "jindata",
-      "public_lb_score": 124833,
-      "total_votes": 26,
-      "last_run_utc": "2026-12-10 06:13:03.873000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "48-Register Allocation & Compaction"
-      ],
-      "primary_paradigm": "48-Register Allocation & Compaction",
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "48-register occupancy atlas across the live frontier with spill proofs.",
-      "expanded_takeaway": "Profiles live-value occupancy across all 1,000 frontier programs and exhibits concrete puzzles (such as scored_0129) where a shorter value-set exists mathematically yet exceeds the 48-register hardware wall.",
+      "key_mechanism": "Deep frontier dissection: lineage recombination, helper reuse & cold puzzles.",
+      "expanded_takeaway": "Runs a 7-rule self-tested validator over the public frontier tracker and analyzes first-target cost asymmetry, multi-lineage recombination, helper-value reuse, and documented negative experiments near the 125.1k wall.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2719,7 +2755,7 @@
       "author": "Sung Heo",
       "public_lb_score": null,
       "total_votes": 25,
-      "last_run_utc": "2026-12-10 13:26:11.027000",
+      "last_run_utc": "2026-12-13 12:41:21.740000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -2749,39 +2785,21 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "mzishran/santa-2026-verified-frontier-tail-search",
-      "kaggle_url": "https://www.kaggle.com/code/mzishran/santa-2026-verified-frontier-tail-search",
-      "title": "Santa 2026 | Verified Frontier & Tail Search",
+      "kernel_ref": "mzishran/santa-2026-cycle-cut-recipe-search",
+      "kaggle_url": "https://www.kaggle.com/code/mzishran/santa-2026-cycle-cut-recipe-search",
+      "title": "Santa 2026 | Cycle-Cut Recipe Search",
       "author": "Mirza Ishran",
       "public_lb_score": null,
       "total_votes": 25,
-      "last_run_utc": "2026-12-09 13:48:06.677000",
+      "last_run_utc": "2026-12-10 18:35:00.020000",
       "is_recent_72h": true,
       "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
+        "Value-DAG & Graph Rewrites"
       ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "primary_paradigm": "Value-DAG & Graph Rewrites",
       "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Dual-validator portfolio merge paired with exact tail-suffix search & local rewrites.",
-      "expanded_takeaway": "Merges attached public banks under dual independent exact referees, then runs bounded tail-suffix rewrites (TAIL_LIMIT=16) and optional triwalk search to discard unused tail intermediates while verifying output CSV checksums.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "georgymamarin/santa-2026-lb-125-180-220-puzzles-at-the-wall",
-      "kaggle_url": "https://www.kaggle.com/code/georgymamarin/santa-2026-lb-125-180-220-puzzles-at-the-wall",
-      "title": "Santa 2026 | LB 125,180 · 220 Puzzles at the Wall",
-      "author": "Georgy Mamarin",
-      "public_lb_score": 125180,
-      "total_votes": 24,
-      "last_run_utc": "2026-12-05 14:56:36.277000",
-      "is_recent_72h": false,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Deep frontier dissection: lineage recombination, helper reuse & cold puzzles.",
-      "expanded_takeaway": "Runs a 7-rule self-tested validator over the public frontier tracker and analyzes first-target cost asymmetry, multi-lineage recombination, helper-value reuse, and documented negative experiments near the 125.1k wall.",
+      "key_mechanism": "SSA-profiled portfolio merge + pooled arithmetic recipe search with iterative cycle cuts.",
+      "expanded_takeaway": "Replays and profiles attached portfolios for SSA liveness and peak register pressure, then optimizes a pooled arithmetic-recipe catalog via bounded search and iterative cycle cuts (MAX_CYCLE_CUTS=32) with exact 48-register replay verification.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2800,6 +2818,24 @@
       "paradigm_generation": "Gen 3 · Source-Aware & Graph Rewrites",
       "key_mechanism": "Validated public milestone series + shifted-GCD hidden shared-factor analysis.",
       "expanded_takeaway": "Replays validated public milestone submissions while illustrating helper-step cost ratios and shifted pairwise GCD detection (gcd(t_i - e_i, t_j - e_j), |e| <= 24) to uncover hidden common factors across targets.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "lightningv08/124-530-santa-2026-cuda-meet-in-the-middle",
+      "kaggle_url": "https://www.kaggle.com/code/lightningv08/124-530-santa-2026-cuda-meet-in-the-middle",
+      "title": "124,530 | Santa 2026 · CUDA Meet-in-the-Middle",
+      "author": "Vladislav Lavrentev",
+      "public_lb_score": 124530,
+      "total_votes": 23,
+      "last_run_utc": "2026-12-12 15:41:24.467000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "CUDA 64-bit Meet-in-the-Middle with conditional donor intermediates (-10 ops to 124,530).",
+      "expanded_takeaway": "Rewrites donor branches to create conditional intermediates reused by another branch, probing exact 64-bit GPU hash tables (T-R, R-T, T+R) up to depth 2 before validating acyclicity, reachable union cost, and 48-register scheduling—saving 10 instructions across 9 puzzles down to 124,530.",
       "digest_source": "Verified Source Digest"
     },
     {
@@ -2857,12 +2893,30 @@
       "digest_source": "Verified Source Digest"
     },
     {
+      "kernel_ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-124-496",
+      "title": "search animated in 3blue1brown style | 124,496",
+      "author": "Victor Barbarich",
+      "public_lb_score": 124496,
+      "total_votes": 20,
+      "last_run_utc": "2026-12-13 12:12:01.177000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "3Blue1Brown-style Manim animation visualizing arithmetic program compression.",
+      "expanded_takeaway": "Visually animates step-by-step how arithmetic straight-line programs shrink during local search on a compact toy puzzle, bundled with the merged 125,114 submission. Ideal intuitive visual introduction.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
       "kernel_ref": "rosswade/santa-2026-value-set-walk-proved-127-984",
       "kaggle_url": "https://www.kaggle.com/code/rosswade/santa-2026-value-set-walk-proved-127-984",
       "title": "Santa 2026 | Value-Set Walk, Proved | 127,984",
       "author": "Ross Wade",
       "public_lb_score": 127984,
-      "total_votes": 19,
+      "total_votes": 20,
       "last_run_utc": "2026-11-26 10:35:36.850000",
       "is_recent_72h": false,
       "paradigm_tags": [
@@ -2870,9 +2924,27 @@
       ],
       "primary_paradigm": "Constructive Baselines & Starter Engines",
       "paradigm_generation": "Gen 3 · Source-Aware & Graph Rewrites",
-      "key_mechanism": "Constructive Baselines & Starter Engines pipeline reporting LB 127,984.",
-      "expanded_takeaway": "Automatically indexed public Kaggle notebook tagged under Constructive Baselines & Starter Engines (reported LB 127,984, 19 votes). Open the linked source notebook directly on Kaggle to inspect implementation details.",
-      "digest_source": "Auto Paradigm Summary"
+      "key_mechanism": "Formal lower bounds, GPU MITM single-target optimality certificates & bit-parallel value-set walk.",
+      "expanded_takeaway": "Proves formal target and counting-floor bounds, certifies local optimality on small puzzles and single-target chains via GPU MITM kernels (gpu_mitm2.py / lns_gpu.py), and ships an independent bit-parallel value-set walk with value-set crossover and cone rebuild.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "hillsidecollective/hillside-open-frontier-verified",
+      "kaggle_url": "https://www.kaggle.com/code/hillsidecollective/hillside-open-frontier-verified",
+      "title": "Hillside Open Frontier Verified",
+      "author": "Hillside Collective",
+      "public_lb_score": null,
+      "total_votes": 20,
+      "last_run_utc": "2026-12-12 20:55:16.897000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Automated rolling release notebook replaying the Hillside open frontier bank.",
+      "expanded_takeaway": "Continuously updated release checkpoint replaying all 1,000 programs from the Hillside open frontier dataset through an independent 48-register exact VM verifier with per-release delta logging.",
+      "digest_source": "Verified Source Digest"
     },
     {
       "kernel_ref": "eldlabl0/elf-calculato-structural-analysis",
@@ -2882,7 +2954,7 @@
       "public_lb_score": null,
       "total_votes": 19,
       "last_run_utc": "2026-12-07 21:16:00.583000",
-      "is_recent_72h": true,
+      "is_recent_72h": false,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
       ],
@@ -2911,24 +2983,6 @@
       "digest_source": "Auto Paradigm Summary"
     },
     {
-      "kernel_ref": "lightningv08/santa-2026-shared-intermediates-cuda-cofactors",
-      "kaggle_url": "https://www.kaggle.com/code/lightningv08/santa-2026-shared-intermediates-cuda-cofactors",
-      "title": "Santa 2026 | Shared Intermediates & CUDA Cofactors",
-      "author": "Vladislav Lavrentev",
-      "public_lb_score": null,
-      "total_votes": 19,
-      "last_run_utc": "2026-11-18 19:42:59.850000",
-      "is_recent_72h": false,
-      "paradigm_tags": [
-        "Backward, Overshoot & Algebraic CF"
-      ],
-      "primary_paradigm": "Backward, Overshoot & Algebraic CF",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Backward, Overshoot & Algebraic CF diagnostic or technique study.",
-      "expanded_takeaway": "Automatically indexed community study tagged under Backward, Overshoot & Algebraic CF (19 votes). Open the linked Kaggle notebook for full analysis and code.",
-      "digest_source": "Auto Paradigm Summary"
-    },
-    {
       "kernel_ref": "avikdas567/straight-line-program-synthesis-via-w-naf-chains",
       "kaggle_url": "https://www.kaggle.com/code/avikdas567/straight-line-program-synthesis-via-w-naf-chains",
       "title": "Straight-Line Program Synthesis via w-NAF Chains",
@@ -2945,24 +2999,6 @@
       "key_mechanism": "Beam Search & Wider Dictionary diagnostic or technique study.",
       "expanded_takeaway": "Automatically indexed community study tagged under Beam Search & Wider Dictionary (19 votes). Open the linked Kaggle notebook for full analysis and code.",
       "digest_source": "Auto Paradigm Summary"
-    },
-    {
-      "kernel_ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-124-818",
-      "title": "search animated in 3blue1brown style | 124,818",
-      "author": "Victor Barbarich",
-      "public_lb_score": 124818,
-      "total_votes": 18,
-      "last_run_utc": "2026-12-10 13:11:48.570000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "3Blue1Brown-style Manim animation visualizing arithmetic program compression.",
-      "expanded_takeaway": "Visually animates step-by-step how arithmetic straight-line programs shrink during local search on a compact toy puzzle, bundled with the merged 125,114 submission. Ideal intuitive visual introduction.",
-      "digest_source": "Verified Source Digest"
     },
     {
       "kernel_ref": "rosswade/santa-2026-elf-calculator-proved-128-147",
@@ -2983,154 +3019,107 @@
       "digest_source": "Auto Paradigm Summary"
     },
     {
-      "kernel_ref": "hillsidecollective/hillside-open-frontier-verified",
-      "kaggle_url": "https://www.kaggle.com/code/hillsidecollective/hillside-open-frontier-verified",
-      "title": "Hillside Open Frontier Verified",
-      "author": "Hillside Collective",
+      "kernel_ref": "leoprovorov/single-agent-anytime-patch",
+      "kaggle_url": "https://www.kaggle.com/code/leoprovorov/single-agent-anytime-patch",
+      "title": "♫ Single Agent Anytime Patch",
+      "author": "AlekseiProvorov",
       "public_lb_score": null,
       "total_votes": 18,
-      "last_run_utc": "2026-12-10 07:24:24.873000",
+      "last_run_utc": "2026-12-10 21:09:51.263000",
       "is_recent_72h": true,
       "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
+        "AI-Assisted Code Synthesis"
       ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "primary_paradigm": "AI-Assisted Code Synthesis",
       "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Automated rolling release notebook replaying the Hillside open frontier bank.",
-      "expanded_takeaway": "Continuously updated release checkpoint replaying all 1,000 programs from the Hillside open frontier dataset through an independent 48-register exact VM verifier with per-release delta logging.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "areebbb/santa-2026-every-value-zero-savings-and-why",
-      "kaggle_url": "https://www.kaggle.com/code/areebbb/santa-2026-every-value-zero-savings-and-why",
-      "title": "Santa 2026 | Every Value, Zero Savings (and Why)",
-      "author": "Areeb Ali",
-      "public_lb_score": null,
-      "total_votes": 17,
-      "last_run_utc": "2026-11-23 21:53:03.273000",
-      "is_recent_72h": false,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Diagnostic / Technique Study",
-      "key_mechanism": "Constructive Baselines & Starter Engines diagnostic or technique study.",
-      "expanded_takeaway": "Automatically indexed community study tagged under Constructive Baselines & Starter Engines (17 votes). Open the linked Kaggle notebook for full analysis and code.",
-      "digest_source": "Auto Paradigm Summary"
-    },
-    {
-      "kernel_ref": "bytetraveller/santa-2026-124842-verified-frontier",
-      "kaggle_url": "https://www.kaggle.com/code/bytetraveller/santa-2026-124842-verified-frontier",
-      "title": "Santa 2026 124842 Verified Frontier",
-      "author": "ByteTraveller",
-      "public_lb_score": 124842,
-      "total_votes": 16,
-      "last_run_utc": "2026-12-10 01:56:32.840000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Verified 1,000-puzzle frontier audit with structural distribution breakdown.",
-      "expanded_takeaway": "Replays and audits the full 1,000-puzzle frontier submission with per-puzzle length and structural profiling, useful for inspecting cost concentration across the test set.",
+      "key_mechanism": "Equal-clock head-to-head race between compiled C++ triwalk and LNS on 3 weeks of puzzles.",
+      "expanded_takeaway": "Benchmarks compiled C++ triwalk versus LNS under identical per-puzzle CPU budgets across both Nov-20 historical snapshots and the freshest sub-125k frontier programs, revealing which puzzles favor triple-swap annealing versus cone-rebuild moves.",
       "digest_source": "Verified Source Digest"
     }
   ],
   "paradigm_adoption_stats": [
     {
       "paradigm": "Multi-Engine & Portfolio Ensembling",
-      "notebook_count": 23,
+      "notebook_count": 21,
       "scored_notebook_count": 12,
-      "total_votes": 980,
-      "best_lb_score": 124818,
+      "total_votes": 1016,
+      "best_lb_score": 124529,
       "median_lb_score": 128778,
       "top_notebook_title": "Santa 2026 | Multi-Engine Frontier | LB 127,305",
       "top_notebook_url": "https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-305",
-      "top_notebook_votes": 135
+      "top_notebook_votes": 136
     },
     {
       "paradigm": "Constructive Baselines & Starter Engines",
-      "notebook_count": 37,
+      "notebook_count": 35,
       "scored_notebook_count": 11,
-      "total_votes": 918,
-      "best_lb_score": 124818,
-      "median_lb_score": 124848,
+      "total_votes": 937,
+      "best_lb_score": 124496,
+      "median_lb_score": 125178,
       "top_notebook_title": "Santa 2026 | Verified Frontier | LB 125,178",
       "top_notebook_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-125-178",
       "top_notebook_votes": 131
     },
     {
+      "paradigm": "Live Annealing & Local Search",
+      "notebook_count": 5,
+      "scored_notebook_count": 2,
+      "total_votes": 388,
+      "best_lb_score": 124496,
+      "median_lb_score": 124754,
+      "top_notebook_title": "Santa 2026 | Triwalk Live Annealing | LB 125,012",
+      "top_notebook_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-012",
+      "top_notebook_votes": 182
+    },
+    {
       "paradigm": "Fast Validators, Audits & EDA",
       "notebook_count": 6,
       "scored_notebook_count": 0,
-      "total_votes": 364,
+      "total_votes": 380,
       "best_lb_score": null,
       "median_lb_score": null,
       "top_notebook_title": "Santa 2026 | Best public score + dataset + fails",
       "top_notebook_url": "https://www.kaggle.com/code/asteriospanoras/santa-2026-best-public-score-dataset-fails",
-      "top_notebook_votes": 114
-    },
-    {
-      "paradigm": "Live Annealing & Local Search",
-      "notebook_count": 4,
-      "scored_notebook_count": 2,
-      "total_votes": 339,
-      "best_lb_score": 124818,
-      "median_lb_score": 124915,
-      "top_notebook_title": "Santa 2026 | Triwalk Live Annealing | LB 125,012",
-      "top_notebook_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-012",
-      "top_notebook_votes": 176
+      "top_notebook_votes": 116
     },
     {
       "paradigm": "Value-DAG & Graph Rewrites",
-      "notebook_count": 5,
+      "notebook_count": 6,
       "scored_notebook_count": 1,
-      "total_votes": 240,
+      "total_votes": 268,
       "best_lb_score": 130841,
       "median_lb_score": 130841,
       "top_notebook_title": "Santa 2026 Arithmetic Graph Rewrites",
       "top_notebook_url": "https://www.kaggle.com/code/bikrambasnet1/santa-2026-arithmetic-graph-rewrites",
-      "top_notebook_votes": 71
+      "top_notebook_votes": 73
     },
     {
       "paradigm": "48-Register Allocation & Compaction",
       "notebook_count": 5,
       "scored_notebook_count": 1,
-      "total_votes": 217,
-      "best_lb_score": 124833,
-      "median_lb_score": 124833,
+      "total_votes": 247,
+      "best_lb_score": 124496,
+      "median_lb_score": 124496,
       "top_notebook_title": "Rudolph the Red-Nosed Register Allocator",
       "top_notebook_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
-      "top_notebook_votes": 91
+      "top_notebook_votes": 113
     },
     {
       "paradigm": "Beam Search & Wider Dictionary",
       "notebook_count": 4,
       "scored_notebook_count": 2,
-      "total_votes": 166,
-      "best_lb_score": 124818,
-      "median_lb_score": 143909,
+      "total_votes": 171,
+      "best_lb_score": 124496,
+      "median_lb_score": 143748,
       "top_notebook_title": "Santa 2026: Wider Dictionary + Portfolio [163k]",
       "top_notebook_url": "https://www.kaggle.com/code/konbu17/santa-2026-wider-dictionary-portfolio-163k",
       "top_notebook_votes": 86
     },
     {
-      "paradigm": "Backward, Overshoot & Algebraic CF",
-      "notebook_count": 4,
-      "scored_notebook_count": 0,
-      "total_votes": 146,
-      "best_lb_score": null,
-      "median_lb_score": null,
-      "top_notebook_title": "Elf Calc | Backward Frontier Rewrite",
-      "top_notebook_url": "https://www.kaggle.com/code/avazaku/elf-calc-backward-frontier-rewrite",
-      "top_notebook_votes": 53
-    },
-    {
       "paradigm": "LNS & CP-SAT Recombination",
-      "notebook_count": 3,
+      "notebook_count": 5,
       "scored_notebook_count": 2,
-      "total_votes": 130,
+      "total_votes": 139,
       "best_lb_score": 124906,
       "median_lb_score": 128581,
       "top_notebook_title": "Santa 2026 | LNS + CP-SAT Recombine | LB 132,256",
@@ -3138,44 +3127,37 @@
       "top_notebook_votes": 74
     },
     {
+      "paradigm": "Backward, Overshoot & Algebraic CF",
+      "notebook_count": 5,
+      "scored_notebook_count": 0,
+      "total_votes": 135,
+      "best_lb_score": null,
+      "median_lb_score": null,
+      "top_notebook_title": "Elf Calc | Backward Frontier Rewrite",
+      "top_notebook_url": "https://www.kaggle.com/code/avazaku/elf-calc-backward-frontier-rewrite",
+      "top_notebook_votes": 53
+    },
+    {
       "paradigm": "AI-Assisted Code Synthesis",
-      "notebook_count": 1,
+      "notebook_count": 2,
       "scored_notebook_count": 1,
-      "total_votes": 46,
+      "total_votes": 65,
       "best_lb_score": 128524,
       "median_lb_score": 128524,
       "top_notebook_title": "Santa 2026: Claude Coding | LB: 128524",
       "top_notebook_url": "https://www.kaggle.com/code/wilanw/santa-2026-claude-coding-lb-128524",
-      "top_notebook_votes": 46
+      "top_notebook_votes": 47
     }
   ],
   "fresh_updates_72h": [
     {
-      "kernel_ref": "ozertuu/santa-2026-sota-portfolio-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-124-818",
-      "title": "Santa 2026 | SOTA Portfolio | LB 124,818",
-      "author": "Ertuğrul Özer",
-      "public_lb_score": 124818,
-      "total_votes": 89,
-      "last_run_utc": "2026-12-10 12:28:14.357000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Multi-Engine & Portfolio Ensembling"
-      ],
-      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Per-puzzle verified best-of portfolio tracking the current public frontier.",
-      "expanded_takeaway": "Consolidates verified shortest valid programs across public engines into a single reproducible portfolio baseline. Useful as a clean benchmark anchor when evaluating whether a new local solver beats the merged public wall.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-818",
-      "title": "Santa 2026 | Deep Rebuild Annealing | LB 124,818",
+      "kernel_ref": "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496",
+      "title": "Santa 2026 | Deep Rebuild Annealing | LB 124,496",
       "author": "goodpjw2008",
-      "public_lb_score": 124818,
-      "total_votes": 66,
-      "last_run_utc": "2026-12-10 12:21:45.177000",
+      "public_lb_score": 124496,
+      "total_votes": 98,
+      "last_run_utc": "2026-12-13 11:51:40.827000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Live Annealing & Local Search"
@@ -3187,13 +3169,13 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-818",
-      "title": "Santa 2026 | HYPERWALK Pollard-Rho | LB 124,818",
+      "kernel_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496",
+      "title": "Santa 2026 | HYPERWALK Pollard-Rho | LB 124,496",
       "author": "Sefa Çiçek",
-      "public_lb_score": 124818,
-      "total_votes": 36,
-      "last_run_utc": "2026-12-10 12:29:27.660000",
+      "public_lb_score": 124496,
+      "total_votes": 53,
+      "last_run_utc": "2026-12-13 12:04:37.443000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
@@ -3205,13 +3187,13 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-818",
-      "title": "Santa 2026 | Beam-Dict Open Frontier | LB 124,818",
+      "kernel_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496",
+      "title": "Santa 2026 | Beam-Dict Open Frontier | LB 124,496",
       "author": "Sefa Çiçek",
-      "public_lb_score": 124818,
-      "total_votes": 34,
-      "last_run_utc": "2026-12-10 12:29:31.617000",
+      "public_lb_score": 124496,
+      "total_votes": 36,
+      "last_run_utc": "2026-12-13 12:04:38.677000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Beam Search & Wider Dictionary"
@@ -3223,31 +3205,13 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-818",
-      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-124-818",
-      "title": "search animated in 3blue1brown style | 124,818",
-      "author": "Victor Barbarich",
-      "public_lb_score": 124818,
-      "total_votes": 18,
-      "last_run_utc": "2026-12-10 13:11:48.570000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Constructive Baselines & Starter Engines"
-      ],
-      "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "3Blue1Brown-style Manim animation visualizing arithmetic program compression.",
-      "expanded_takeaway": "Visually animates step-by-step how arithmetic straight-line programs shrink during local search on a compact toy puzzle, bundled with the merged 125,114 submission. Ideal intuitive visual introduction.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "jinusun/santa-2026-lb-124-833-register-wall-atlas",
-      "kaggle_url": "https://www.kaggle.com/code/jinusun/santa-2026-lb-124-833-register-wall-atlas",
-      "title": "Santa 2026 | LB 124,833 | Register Wall Atlas",
+      "kernel_ref": "jinusun/santa-2026-lb-124-496-register-wall-atlas",
+      "kaggle_url": "https://www.kaggle.com/code/jinusun/santa-2026-lb-124-496-register-wall-atlas",
+      "title": "Santa 2026 | LB 124,496 | Register Wall Atlas",
       "author": "jindata",
-      "public_lb_score": 124833,
-      "total_votes": 26,
-      "last_run_utc": "2026-12-10 06:13:03.873000",
+      "public_lb_score": 124496,
+      "total_votes": 30,
+      "last_run_utc": "2026-12-13 12:17:40.273000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "48-Register Allocation & Compaction"
@@ -3259,31 +3223,67 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "raunakdey07/santa-2026-elf-calculator-124-833",
-      "kaggle_url": "https://www.kaggle.com/code/raunakdey07/santa-2026-elf-calculator-124-833",
-      "title": "Santa 2026 Elf Calculator | 124,833",
-      "author": "Raunak Dey",
-      "public_lb_score": 124833,
-      "total_votes": 9,
-      "last_run_utc": "2026-12-10 07:19:43.950000",
+      "kernel_ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-496",
+      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-124-496",
+      "title": "search animated in 3blue1brown style | 124,496",
+      "author": "Victor Barbarich",
+      "public_lb_score": 124496,
+      "total_votes": 20,
+      "last_run_utc": "2026-12-13 12:12:01.177000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
       ],
       "primary_paradigm": "Constructive Baselines & Starter Engines",
       "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Verified best-of merge followed by targeted LNS polishing.",
-      "expanded_takeaway": "Starts from a strictly replayed best-of public merge across all 1,000 puzzles and applies targeted Large Neighborhood Search (LNS) polishing passes to trim marginal redundant operations.",
+      "key_mechanism": "3Blue1Brown-style Manim animation visualizing arithmetic program compression.",
+      "expanded_takeaway": "Visually animates step-by-step how arithmetic straight-line programs shrink during local search on a compact toy puzzle, bundled with the merged 125,114 submission. Ideal intuitive visual introduction.",
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "jakiduy/santa-2026-sota-portfolio-merge-lb-124-838",
-      "kaggle_url": "https://www.kaggle.com/code/jakiduy/santa-2026-sota-portfolio-merge-lb-124-838",
-      "title": "Santa 2026 | SOTA Portfolio Merge | LB 124,838",
+      "kernel_ref": "ozertuu/santa-2026-sota-portfolio-lb-124-529",
+      "kaggle_url": "https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-124-529",
+      "title": "Santa 2026 | SOTA Portfolio | LB 124,529",
+      "author": "Ertuğrul Özer",
+      "public_lb_score": 124529,
+      "total_votes": 111,
+      "last_run_utc": "2026-12-12 16:26:00.603000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Multi-Engine & Portfolio Ensembling"
+      ],
+      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "Per-puzzle verified best-of portfolio tracking the current public frontier.",
+      "expanded_takeaway": "Consolidates verified shortest valid programs across public engines into a single reproducible portfolio baseline. Useful as a clean benchmark anchor when evaluating whether a new local solver beats the merged public wall.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "lightningv08/124-530-santa-2026-cuda-meet-in-the-middle",
+      "kaggle_url": "https://www.kaggle.com/code/lightningv08/124-530-santa-2026-cuda-meet-in-the-middle",
+      "title": "124,530 | Santa 2026 · CUDA Meet-in-the-Middle",
+      "author": "Vladislav Lavrentev",
+      "public_lb_score": 124530,
+      "total_votes": 23,
+      "last_run_utc": "2026-12-12 15:41:24.467000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Constructive Baselines & Starter Engines"
+      ],
+      "primary_paradigm": "Constructive Baselines & Starter Engines",
+      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
+      "key_mechanism": "CUDA 64-bit Meet-in-the-Middle with conditional donor intermediates (-10 ops to 124,530).",
+      "expanded_takeaway": "Rewrites donor branches to create conditional intermediates reused by another branch, probing exact 64-bit GPU hash tables (T-R, R-T, T+R) up to depth 2 before validating acyclicity, reachable union cost, and 48-register scheduling—saving 10 instructions across 9 puzzles down to 124,530.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "kaggle_url": "https://www.kaggle.com/code/jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "title": "Santa 2026 | SOTA Portfolio Merge | LB 124,795",
       "author": "Jakiduy",
-      "public_lb_score": 124838,
+      "public_lb_score": 124795,
       "total_votes": 14,
-      "last_run_utc": "2026-12-10 05:17:16.417000",
+      "last_run_utc": "2026-12-13 04:51:16.950000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Multi-Engine & Portfolio Ensembling"
@@ -3295,76 +3295,75 @@
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "bytetraveller/santa-2026-124842-verified-frontier",
-      "kaggle_url": "https://www.kaggle.com/code/bytetraveller/santa-2026-124842-verified-frontier",
-      "title": "Santa 2026 124842 Verified Frontier",
-      "author": "ByteTraveller",
-      "public_lb_score": 124842,
-      "total_votes": 16,
-      "last_run_utc": "2026-12-10 01:56:32.840000",
+      "kernel_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "kaggle_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "title": "Rudolph the Red-Nosed Register Allocator",
+      "author": "alex chilton",
+      "public_lb_score": null,
+      "total_votes": 113,
+      "last_run_utc": "2026-12-13 13:00:59.780000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "48-Register Allocation & Compaction"
+      ],
+      "primary_paradigm": "48-Register Allocation & Compaction",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Next-use / Belady-inspired 48-register allocator + self-contained C++ solver.",
+      "expanded_takeaway": "Walks cleanly through an exact verifier, 5-family puzzle EDA, and an in-notebook C++ solver centered on next-use register eviction—a must-read for register-constrained scheduling.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
+      "kaggle_url": "https://www.kaggle.com/code/evgendvorkin/santa-2026-inside-the-elf-s-calculator",
+      "title": "Santa 2026 | Inside the Elf's Calculator 🔍",
+      "author": "Дворкин Евгений Владимирович",
+      "public_lb_score": null,
+      "total_votes": 112,
+      "last_run_utc": "2026-12-13 09:28:18.603000",
+      "is_recent_72h": true,
+      "paradigm_tags": [
+        "Fast Validators, Audits & EDA"
+      ],
+      "primary_paradigm": "Fast Validators, Audits & EDA",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Deep structural EDA of the Elf Calculator rules, targets & bit-width anatomy.",
+      "expanded_takeaway": "Breaks down the mathematical structure of the 1,000 scored puzzles—target distributions, starting-value patterns, and value-limit regimes—giving strong intuition before designing custom search operators.",
+      "digest_source": "Verified Source Digest"
+    },
+    {
+      "kernel_ref": "leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "kaggle_url": "https://www.kaggle.com/code/leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "title": "🔓 Cut & Regrow | Value-Set Search, Santa 2026",
+      "author": "AlekseiProvorov",
+      "public_lb_score": null,
+      "total_votes": 86,
+      "last_run_utc": "2026-12-13 12:01:51.160000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
       ],
       "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Verified 1,000-puzzle frontier audit with structural distribution breakdown.",
-      "expanded_takeaway": "Replays and audits the full 1,000-puzzle frontier submission with per-puzzle length and structural profiling, useful for inspecting cost concentration across the test set.",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Live in-notebook Cut & Regrow private-cone search (C++ LNS v3, 8-min run on freshest puzzles).",
+      "expanded_takeaway": "Demonstrates removing a target and its exclusive helper cone ('cut') then regrowing via 1-to-3-step meet-in-the-middle hash lookups and register-pressure list scheduling, prioritizing recently compressed frontier puzzles in a live 8-minute multi-core C++ pass.",
       "digest_source": "Verified Source Digest"
     },
     {
-      "kernel_ref": "kindasomethin/santa-2026-exact-portfolio-frontier-124906",
-      "kaggle_url": "https://www.kaggle.com/code/kindasomethin/santa-2026-exact-portfolio-frontier-124906",
-      "title": "Santa 2026 | Exact Portfolio Frontier [124906]",
-      "author": "Pratham Jain",
-      "public_lb_score": 124906,
-      "total_votes": 56,
-      "last_run_utc": "2026-12-09 16:53:18.513000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Multi-Engine & Portfolio Ensembling",
-        "LNS & CP-SAT Recombination"
-      ],
-      "primary_paradigm": "Multi-Engine & Portfolio Ensembling",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Exact per-puzzle frontier portfolio recombination across public releases.",
-      "expanded_takeaway": "Selects and verifies exact per-puzzle shortest programs across public baselines, illustrating the narrow convergence band (~125,114–125,119) reached by pure portfolio recombination.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-012",
-      "kaggle_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-012",
-      "title": "Santa 2026 | Triwalk Live Annealing | LB 125,012",
-      "author": "goodpjw2008",
-      "public_lb_score": 125012,
-      "total_votes": 176,
-      "last_run_utc": "2026-12-08 12:26:49.640000",
-      "is_recent_72h": true,
-      "paradigm_tags": [
-        "Live Annealing & Local Search"
-      ],
-      "primary_paradigm": "Live Annealing & Local Search",
-      "paradigm_generation": "Gen 5 · Live Annealing & Verified Frontier",
-      "key_mechanism": "Live triwalk simulated annealing polishing public frontier programs in-session.",
-      "expanded_takeaway": "Applies a live local-search / triwalk simulated annealing pass directly on top of the current public frontier submission to squeeze remaining instruction slack. Best jumping-off point for tracking the live public ceiling.",
-      "digest_source": "Verified Source Digest"
-    },
-    {
-      "kernel_ref": "dennis6886/santa-2026-132391-step-public-baseline",
-      "kaggle_url": "https://www.kaggle.com/code/dennis6886/santa-2026-132391-step-public-baseline",
-      "title": "Santa 2026 | 132391-step Public Baseline",
-      "author": "奶龙",
-      "public_lb_score": 132391,
-      "total_votes": 81,
-      "last_run_utc": "2026-12-10 06:03:54.193000",
+      "kernel_ref": "viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it",
+      "kaggle_url": "https://www.kaggle.com/code/viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it",
+      "title": "100k is probably out of reach. trying to prove it",
+      "author": "Victor Barbarich",
+      "public_lb_score": null,
+      "total_votes": 70,
+      "last_run_utc": "2026-12-13 12:08:40.853000",
       "is_recent_72h": true,
       "paradigm_tags": [
         "Constructive Baselines & Starter Engines"
       ],
       "primary_paradigm": "Constructive Baselines & Starter Engines",
-      "paradigm_generation": "Gen 2 · LNS / CP-SAT Baselines",
-      "key_mechanism": "Long-running SHA-256-verified public program merge tracked down to the live frontier.",
-      "expanded_takeaway": "Continuously updated exact-arithmetic program merge spanning 300+ versions from the early 132,391 baseline down to the live public frontier, serving as a widely forked verified checkpoint.",
+      "paradigm_generation": "Diagnostic / Technique Study",
+      "key_mechanism": "Lower-bound barrier study (29,703 proven vs counting floor), register reordering (197/232 freed) & C++ LNS v3.",
+      "expanded_takeaway": "Analyzes why proving a 100k lower bound runs into an open complexity barrier while the sub-125k frontier sits ~10% above counting estimates; proves 197 of 232 48-register programs can be reordered to fewer live registers without extra steps, exhibits 49/50-register spills on scored_0450 and scored_0470, and ships compiled C++ LNS v3 with 3-value repair.",
       "digest_source": "Verified Source Digest"
     }
   ],
@@ -3408,16 +3407,16 @@
     {
       "stage": "Gen 5: Live Annealing",
       "paradigm": "Gen 5 · Live Annealing & Verified Frontier",
-      "score": 124818,
-      "delta": -1986,
+      "score": 124496,
+      "delta": -2308,
       "measure": "relative",
-      "reference_title": "Santa 2026 | SOTA Portfolio | LB 124,818",
-      "date_utc": "2026-12-10"
+      "reference_title": "Santa 2026 | Deep Rebuild Annealing | LB 124,496",
+      "date_utc": "2026-12-13"
     },
     {
       "stage": "Public Kernel Wall",
       "paradigm": "Best Public Notebook",
-      "score": 124818,
+      "score": 124496,
       "delta": 0,
       "measure": "total",
       "reference_title": "Best verified public notebook score",
@@ -3426,8 +3425,8 @@
     {
       "stage": "Open Frontier Gap",
       "paradigm": "Unbridged Sub-125k Research Gap",
-      "score": 122322,
-      "delta": -2496,
+      "score": 120800,
+      "delta": -3696,
       "measure": "relative",
       "reference_title": "Gap between Public Kernel Wall and Rank #1 Leader",
       "date_utc": ""
@@ -3435,7 +3434,7 @@
     {
       "stage": "Leaderboard #1",
       "paradigm": "Current Global Frontier",
-      "score": 122322,
+      "score": 120800,
       "delta": 0,
       "measure": "total",
       "reference_title": "Official Public Leaderboard #1",
@@ -6892,17 +6891,17 @@
     },
     {
       "date_utc": "2026-11-18",
-      "cumulative_teams": 118,
-      "daily_best_updates": 116,
+      "cumulative_teams": 117,
+      "daily_best_updates": 115,
       "observed_top1": 138786.0,
       "observed_top10": 141364.0,
-      "observed_top50": 173040.0,
-      "observed_top100": 411063.0
+      "observed_top50": 173062.0,
+      "observed_top100": 443097.0
     },
     {
       "date_utc": "2026-11-19",
-      "cumulative_teams": 452,
-      "daily_best_updates": 334,
+      "cumulative_teams": 449,
+      "daily_best_updates": 332,
       "observed_top1": 131856.0,
       "observed_top10": 137415.0,
       "observed_top50": 138184.0,
@@ -6910,35 +6909,35 @@
     },
     {
       "date_utc": "2026-11-20",
-      "cumulative_teams": 686,
-      "daily_best_updates": 234,
+      "cumulative_teams": 679,
+      "daily_best_updates": 230,
       "observed_top1": 131856.0,
       "observed_top10": 133943.0,
       "observed_top50": 134535.0,
-      "observed_top100": 135933.0
+      "observed_top100": 135939.0
     },
     {
       "date_utc": "2026-11-21",
-      "cumulative_teams": 862,
-      "daily_best_updates": 176,
-      "observed_top1": 131157.0,
-      "observed_top10": 132256.0,
-      "observed_top50": 132602.0,
-      "observed_top100": 133902.0
+      "cumulative_teams": 849,
+      "daily_best_updates": 170,
+      "observed_top1": 131328.0,
+      "observed_top10": 132258.0,
+      "observed_top50": 132617.0,
+      "observed_top100": 133943.0
     },
     {
       "date_utc": "2026-11-22",
-      "cumulative_teams": 1024,
-      "daily_best_updates": 162,
+      "cumulative_teams": 1008,
+      "daily_best_updates": 159,
       "observed_top1": 129944.0,
       "observed_top10": 130981.0,
-      "observed_top50": 132076.0,
-      "observed_top100": 132315.0
+      "observed_top50": 132084.0,
+      "observed_top100": 132347.0
     },
     {
       "date_utc": "2026-11-23",
-      "cumulative_teams": 1212,
-      "daily_best_updates": 188,
+      "cumulative_teams": 1191,
+      "daily_best_updates": 183,
       "observed_top1": 126154.0,
       "observed_top10": 128502.0,
       "observed_top50": 128520.0,
@@ -6946,156 +6945,183 @@
     },
     {
       "date_utc": "2026-11-24",
-      "cumulative_teams": 1381,
-      "daily_best_updates": 169,
+      "cumulative_teams": 1350,
+      "daily_best_updates": 159,
       "observed_top1": 125498.0,
-      "observed_top10": 128291.0,
-      "observed_top50": 128483.0,
-      "observed_top100": 128502.0
+      "observed_top10": 128292.0,
+      "observed_top50": 128485.0,
+      "observed_top100": 128504.0
     },
     {
       "date_utc": "2026-11-25",
-      "cumulative_teams": 1529,
-      "daily_best_updates": 148,
+      "cumulative_teams": 1492,
+      "daily_best_updates": 142,
       "observed_top1": 125498.0,
       "observed_top10": 128082.0,
       "observed_top50": 128228.0,
-      "observed_top100": 128295.0
+      "observed_top100": 128296.0
     },
     {
       "date_utc": "2026-11-26",
-      "cumulative_teams": 1675,
-      "daily_best_updates": 146,
+      "cumulative_teams": 1632,
+      "daily_best_updates": 140,
       "observed_top1": 125498.0,
       "observed_top10": 127538.0,
-      "observed_top50": 127980.0,
-      "observed_top100": 128141.0
+      "observed_top50": 127984.0,
+      "observed_top100": 128145.0
     },
     {
       "date_utc": "2026-11-27",
-      "cumulative_teams": 1800,
-      "daily_best_updates": 125,
+      "cumulative_teams": 1750,
+      "daily_best_updates": 118,
       "observed_top1": 125498.0,
       "observed_top10": 127174.0,
-      "observed_top50": 127395.0,
-      "observed_top100": 127680.0
+      "observed_top50": 127405.0,
+      "observed_top100": 127775.0
     },
     {
       "date_utc": "2026-11-28",
-      "cumulative_teams": 1923,
-      "daily_best_updates": 123,
+      "cumulative_teams": 1865,
+      "daily_best_updates": 115,
       "observed_top1": 125498.0,
       "observed_top10": 126798.0,
-      "observed_top50": 126892.0,
-      "observed_top100": 127321.0
+      "observed_top50": 126898.0,
+      "observed_top100": 127330.0
     },
     {
       "date_utc": "2026-11-29",
-      "cumulative_teams": 2065,
-      "daily_best_updates": 142,
+      "cumulative_teams": 2001,
+      "daily_best_updates": 136,
       "observed_top1": 124973.0,
-      "observed_top10": 126580.0,
-      "observed_top50": 126663.0,
-      "observed_top100": 126812.0
+      "observed_top10": 126584.0,
+      "observed_top50": 126669.0,
+      "observed_top100": 126821.0
     },
     {
       "date_utc": "2026-11-30",
-      "cumulative_teams": 2216,
-      "daily_best_updates": 151,
+      "cumulative_teams": 2144,
+      "daily_best_updates": 143,
       "observed_top1": 124510.0,
-      "observed_top10": 125271.0,
-      "observed_top50": 125291.0,
-      "observed_top100": 125303.0
+      "observed_top10": 125275.0,
+      "observed_top50": 125292.0,
+      "observed_top100": 126370.0
     },
     {
       "date_utc": "2026-12-01",
-      "cumulative_teams": 2389,
-      "daily_best_updates": 173,
+      "cumulative_teams": 2308,
+      "daily_best_updates": 164,
       "observed_top1": 124510.0,
-      "observed_top10": 125241.0,
+      "observed_top10": 125243.0,
       "observed_top50": 125263.0,
-      "observed_top100": 125269.0
+      "observed_top100": 125270.0
     },
     {
       "date_utc": "2026-12-02",
-      "cumulative_teams": 2543,
-      "daily_best_updates": 154,
+      "cumulative_teams": 2456,
+      "daily_best_updates": 148,
       "observed_top1": 124510.0,
-      "observed_top10": 125181.0,
+      "observed_top10": 125206.0,
       "observed_top50": 125251.0,
       "observed_top100": 125258.0
     },
     {
       "date_utc": "2026-12-03",
-      "cumulative_teams": 2716,
-      "daily_best_updates": 173,
+      "cumulative_teams": 2613,
+      "daily_best_updates": 157,
       "observed_top1": 123984.0,
-      "observed_top10": 125176.0,
-      "observed_top50": 125228.0,
-      "observed_top100": 125232.0
+      "observed_top10": 125181.0,
+      "observed_top50": 125229.0,
+      "observed_top100": 125233.0
     },
     {
       "date_utc": "2026-12-04",
-      "cumulative_teams": 2920,
-      "daily_best_updates": 204,
+      "cumulative_teams": 2795,
+      "daily_best_updates": 182,
       "observed_top1": 123770.0,
-      "observed_top10": 125089.0,
+      "observed_top10": 125163.0,
       "observed_top50": 125213.0,
-      "observed_top100": 125222.0
+      "observed_top100": 125224.0
     },
     {
       "date_utc": "2026-12-05",
-      "cumulative_teams": 3056,
-      "daily_best_updates": 136,
+      "cumulative_teams": 2908,
+      "daily_best_updates": 113,
       "observed_top1": 123770.0,
-      "observed_top10": 125041.0,
-      "observed_top50": 125180.0,
-      "observed_top100": 125207.0
+      "observed_top10": 125120.0,
+      "observed_top50": 125188.0,
+      "observed_top100": 125212.0
     },
     {
       "date_utc": "2026-12-06",
-      "cumulative_teams": 3250,
-      "daily_best_updates": 194,
+      "cumulative_teams": 3066,
+      "daily_best_updates": 158,
       "observed_top1": 122586.0,
-      "observed_top10": 124874.0,
-      "observed_top50": 125110.0,
-      "observed_top100": 125140.0
+      "observed_top10": 125016.0,
+      "observed_top50": 125115.0,
+      "observed_top100": 125158.0
     },
     {
       "date_utc": "2026-12-07",
-      "cumulative_teams": 3497,
-      "daily_best_updates": 247,
+      "cumulative_teams": 3253,
+      "daily_best_updates": 187,
       "observed_top1": 122586.0,
-      "observed_top10": 124510.0,
-      "observed_top50": 125050.0,
-      "observed_top100": 125063.0
+      "observed_top10": 124877.0,
+      "observed_top50": 125057.0,
+      "observed_top100": 125072.0
     },
     {
       "date_utc": "2026-12-08",
-      "cumulative_teams": 3771,
-      "daily_best_updates": 274,
+      "cumulative_teams": 3456,
+      "daily_best_updates": 203,
       "observed_top1": 122586.0,
-      "observed_top10": 124275.0,
-      "observed_top50": 124961.0,
-      "observed_top100": 125005.0
+      "observed_top10": 124874.0,
+      "observed_top50": 124997.0,
+      "observed_top100": 125027.0
     },
     {
       "date_utc": "2026-12-09",
-      "cumulative_teams": 4211,
-      "daily_best_updates": 440,
+      "cumulative_teams": 3694,
+      "daily_best_updates": 238,
       "observed_top1": 122586.0,
-      "observed_top10": 123900.0,
-      "observed_top50": 124845.0,
-      "observed_top100": 124903.0
+      "observed_top10": 124395.0,
+      "observed_top50": 124906.0,
+      "observed_top100": 124925.0
     },
     {
       "date_utc": "2026-12-10",
-      "cumulative_teams": 5333,
-      "daily_best_updates": 1122,
-      "observed_top1": 122322.0,
-      "observed_top10": 123272.0,
-      "observed_top50": 124373.0,
-      "observed_top100": 124647.0
+      "cumulative_teams": 3947,
+      "daily_best_updates": 253,
+      "observed_top1": 122425.0,
+      "observed_top10": 124359.0,
+      "observed_top50": 124810.0,
+      "observed_top100": 124819.0
+    },
+    {
+      "date_utc": "2026-12-11",
+      "cumulative_teams": 4230,
+      "daily_best_updates": 283,
+      "observed_top1": 122425.0,
+      "observed_top10": 123984.0,
+      "observed_top50": 124781.0,
+      "observed_top100": 124786.0
+    },
+    {
+      "date_utc": "2026-12-12",
+      "cumulative_teams": 4635,
+      "daily_best_updates": 405,
+      "observed_top1": 122039.0,
+      "observed_top10": 123574.0,
+      "observed_top50": 124490.0,
+      "observed_top100": 124524.0
+    },
+    {
+      "date_utc": "2026-12-13",
+      "cumulative_teams": 5696,
+      "daily_best_updates": 1061,
+      "observed_top1": 120800.0,
+      "observed_top10": 122839.0,
+      "observed_top50": 123920.0,
+      "observed_top100": 124339.0
     }
   ],
   "puzzle_structural_profile": {
@@ -7197,13 +7223,13 @@
       "regime": "Tier 2: Public Portfolio & Local Rewiring Wall (~132k → 125.1k)",
       "score_band": "125,000 – 132,500 ops",
       "mathematical_bottleneck": "Public notebooks combine dictionary lookup, LNS/CP-SAT recombination, and live simulated annealing (e.g., Triwalk Live Annealing) to compress local instruction schedules. Once public portfolios are ensembled, marginal gains collapse inside a narrow congestion cliff.",
-      "observed_evidence": "433 teams between Rank #100 (124,647) and Bronze Cutoff Rank #533 (124,818) are packed inside just 171 instructions (0.39 ops/rank)."
+      "observed_evidence": "469 teams between Rank #100 (124,339) and Bronze Cutoff Rank #569 (124,496) are packed inside just 157 instructions (0.33 ops/rank)."
     },
     {
       "regime": "Tier 3: Sub-125k to Sub-123k Mathematical Frontier (< 125,000 ops)",
-      "score_band": "122,322 – 124,999 ops",
+      "score_band": "120,800 – 124,999 ops",
       "mathematical_bottleneck": "Bridging the remaining gap requires breaking fixed-skeleton local optima across four public structural dimensions: (1) multi-target common sub-expression / Steiner DAG synthesis on 'shared' puzzles, (2) exact-division & smooth-factor algebraic shortcuts on 'multiplicative' and 'mixed' puzzles, (3) joint instruction scheduling with 48-register liveness/spilling control, and (4) deeper structural rewrites on high-bit (50–60 bit) targets.",
-      "observed_evidence": "Top #1 (122,322) sits 2,496 ops ahead of the best public kernel (124,818), with 402 teams strictly breaking through the public baseline wall."
+      "observed_evidence": "Top #1 (120,800) sits 3,696 ops ahead of the best public kernel (124,496), with 397 teams strictly breaking through the public baseline wall."
     }
   ],
   "algorithm_replay_showcase": {
