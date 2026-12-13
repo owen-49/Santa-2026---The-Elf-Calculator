@@ -1,5 +1,22 @@
 # RESUME — 明天从这里继续
 
+## 服务器挂机：用 ElfCalculator_pipeline.ipynb
+
+项目根目录的 `ElfCalculator_pipeline.ipynb` 是自包含长跑流水线（公开池刷新 → 合并 →
+编译 hyperwalk/mega_lns/rb_wrs/triwalk/自研 LNS → mega 种子 → 长战役 → 逐题合并 →
+全量复验 → submission.csv），可 `Run All` 或 papermill 后台跑：
+
+```bash
+pip install kaggle
+# 凭证：~/.kaggle/kaggle.json 或 KAGGLE_USERNAME/KAGGLE_KEY
+papermill ElfCalculator_pipeline.ipynb run_$(date +%F).ipynb
+```
+
+关键配置在第一个代码单元：`jobs`（设为服务器核数）、`campaign.hw_time/rb_time/tri_time`
+（每题预算）、`campaign.rounds`、`datasets`。`ELF_SMOKE=1` 可先做 12 题 × 5 秒的冒烟测试；
+`ELF_NO_DOWNLOAD=1` 跳过联网；`ELF_DATA_DIR`/`ELF_OUT_DIR`/`ELF_JOBS` 可覆盖路径与核数。
+重跑是安全的，会校验断点基线并把新下载的公开程序合并进来。
+
 _最后更新：2026-12-11 02:40 AEDT（会话暂停时）_
 
 ## 当前状态

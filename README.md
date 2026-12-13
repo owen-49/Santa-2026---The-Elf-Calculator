@@ -27,6 +27,12 @@ data/             public datasets (programs, atlas, structure analysis)
 submission.csv    final verified submission
 ```
 
+## Server notebook
+
+`ElfCalculator_pipeline.ipynb` is a self-contained long-run pipeline (refresh public
+pools -> compile public engines + our LNS -> mega seeds -> long campaigns -> per-puzzle
+merge -> full replay -> submission.csv), resumable and configurable. See `docs/RESUME.md`.
+
 ## Pipeline
 
 1. **Baseline** — merge every public program pool (`py/pool.py`), re-verify all
