@@ -61,7 +61,7 @@ scored_0276,no shorter splice,70,68,2,68,50,0.735
 scored_0285,no shorter splice,209,197,12,197,161,0.817
 scored_0287,no shorter splice,180,174,6,174,61,0.351
 scored_0290,no shorter splice,144,131,13,131,97,0.74
-scored_0295,no shorter splice,106,106,0,106,0,0.0
+scored_0295,no shorter splice,106,105,1,105,43,0.41
 scored_0297,no shorter splice,118,109,9,109,72,0.661
 scored_0314,no shorter splice,182,166,16,166,104,0.627
 scored_0321,no shorter splice,275,259,16,259,223,0.861
@@ -84,7 +84,7 @@ scored_0397,no shorter splice,181,168,13,168,109,0.649
 scored_0400,no shorter splice,217,210,7,210,174,0.829
 scored_0402,no shorter splice,84,82,2,82,49,0.598
 scored_0408,no shorter splice,161,144,17,144,95,0.66
-scored_0410,no shorter splice,176,170,6,170,134,0.788
+scored_0410,no shorter splice,176,168,8,168,132,0.786
 scored_0417,no shorter splice,167,160,7,160,127,0.794
 scored_0418,no shorter splice,115,107,8,107,58,0.542
 scored_0423,no shorter splice,88,82,6,82,51,0.622
@@ -133,7 +133,7 @@ scored_0619,no shorter splice,114,113,1,113,18,0.159
 scored_0621,no shorter splice,170,158,12,158,126,0.797
 scored_0622,no shorter splice,163,152,11,152,120,0.789
 scored_0626,no shorter splice,158,147,11,147,100,0.68
-scored_0633,no shorter splice,159,155,4,155,42,0.271
+scored_0633,no shorter splice,159,153,6,153,67,0.438
 scored_0634,no shorter splice,162,155,7,155,124,0.8
 scored_0640,no shorter splice,197,184,13,184,128,0.696
 scored_0641,no shorter splice,108,102,6,102,51,0.5
@@ -173,7 +173,7 @@ scored_0771,no shorter splice,256,241,15,241,204,0.846
 scored_0772,no shorter splice,107,105,2,105,46,0.438
 scored_0778,no shorter splice,117,109,8,109,68,0.624
 scored_0780,no shorter splice,255,243,12,243,210,0.864
-scored_0781,open,240,228,12,228,194,0.851
+scored_0781,open,240,227,13,227,193,0.85
 scored_0787,no shorter splice,96,89,7,89,40,0.449
 scored_0788,no shorter splice,213,202,11,202,145,0.718
 scored_0790,no shorter splice,212,193,19,193,135,0.699
@@ -210,10 +210,10 @@ scored_0899,no shorter splice,216,193,23,193,134,0.694
 scored_0905,no shorter splice,231,216,15,216,175,0.81
 scored_0907,no shorter splice,112,103,9,103,69,0.67
 scored_0912,no shorter splice,206,196,10,196,163,0.832
-scored_0915,no shorter splice,186,170,16,170,128,0.753
+scored_0915,no shorter splice,186,169,17,169,125,0.74
 scored_0916,no shorter splice,224,208,16,208,169,0.812
 scored_0917,no shorter splice,205,193,12,193,144,0.746
-scored_0932,no shorter splice,206,201,5,201,135,0.672
+scored_0932,no shorter splice,206,199,7,199,134,0.673
 scored_0944,no shorter splice,204,191,13,191,129,0.675
 scored_0951,no shorter splice,86,81,5,81,49,0.605
 scored_0952,no shorter splice,205,200,5,200,166,0.83

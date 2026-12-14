@@ -1,6 +1,6 @@
 # Santa 2026 frontier programs
 
-One valid program for each of the 1,000 puzzles, scoring **124,496**. I'll keep this file updated: whenever my merge plus polishing beats the last published score, a new version goes up.
+One valid program for each of the 1,000 puzzles, scoring **124,478**. I'll keep this file updated: whenever my merge plus polishing beats the last published score, a new version goes up.
 
 ## Files
 

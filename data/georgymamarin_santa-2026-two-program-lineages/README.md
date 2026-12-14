@@ -6,7 +6,7 @@ import pandas as pd; best = pd.read_csv("/kaggle/input/santa-2026-two-program-li
 
 **A ready submission built from the best public program per puzzle, plus a ranked list of puzzles with room to improve.** For each of the 1,000 puzzles: the shortest verified public program (~700 public notebooks and datasets, replayed under the official rules, rebuilt 4x a day), plus a ranked list of open targets, how every target is built, alternative constructions to seed a search, and the history of every public move.
 
-Last 7 days: −630 instructions across 320 puzzles.
+Last 7 days: −616 instructions across 319 puzzles.
 
 ## What you can answer with it
 - **Where should a search start?** `open_targets.csv` ranks all 1,000 puzzles by `slack` (length minus `new_targets` × the family's median length per target) and tags each one in `why`: `long_for_family`, `cold` (no recent move), `at_wall` (needs all 48 registers at once) and `has_distinct_alt`. `lower_bound` is valid but weak (it sums to 27,888 against the ~125k frontier), so rank by slack.
@@ -27,7 +27,7 @@ Use `register_pressure.csv` to locate every step that needs all 48 registers.
 | `open_targets.csv`, `puzzle_stats.csv` | ranked targets; per-puzzle stats |
 | `target_anatomy.csv`, `bank.csv` | per target; alternatives |
 | `frontier_history.csv`, `history.csv`, `frontier_timeseries.csv` | every move; one row per version; every length at every build |
-| `improvements.csv`, `replay_cases.csv` | verified before/after programs, rewrite sizes, register peaks, benchmark split |
+| `improvements.csv`, `replay_cases.csv` | verified program pairs, new chain depths, register peaks, benchmark split |
 | `rewrite_steps.csv` | arithmetic instructions that changed in compact development examples |
 | `l9_*` | the recombination proof and its follow-up |
 | `sources.csv`, `CREDITS.md`, `disputed_sources.csv` | who holds the frontier, with licenses; sources kept out |
@@ -44,8 +44,10 @@ All sources are public. `sources.csv` lists each source's owner, link and licens
 only. Verify its output with `elf_verify.py`, then count how often it reaches `len_after` at a fixed time budget.
 Use `development` to tune and `holdout` to report results. All moves for a puzzle stay in the same split.
 The benchmark covers puzzles that the public frontier improved and measures reproduction on those starts.
-Use rewrite size and register peaks to compare results across types of changes. Fields computed from the shorter
-reference are for analysis after the run. Only the starting program and puzzle definition go into the optimizer.
+Use rewrite size, deepest new chain and register peaks to compare results across types of changes.
+The chain depth follows the reference program's actual register dependencies. Writing a value that the starting
+program already computes resets the chain. Fields computed from the shorter reference are for analysis after the
+run. Only the starting program and puzzle definition go into the optimizer.
 
 ```python
 import csv
@@ -155,6 +157,7 @@ Read both files from the same dataset version. References are 1-based data rows,
 | removed_value_span_before | Inclusive instruction span between the first and last writes of removed values in the starting program. Zero when no values were removed. |
 | peak_live_before | Peak live registers of the starting program, as defined for puzzle_stats.csv. |
 | peak_live_after | Peak live registers of the shorter reference, using the same definition. |
+| deepest_new_chain | Longest consecutive chain of writes in the reference program whose results are absent from the start values and starting program writes. Follows the specific earlier write read by each register operand. |
 
 ### register_pressure.csv
 

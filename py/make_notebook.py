@@ -104,6 +104,19 @@ CFG = {
     },
 }
 
+# ---- 按 CPU 核数自动选择战役档位（ELF_PROFILE=server/mid/small/off 可覆盖）----
+_PROFILE = os.environ.get("ELF_PROFILE", "")
+if not _PROFILE:
+    _cpus = os.cpu_count() or 4
+    _PROFILE = "server" if _cpus >= 16 else ("mid" if _cpus >= 8 else "small")
+if _PROFILE == "server":
+    CFG["campaign"].update(hw_time=300, rb_time=300, tri_time=0, rounds=3, use_hot_only=False)
+elif _PROFILE == "mid":
+    CFG["campaign"].update(hw_time=180, rb_time=180, tri_time=0, rounds=2, use_hot_only=False)
+elif _PROFILE == "small":
+    CFG["campaign"].update(hw_time=90, rb_time=90, tri_time=0, rounds=1, use_hot_only=True)
+print("campaign profile:", _PROFILE)
+
 # ---- 冒烟测试覆盖（ELF_SMOKE=1 时只跑 12 题、每题 5 秒）----
 if SMOKE:
     CFG["campaign"].update(hw_time=5, rb_time=5, tri_time=5, rounds=1, max_ids=12)
@@ -985,15 +998,16 @@ if snaps:
 md(r"""
 ## 说明与调参
 
-**时间预算**：默认每轮约 `len(RUN_IDS) × hw_time / jobs` 秒。服务器核多就调大 `jobs`。
-低核数/短会话（例如 Kaggle 4 vCPU、单次运行有时限）建议：
+**时间预算与自动档位**：notebook 会按 CPU 核数自动选择战役档位（可用 `ELF_PROFILE=server/mid/small/off` 覆盖）：
 
-```python
-CFG["campaign"].update(hw_time=90, rb_time=90, tri_time=0, rounds=1, use_hot_only=True)
-```
+| 档位 | 条件 | 配置 | 单轮时长（约） |
+|---|---|---|---|
+| server | ≥16 核 | hot+warm，300s/题，3 轮 | 1.5 小时/轮 |
+| mid | 8–15 核 | hot+warm，180s/题，2 轮 | 1.5 小时/轮 |
+| small | <8 核（如 Kaggle 4 vCPU） | 仅 hot，90s/题，1 轮 | 1.5~2 小时 |
 
-这样只跑 hot 题、总时长约 1.5~2 小时；基线合并后会**立即写一次 `elf_out/submission.csv`**，
-即使战役被中断也有可提交文件（战役结果只有在整轮结束后才会写入检查点，请让单轮时长留出余量）。
+基线合并后会**立即写一次 `elf_out/submission.csv`**，即使战役被中断也有可提交文件；
+战役结果只在整轮结束后写检查点，请让单轮时长留出余量。
 
 **已验证的负结果（别重复投入）**：
 - 对已饱和程序的深度 ≤5 局部重综合、后缀重规划、多起点近优程序重跑：0 收益；

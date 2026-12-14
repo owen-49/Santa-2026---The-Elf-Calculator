@@ -1,0 +1,15 @@
+================================================================
+Santa 2026 daily check  |  2026-12-14 02:06 UTC
+days until deadline (2027-01-28): 45.9
+submission: 1000 rows, 124475 instructions
+referee replay: OK (0 errors, 0 missing)
+refresh (last 24h): 2 runs, 1 improved, -21 instructions
+last refresh: 2026-12-14T13:01:08 | pool=124475 candidate=124475 prev=124496 improved=True
+LB snapshot: 2026-12-14T01:02:00Z
+  top1_score             120300.0  | ours +4175
+  top10_score            122698.0  | ours +1777
+  gold_cutoff_score      123306.0  | ours +1169
+  top50_score            123879.0  | ours +596
+  top100_score           124281.0  | ours +194
+  silver_cutoff_score    124469.0  | ours +6
+  bronze_cutoff_score    124480.0  | ours -5

@@ -17,7 +17,62 @@ papermill ElfCalculator_pipeline.ipynb run_$(date +%F).ipynb
 `ELF_NO_DOWNLOAD=1` 跳过联网；`ELF_DATA_DIR`/`ELF_OUT_DIR`/`ELF_JOBS` 可覆盖路径与核数。
 重跑是安全的，会校验断点基线并把新下载的公开程序合并进来。
 
-_最后更新：2026-12-11 02:40 AEDT（会话暂停时）_
+## A. 自动刷新（cron，最高性价比）
+
+```bash
+python3 -I py/refresh.py                 # 下载 14 个数据集 -> 合并 -> 复验 -> 仅变好才更新 submission.csv
+python3 -I py/refresh.py --no-download   # 只用缓存数据
+python3 -I py/refresh.py --force         # 忽略 6 小时锁
+```
+
+cron 示例（每 6 小时）：
+
+```
+0 */6 * * * cd "/Users/owen/Desktop/Santa 2026 - The Elf Calculator" && /usr/bin/python3 -I py/refresh.py >> logs/cron.log 2>&1
+```
+
+每次运行约 40 秒；历史写入 `best_solutions/refresh_history.jsonl`（含 pool/候选/提交总分、改进数、榜单快照）。
+
+### 日常检查（每天 09:00）
+
+```bash
+python3 -I py/daily_check.py           # 提交复验 + 24h 刷新收益 + 榜单差距 + 剩余天数
+python3 -I py/daily_check.py --no-verify   # 快速版（跳过回放）
+```
+
+输出追加到 `logs/daily.log`。cron：
+
+```
+0 9 * * * cd "/Users/owen/Desktop/Santa 2026 - The Elf Calculator" && /Users/owen/miniforge3/envs/synthid/bin/python3 -I py/daily_check.py >> logs/daily_cron.log 2>&1
+```
+
+### 服务器部署（refresh 为纯 Python，3.7+ 可跑）
+
+1. 把 `py/`、`data/`（约 115 MB）、`puzzles.csv`、最新 `submission.csv`、`best_solutions/` 拷到服务器项目目录；
+2. 测试：`python3 -I py/refresh.py --no-download && python3 -I py/daily_check.py`；
+3. crontab（服务器时区）：
+
+```
+0 */6 * * * cd "/root/autodl-tmp/Santa 2026 - The Elf Calculator" && python3 -I py/refresh.py --no-download >> logs/cron.log 2>&1
+0 9 * * * cd "/root/autodl-tmp/Santa 2026 - The Elf Calculator" && python3 -I py/daily_check.py >> logs/daily_cron.log 2>&1
+```
+
+4. 若要在服务器上自动下载新数据集：装好 Python 3.11 的 `elf` 环境与新版 kaggle、放好
+   `~/.kaggle/kaggle.json`，然后用该解释器运行 refresh（去掉 `--no-download`）：
+   `/root/miniconda3/envs/elf/bin/python3 -I py/refresh.py`。
+
+## B. 战役档位（notebook 自动选择）
+
+| 档位 | 触发 | 配置 | 单轮约 |
+|---|---|---|---|
+| server | ≥16 核 | hot+warm，300s，3 轮 | 1.5 h/轮 |
+| mid | 8–15 核 | hot+warm，180s，2 轮 | 1.5 h/轮 |
+| small | <8 核 | 仅 hot，90s，1 轮 | 1.5~2 h |
+
+`ELF_PROFILE=server/mid/small/off` 可手动覆盖。服务器夜间跑 server 档（约 4.5 小时 3 轮），
+跑完把 `elf_out/submission.csv` 拷回本地，作为 `ELF_SEED_SUB` 或 `--extra` 合并。
+
+_最后更新：2026-12-14（基线 124,496）_
 
 ## 当前状态
 

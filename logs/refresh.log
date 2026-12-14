@@ -1,0 +1,15 @@
+[2026-12-14 12:59:54] === refresh start ===
+[2026-12-14 12:59:54] download skipped (--no-download)
+[2026-12-14 12:59:57] public pool: 1000 puzzles, 124496 instructions
+[2026-12-14 12:59:58] candidate: rows=1000 total=124496 errors=0 missing=0
+[2026-12-14 12:59:58] no improvement (candidate 124496 >= current 124496); submission unchanged
+[2026-12-14 12:59:58] === refresh done in 3.6s ===
+[2026-12-14 13:00:28] === refresh start ===
+[2026-12-14 13:00:54]   download FAIL kmmvs/santa-2026-improver-programs: on't have access to this resource.
+If this is a competition, you may need to accept its rules first at
+  https://www.kaggle.com/competitions/<competition>/rules
+[2026-12-14 13:01:04] downloads: 13 ok, 1 failed (cached data still used)
+[2026-12-14 13:01:08] public pool: 1000 puzzles, 124475 instructions
+[2026-12-14 13:01:08] candidate: rows=1000 total=124475 errors=0 missing=0
+[2026-12-14 13:01:08] UPDATED submission.csv: 124496 -> 124475 (14 puzzles improved, -21)
+[2026-12-14 13:01:08] === refresh done in 40.0s ===
