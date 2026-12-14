@@ -13,3 +13,21 @@ If this is a competition, you may need to accept its rules first at
 [2026-12-14 13:01:08] candidate: rows=1000 total=124475 errors=0 missing=0
 [2026-12-14 13:01:08] UPDATED submission.csv: 124496 -> 124475 (14 puzzles improved, -21)
 [2026-12-14 13:01:08] === refresh done in 40.0s ===
+[2026-12-14 14:55:25] === refresh start ===
+[2026-12-14 14:55:25] download skipped (--no-download)
+[2026-12-14 14:55:29] public pool: 1000 puzzles, 124475 instructions
+[2026-12-14 14:55:29] candidate: rows=1000 total=124475 errors=0 missing=0
+[2026-12-14 14:55:29] no improvement (candidate 124475 >= current 124475); submission unchanged
+[2026-12-14 14:55:29] === refresh done in 3.6s ===
+[2026-12-14 14:57:57] === refresh start ===
+[2026-12-14 14:57:57] download skipped (--no-download)
+[2026-12-14 14:58:00] public pool: 1000 puzzles, 124475 instructions
+[2026-12-14 14:58:00] candidate: rows=1000 total=124475 errors=0 missing=0
+[2026-12-14 14:58:00] no improvement (candidate 124475 >= current 124475); submission unchanged
+[2026-12-14 14:58:00] === refresh done in 3.7s ===
+[2026-12-14 14:58:11] === refresh start ===
+[2026-12-14 14:58:11] download skipped (--no-download)
+[2026-12-14 14:58:15] public pool: 1000 puzzles, 124475 instructions
+[2026-12-14 14:58:15] candidate: rows=1000 total=124475 errors=0 missing=0
+[2026-12-14 14:58:15] no improvement (candidate 124475 >= current 124475); submission unchanged
+[2026-12-14 14:58:15] === refresh done in 3.7s ===

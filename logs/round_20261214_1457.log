@@ -1,0 +1,29 @@
+=== round 20261214_1457 | jobs=3 hw=2s rb=2s ids=/tmp/three_ids.txt ===
+--- refresh base ---
+[2026-12-14 14:57:57] === refresh start ===
+[2026-12-14 14:57:57] download skipped (--no-download)
+[2026-12-14 14:58:00] public pool: 1000 puzzles, 124475 instructions
+[2026-12-14 14:58:00] candidate: rows=1000 total=124475 errors=0 missing=0
+[2026-12-14 14:58:00] no improvement (candidate 124475 >= current 124475); submission unchanged
+[2026-12-14 14:58:00] === refresh done in 3.7s ===
+campaign base: 124475 instructions
+--- mega seeds ---
+wrote mega value sets to best_solutions/seeds_20261214_1457.txt
+--- hyperwalk (seeded) ---
+[chunk 2] 1 puzzles, 0 improved, 2s
+[chunk 1] 1 puzzles, 0 improved, 2s
+[chunk 0] 1 puzzles, 0 improved, 2s
+verified improvements: 0 puzzles, total gain 0, invalid 0
+--- rb_wrs ---
+[chunk 2] 1 puzzles, 0 improved, 2s
+[chunk 0] 1 puzzles, 0 improved, 2s
+[chunk 1] 1 puzzles, 0 improved, 2s
+verified improvements: 0 puzzles, total gain 0, invalid 0
+--- merge + verify ---
+[2026-12-14 14:58:11] === refresh start ===
+[2026-12-14 14:58:11] download skipped (--no-download)
+[2026-12-14 14:58:15] public pool: 1000 puzzles, 124475 instructions
+[2026-12-14 14:58:15] candidate: rows=1000 total=124475 errors=0 missing=0
+[2026-12-14 14:58:15] no improvement (candidate 124475 >= current 124475); submission unchanged
+[2026-12-14 14:58:15] === refresh done in 3.7s ===
+=== round done ===

@@ -61,7 +61,30 @@ python3 -I py/daily_check.py --no-verify   # 快速版（跳过回放）
    `~/.kaggle/kaggle.json`，然后用该解释器运行 refresh（去掉 `--no-download`）：
    `/root/miniconda3/envs/elf/bin/python3 -I py/refresh.py`。
 
-## B. 战役档位（notebook 自动选择）
+## B1. 纯命令行战役（不使用 notebook）
+
+```bash
+# 1) 安装 C++20 编译器（服务器系统 g++ 5.4 太旧时）
+conda install -y --override-channels -c conda-forge gxx_linux-64
+
+# 2) 编译 5 个引擎到 bin_server/（自动探测 C++20 编译器，triwalk 自动打补丁）
+bash py/build_server_engines.sh
+
+# 3) 跑一轮：refresh 基线 -> mega 种子 -> seeded hyperwalk -> rb_wrs -> 合并复验
+JOBS=$(nproc) HW_TIME=300 RB_TIME=300 TRI_TIME=0 LNS_TIME=0 bash py/server_round.sh
+```
+
+可调环境变量：`JOBS`、`HW_TIME`、`RB_TIME`、`TRI_TIME`、`LNS_TIME`、
+`IDS`（默认 `data/hotwarm_ids.txt`）、`HOT_IDS`（默认 `data/hot_ids.txt`）、`BIN_DIR`、`PYTHON`。
+每轮的日志在 `logs/round_<时间戳>.log`，结束后自动写检查点与 `submission.csv`。
+
+夜间 cron（可选）：
+
+```
+0 1 * * * cd "/Santa 2026 - The Elf Calculator" && JOBS=$(nproc) HW_TIME=300 RB_TIME=300 bash py/server_round.sh >> logs/round_cron.log 2>&1
+```
+
+## B2. 战役档位（notebook 自动选择）
 
 | 档位 | 触发 | 配置 | 单轮约 |
 |---|---|---|---|

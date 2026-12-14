@@ -1,2 +1,5 @@
 {"ts": "2026-12-14T12:59:58", "pool_total": 124496, "candidate_total": 124496, "prev_submission": 124496, "improved": false, "changed": 0, "top1": 120800.0, "top100": 124339.0, "silver": 124488.0, "bronze": 124496.0, "elapsed_s": 3.6}
 {"ts": "2026-12-14T13:01:08", "pool_total": 124475, "candidate_total": 124475, "prev_submission": 124496, "improved": true, "changed": 14, "top1": 120300.0, "top100": 124281.0, "silver": 124469.0, "bronze": 124480.0, "elapsed_s": 40.0}
+{"ts": "2026-12-14T14:55:29", "pool_total": 124475, "candidate_total": 124475, "prev_submission": 124475, "improved": false, "changed": 0, "top1": 120300.0, "top100": 124281.0, "silver": 124469.0, "bronze": 124480.0, "elapsed_s": 3.6}
+{"ts": "2026-12-14T14:58:00", "pool_total": 124475, "candidate_total": 124475, "prev_submission": 124475, "improved": false, "changed": 0, "top1": 120300.0, "top100": 124281.0, "silver": 124469.0, "bronze": 124480.0, "elapsed_s": 3.7}
+{"ts": "2026-12-14T14:58:15", "pool_total": 124475, "candidate_total": 124475, "prev_submission": 124475, "improved": false, "changed": 0, "top1": 120300.0, "top100": 124281.0, "silver": 124469.0, "bronze": 124480.0, "elapsed_s": 3.7}

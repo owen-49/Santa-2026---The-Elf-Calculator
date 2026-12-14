@@ -69,7 +69,18 @@ def log(msg: str):
 
 
 def kaggle_cmd(args):
+    """Find the kaggle CLI: PATH first, then next to the interpreter, then ~/.local/bin,
+    finally fall back to `python -m kaggle` (kaggle >= 2.x)."""
     exe = shutil.which("kaggle")
+    if not exe:
+        for cand in (Path(sys.executable).with_name("kaggle"),
+                     Path.home() / ".local" / "bin" / "kaggle"):
+            try:
+                if cand.exists():
+                    exe = str(cand)
+                    break
+            except OSError:
+                pass
     if exe:
         return [exe] + args
     return [sys.executable, "-m", "kaggle"] + args
