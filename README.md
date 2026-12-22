@@ -32,6 +32,7 @@ submission.csv    final verified submission
 `ElfCalculator_pipeline.ipynb` is a self-contained long-run pipeline (refresh public
 pools -> compile public engines + our LNS -> mega seeds -> long campaigns -> per-puzzle
 merge -> full replay -> submission.csv), resumable and configurable. See `docs/RESUME.md`.
+Full project history, results and operations manual: `docs/PROGRESS.md`.
 
 ## Pipeline
 
